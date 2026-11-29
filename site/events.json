@@ -29,7 +29,8 @@
     "krok za oponu: figarova svatba": "Nahlédněte do opery zblízka! Udělejte s námi Krok za oponu. Pořad určený všem zvídavým lidem, malým i velkým,…",
     "figarova svatba": "Bez hranic či za hranici? Jak dlouho vydrží ta pravá láska Rosiny a Almavivy, co měla být navždy,…",
     "visací zámek": "Kapela Visací zámek, která již více než čtyři desetiletí formuje českou punkovou scénu, představí na jarním turné speciální…",
-    "dsb+ work-in-progress - me!": ""
+    "dsb+ work-in-progress - me!": "",
+    "krásná anne‑marie": "Anne‑Marie bývala herečkou. Dnes je to stará osamělá dáma, jejíž někdejší esprit pomalu vyhasíná… zůstalo jí však mnoho…"
   },
   "events": [
     {
@@ -616,9 +617,117 @@
       "ticket": "4702982",
       "show": "sluha dvou pánů",
       "missing": false
+    },
+    {
+      "id": "b41425c142ccbc47d308",
+      "date": "2026-12-12",
+      "time": "14:00",
+      "title": "Hurvínek prodává nevěstu",
+      "venue": "divadlo Reduta",
+      "category": "Opera",
+      "url": "https://www.ndbrno.cz/program/hurvinek-prodava-nevestu-7/",
+      "cancelled": false,
+      "ticket": "4223603",
+      "show": "hurvínek prodává nevěstu",
+      "missing": false
+    },
+    {
+      "id": "d5555280404feed5614f",
+      "date": "2026-12-12",
+      "time": "14:00",
+      "title": "Louskáček",
+      "venue": "Janáčkovo divadlo",
+      "category": "Balet",
+      "url": "https://www.ndbrno.cz/program/louskacek-8/",
+      "cancelled": false,
+      "ticket": "4223605",
+      "show": "louskáček",
+      "missing": false
+    },
+    {
+      "id": "126327b7496591a97e74",
+      "date": "2026-12-12",
+      "time": "16:30",
+      "title": "Hurvínek prodává nevěstu",
+      "venue": "divadlo Reduta",
+      "category": "Opera",
+      "url": "https://www.ndbrno.cz/program/hurvinek-prodava-nevestu-8/",
+      "cancelled": false,
+      "ticket": "4223604",
+      "show": "hurvínek prodává nevěstu",
+      "missing": false
+    },
+    {
+      "id": "3115b01a22237988639e",
+      "date": "2026-12-12",
+      "time": "17:00",
+      "title": "Krásná Anne‑Marie",
+      "venue": "Mahenovo divadlo - Malá scéna",
+      "category": "Činohra",
+      "url": "https://www.ndbrno.cz/program/krasna-anne-marie-3/",
+      "cancelled": false,
+      "ticket": "4634194",
+      "show": "krásná anne‑marie",
+      "missing": false
+    },
+    {
+      "id": "06eb6c2eee33491d7c26",
+      "date": "2026-12-12",
+      "time": "18:00",
+      "title": "Louskáček",
+      "venue": "Janáčkovo divadlo",
+      "category": "Balet",
+      "url": "https://www.ndbrno.cz/program/louskacek-9/",
+      "cancelled": false,
+      "ticket": "4223606",
+      "show": "louskáček",
+      "missing": false
+    },
+    {
+      "id": "077c87ed6b75ea64e74a",
+      "date": "2026-12-12",
+      "time": "19:00",
+      "title": "Sluha dvou pánů",
+      "venue": "Mahenovo divadlo",
+      "category": "Činohra",
+      "url": "https://www.ndbrno.cz/program/sluha-dvou-panu-4/",
+      "cancelled": false,
+      "ticket": "4634191",
+      "show": "sluha dvou pánů",
+      "missing": false
     }
   ],
   "feed": [
+    {
+      "kind": "new",
+      "event": "b41425c142ccbc47d308",
+      "at": "2026-11-29T02:03:17+01:00"
+    },
+    {
+      "kind": "new",
+      "event": "126327b7496591a97e74",
+      "at": "2026-11-29T02:03:17+01:00"
+    },
+    {
+      "kind": "new",
+      "event": "3115b01a22237988639e",
+      "at": "2026-11-29T02:03:17+01:00"
+    },
+    {
+      "kind": "new",
+      "event": "d5555280404feed5614f",
+      "at": "2026-11-29T02:03:17+01:00"
+    },
+    {
+      "kind": "new",
+      "event": "06eb6c2eee33491d7c26",
+      "at": "2026-11-29T02:03:17+01:00"
+    },
+    {
+      "kind": "new",
+      "event": "077c87ed6b75ea64e74a",
+      "at": "2026-11-29T02:03:17+01:00"
+    },
     {
       "kind": "new",
       "event": "65fc2fbdc6f3730eff11",
@@ -845,9 +954,9 @@
       "at": "2026-11-27T19:04:02+01:00"
     }
   ],
-  "lastSuccess": "2026-11-28T09:35:38+01:00",
-  "lastAttempt": "2026-11-28T09:35:38+01:00",
+  "lastSuccess": "2026-11-29T02:03:17+01:00",
+  "lastAttempt": "2026-11-29T02:03:17+01:00",
   "error": false,
-  "fromDate": "2026-11-28",
-  "throughDate": "2026-12-11"
+  "fromDate": "2026-11-29",
+  "throughDate": "2026-12-12"
 }
