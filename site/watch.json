@@ -2974,8 +2974,8 @@
           "addedAt": "2026-11-30T02:02:10+01:00"
         }
       ],
-      "lastSuccess": "2026-11-30T02:02:10+01:00",
-      "lastAttempt": "2026-11-30T02:02:10+01:00",
+      "lastSuccess": "2026-11-30T10:17:00+01:00",
+      "lastAttempt": "2026-11-30T10:17:00+01:00",
       "error": false
     },
     "jic": {
@@ -3071,8 +3071,8 @@
           "addedAt": "2026-11-27T22:31:59+01:00"
         }
       ],
-      "lastSuccess": "2026-11-30T02:02:10+01:00",
-      "lastAttempt": "2026-11-30T02:02:10+01:00",
+      "lastSuccess": "2026-11-30T10:17:00+01:00",
+      "lastAttempt": "2026-11-30T10:17:00+01:00",
       "error": false
     },
     "kumst": {
@@ -3204,8 +3204,8 @@
           "addedAt": "2026-11-27T22:31:59+01:00"
         }
       ],
-      "lastSuccess": "2026-11-30T02:02:10+01:00",
-      "lastAttempt": "2026-11-30T02:02:10+01:00",
+      "lastSuccess": "2026-11-30T10:17:00+01:00",
+      "lastAttempt": "2026-11-30T10:17:00+01:00",
       "error": false
     },
     "nicom": {
@@ -3331,8 +3331,8 @@
           "addedAt": "2026-11-27T22:31:59+01:00"
         }
       ],
-      "lastSuccess": "2026-11-30T02:02:10+01:00",
-      "lastAttempt": "2026-11-30T02:02:10+01:00",
+      "lastSuccess": "2026-11-30T10:17:00+01:00",
+      "lastAttempt": "2026-11-30T10:17:00+01:00",
       "error": false
     },
     "sono": {
@@ -4252,14 +4252,14 @@
           "addedAt": "2026-11-27T22:36:15+01:00"
         }
       ],
-      "lastSuccess": "2026-11-30T02:02:10+01:00",
-      "lastAttempt": "2026-11-30T02:02:10+01:00",
+      "lastSuccess": "2026-11-30T10:17:00+01:00",
+      "lastAttempt": "2026-11-30T10:17:00+01:00",
       "error": false
     },
     "light-move": {
       "events": [],
-      "lastSuccess": "2026-11-30T02:02:10+01:00",
-      "lastAttempt": "2026-11-30T02:02:10+01:00",
+      "lastSuccess": "2026-11-30T10:17:00+01:00",
+      "lastAttempt": "2026-11-30T10:17:00+01:00",
       "error": false
     },
     "torchlight": {
@@ -4283,8 +4283,8 @@
           "addedAt": "2026-11-27T22:31:59+01:00"
         }
       ],
-      "lastSuccess": "2026-11-30T02:02:10+01:00",
-      "lastAttempt": "2026-11-30T02:02:10+01:00",
+      "lastSuccess": "2026-11-30T10:17:00+01:00",
+      "lastAttempt": "2026-11-30T10:17:00+01:00",
       "error": false
     },
     "up-helly-aa": {
@@ -4308,8 +4308,8 @@
           "addedAt": "2026-11-27T22:31:59+01:00"
         }
       ],
-      "lastSuccess": "2026-11-30T02:02:10+01:00",
-      "lastAttempt": "2026-11-30T02:02:10+01:00",
+      "lastSuccess": "2026-11-30T10:17:00+01:00",
+      "lastAttempt": "2026-11-30T10:17:00+01:00",
       "error": false
     },
     "amsterdam-light": {
@@ -4334,8 +4334,8 @@
           "addedAt": "2026-11-27T22:31:59+01:00"
         }
       ],
-      "lastSuccess": "2026-11-30T02:02:10+01:00",
-      "lastAttempt": "2026-11-30T02:02:10+01:00",
+      "lastSuccess": "2026-11-30T10:17:00+01:00",
+      "lastAttempt": "2026-11-30T10:17:00+01:00",
       "error": false
     },
     "fablab": {
@@ -4694,8 +4694,8 @@
           "addedAt": "2026-11-29T02:03:27+01:00"
         }
       ],
-      "lastSuccess": "2026-11-30T02:02:10+01:00",
-      "lastAttempt": "2026-11-30T02:02:10+01:00",
+      "lastSuccess": "2026-11-30T10:17:00+01:00",
+      "lastAttempt": "2026-11-30T10:17:00+01:00",
       "error": false
     },
     "gopas": {
@@ -4781,14 +4781,14 @@
           "addedAt": "2026-11-27T23:12:20+01:00"
         }
       ],
-      "lastSuccess": "2026-11-30T02:02:10+01:00",
-      "lastAttempt": "2026-11-30T02:02:10+01:00",
+      "lastSuccess": "2026-11-30T10:17:00+01:00",
+      "lastAttempt": "2026-11-30T10:17:00+01:00",
       "error": false
     },
     "wianki": {
       "events": [],
-      "lastSuccess": "2026-11-30T02:02:10+01:00",
-      "lastAttempt": "2026-11-30T02:02:10+01:00",
+      "lastSuccess": "2026-11-30T10:17:00+01:00",
+      "lastAttempt": "2026-11-30T10:17:00+01:00",
       "error": false
     },
     "pisklata": {
@@ -4832,8 +4832,8 @@
           "addedAt": "2026-11-27T23:16:42+01:00"
         }
       ],
-      "lastSuccess": "2026-11-30T02:02:10+01:00",
-      "lastAttempt": "2026-11-30T02:02:10+01:00",
+      "lastSuccess": "2026-11-30T10:17:00+01:00",
+      "lastAttempt": "2026-11-30T10:17:00+01:00",
       "error": false
     },
     "bad-reputation": {
@@ -5253,8 +5253,8 @@
           "addedAt": "2026-11-27T23:12:20+01:00"
         }
       ],
-      "lastSuccess": "2026-11-30T02:02:10+01:00",
-      "lastAttempt": "2026-11-30T02:02:10+01:00",
+      "lastSuccess": "2026-11-30T10:17:00+01:00",
+      "lastAttempt": "2026-11-30T10:17:00+01:00",
       "error": false
     },
     "predator": {
@@ -5350,8 +5350,8 @@
           "addedAt": "2026-11-27T23:12:20+01:00"
         }
       ],
-      "lastSuccess": "2026-11-30T02:02:10+01:00",
-      "lastAttempt": "2026-11-30T02:02:10+01:00",
+      "lastSuccess": "2026-11-30T10:17:00+01:00",
+      "lastAttempt": "2026-11-30T10:17:00+01:00",
       "error": false
     },
     "spartan-cz": {
@@ -5393,8 +5393,8 @@
           "addedAt": "2026-11-27T23:12:20+01:00"
         }
       ],
-      "lastSuccess": "2026-11-30T02:02:10+01:00",
-      "lastAttempt": "2026-11-30T02:02:10+01:00",
+      "lastSuccess": "2026-11-30T10:17:00+01:00",
+      "lastAttempt": "2026-11-30T10:17:00+01:00",
       "error": false
     },
     "spartan-sk": {
@@ -5492,8 +5492,8 @@
           "addedAt": "2026-11-27T23:12:23+01:00"
         }
       ],
-      "lastSuccess": "2026-11-30T02:02:10+01:00",
-      "lastAttempt": "2026-11-30T02:02:10+01:00",
+      "lastSuccess": "2026-11-30T10:17:00+01:00",
+      "lastAttempt": "2026-11-30T10:17:00+01:00",
       "error": false
     },
     "naucmese": {
@@ -5572,25 +5572,6 @@
           ],
           "url": "https://www.naucmese.cz/kurz/slamena-dilna",
           "description": "Přijďte si vyrobit slaměné dekorace a vyzkoušet si jednu z tradičních technik s přírodním materiálem.",
-          "addedAt": "2026-11-27T23:15:06+01:00"
-        },
-        {
-          "id": "naucmese-c096e6f9e9ce3782e1",
-          "sourceId": "naucmese",
-          "title": "Šití od začátku 1",
-          "date": "2026-12-03",
-          "time": "",
-          "city": "Praha",
-          "venue": "",
-          "country": "CZ",
-          "scope": "cz",
-          "type": "Praktické dovednosti",
-          "topics": [
-            "prakticke",
-            "kurzy"
-          ],
-          "url": "https://www.naucmese.cz/kurz/siti-od-zacatku-1",
-          "description": "Naučíme se úplným základům ručního a strojového šití tak, abyste byli schopni si ušít a zašít, zkrátit a zúžit. Po zkušenostech z kurzů, které trvají celý den a informací je tak…",
           "addedAt": "2026-11-27T23:15:06+01:00"
         },
         {
@@ -5898,10 +5879,10 @@
           "addedAt": "2026-11-27T23:15:06+01:00"
         },
         {
-          "id": "naucmese-d9c26d04e888dd3c76",
+          "id": "naucmese-7e33f2c2e88883556f",
           "sourceId": "naucmese",
           "title": "Kurz háčkování - začátky",
-          "date": "2026-12-15",
+          "date": "2026-12-16",
           "time": "",
           "city": "Praha",
           "venue": "",
@@ -5914,13 +5895,13 @@
           ],
           "url": "https://www.naucmese.cz/kurz/kurz-hackovani-zacatky",
           "description": "Víte že háčkování je lék na stres? Vypni monitor - zapoj ruce! Učím háčkovat od úplných základů v malé skupině. Individuální vedení, klidné tempo a bezpečný prostor pro úplné…",
-          "addedAt": "2026-11-27T23:15:06+01:00"
+          "addedAt": "2026-11-30T10:17:00+01:00"
         },
         {
-          "id": "naucmese-93b37b0881eedac3d8",
+          "id": "naucmese-e01619a63033c82dae",
           "sourceId": "naucmese",
           "title": "Kurz pletení: začátky",
-          "date": "2026-12-15",
+          "date": "2026-12-16",
           "time": "",
           "city": "Praha",
           "venue": "",
@@ -5933,7 +5914,7 @@
           ],
           "url": "https://www.naucmese.cz/kurz/kurz-pleteni-zacatky",
           "description": "Víte že pletení je lék na stres? Vypni monitor - zapoj ruce! Učím plést od úplných základů v malé skupině (max 4 lidi). Individuální vedení, klidné tempo a bezpečný prostor pro…",
-          "addedAt": "2026-11-27T23:15:06+01:00"
+          "addedAt": "2026-11-30T10:17:00+01:00"
         },
         {
           "id": "naucmese-e0f237906f5d610c22",
@@ -6183,8 +6164,8 @@
           "addedAt": "2026-11-30T02:02:10+01:00"
         }
       ],
-      "lastSuccess": "2026-11-30T02:02:10+01:00",
-      "lastAttempt": "2026-11-30T02:02:10+01:00",
+      "lastSuccess": "2026-11-30T10:17:00+01:00",
+      "lastAttempt": "2026-11-30T10:17:00+01:00",
       "error": false
     },
     "olomouc-tourism": {
@@ -10167,9 +10148,9 @@
           "topics": [],
           "url": "https://tourism.olomouc.eu/akce/blahobyti-18/",
           "description": "",
-          "endTime": "20:30",
           "organizerUrl": "https://divadlo.nacucky.cz/blahobyti",
           "detailCheckedAt": "2026-11-30T02:02:10+01:00",
+          "endTime": "20:30",
           "addedAt": "2026-11-28T00:30:44+01:00"
         },
         {
@@ -10186,9 +10167,9 @@
           "topics": [],
           "url": "https://tourism.olomouc.eu/akce/blahobyti-19/",
           "description": "",
-          "endTime": "20:30",
           "organizerUrl": "https://divadlo.nacucky.cz/blahobyti",
           "detailCheckedAt": "2026-11-30T02:02:10+01:00",
+          "endTime": "20:30",
           "addedAt": "2026-11-28T00:30:44+01:00"
         },
         {
@@ -10224,9 +10205,9 @@
           "topics": [],
           "url": "https://tourism.olomouc.eu/akce/skleneny-zverinec-10/",
           "description": "„Některé sny jsou jako skleněná zvířátka – stačí se jich dotknout a hned se rozbijí!“",
-          "endTime": "21:00",
           "organizerUrl": "https://divadlotramtarie.cz/inscenace/skleneny-zverinec/",
           "detailCheckedAt": "2026-11-30T02:02:10+01:00",
+          "endTime": "21:00",
           "addedAt": "2026-11-28T00:30:44+01:00"
         },
         {
@@ -10262,9 +10243,9 @@
           "topics": [],
           "url": "https://tourism.olomouc.eu/akce/poklad-vikingu-17/",
           "description": "Přijďte si s dětmi užít vánoční atmosféru na Horním náměstí v Olomouci. VSTUP VOLNÝ!",
-          "endTime": "17:00",
           "organizerUrl": "https://divadlotramtarie.cz/program/",
           "detailCheckedAt": "2026-11-30T02:02:10+01:00",
+          "endTime": "17:00",
           "addedAt": "2026-11-28T00:30:44+01:00"
         },
         {
@@ -10281,9 +10262,9 @@
           "topics": [],
           "url": "https://tourism.olomouc.eu/akce/horory-z-manzelskych-loznic-51/",
           "description": "Čtyři humorné příběhy o manželských párech, do jejichž upadajícího intimního života přijde nečekaná záležitost – nová sexuální libůstka, nebo chcete-li, úchylka.",
-          "endTime": "21:00",
           "organizerUrl": "https://divadlotramtarie.cz/inscenace/horory-z-manzelskych-loznic/",
           "detailCheckedAt": "2026-11-30T02:02:10+01:00",
+          "endTime": "21:00",
           "addedAt": "2026-11-28T00:30:44+01:00"
         },
         {
@@ -10300,9 +10281,9 @@
           "topics": [],
           "url": "https://tourism.olomouc.eu/akce/tragedi-22/",
           "description": "Komická verze antické tragédie v podání současných tragédů.",
-          "endTime": "13:00",
           "organizerUrl": "https://divadlo.nacucky.cz/tragedi",
           "detailCheckedAt": "2026-11-30T02:02:10+01:00",
+          "endTime": "13:00",
           "addedAt": "2026-11-28T00:30:44+01:00"
         },
         {
@@ -10338,9 +10319,9 @@
           "topics": [],
           "url": "https://tourism.olomouc.eu/akce/tragedi-23/",
           "description": "Komická verze antické tragédie v podání současných tragédů.",
-          "endTime": "20:30",
           "organizerUrl": "https://divadlo.nacucky.cz/tragedi",
           "detailCheckedAt": "2026-11-30T02:02:10+01:00",
+          "endTime": "20:30",
           "addedAt": "2026-11-28T00:30:44+01:00"
         },
         {
@@ -10376,9 +10357,9 @@
           "topics": [],
           "url": "https://tourism.olomouc.eu/akce/horory-z-manzelskych-loznic-52/",
           "description": "Čtyři humorné příběhy o manželských párech, do jejichž upadajícího intimního života přijde nečekaná záležitost – nová sexuální libůstka, nebo chcete-li, úchylka.",
-          "endTime": "21:00",
           "organizerUrl": "https://divadlotramtarie.cz/inscenace/horory-z-manzelskych-loznic/",
           "detailCheckedAt": "2026-11-30T02:02:10+01:00",
+          "endTime": "21:00",
           "addedAt": "2026-11-28T00:30:44+01:00"
         },
         {
@@ -10413,9 +10394,9 @@
           "topics": [],
           "url": "https://tourism.olomouc.eu/akce/u-kocici-baziny-13/",
           "description": "V Kočičí bažině se tragédie potkává s groteskou, magie s realitou a smích s mrazením v zádech. Zkrátka taková irská pohádka pro dospělé –…",
-          "endTime": "21:00",
           "organizerUrl": "https://divadlotramtarie.cz/inscenace/u-kocici-baziny/",
           "detailCheckedAt": "2026-11-30T02:02:10+01:00",
+          "endTime": "21:00",
           "addedAt": "2026-11-28T00:30:44+01:00"
         },
         {
@@ -10451,9 +10432,9 @@
           "topics": [],
           "url": "https://tourism.olomouc.eu/akce/mimi-liza-zahada-vanocniho-svetla/",
           "description": "Mimi a Líza jsou nevšední kamarádky. Jedna má oči stále zavřené a druhá je má otevřené dokořán. Ale obě se však umí dívat a…",
-          "endTime": "12:00",
           "organizerUrl": "https://cekarnaolomouc.cz/produkt/mimi-liza-zahada-vanocniho-svetla/",
           "detailCheckedAt": "2026-11-30T02:02:10+01:00",
+          "endTime": "12:00",
           "addedAt": "2026-11-28T00:30:44+01:00"
         },
         {
@@ -10526,9 +10507,9 @@
           "topics": [],
           "url": "https://tourism.olomouc.eu/akce/primetime-4/",
           "description": "Napínavý kriminální thriller Primetime zasazený do roku 2006 přivádí na filmová plátna Roberta Pattinsona v úloze ambiciózního novináře Chrise Hansena, který se ve své…",
-          "endTime": "22:00",
           "organizerUrl": "https://cekarnaolomouc.cz/produkt/primetime-2/",
           "detailCheckedAt": "2026-11-30T02:02:10+01:00",
+          "endTime": "22:00",
           "addedAt": "2026-11-28T00:30:44+01:00"
         },
         {
@@ -10583,9 +10564,9 @@
           "topics": [],
           "url": "https://tourism.olomouc.eu/akce/proc-zeny-zabijeji-sve-muze-6/",
           "description": "Každé manželství má své problémy. A některé i své oběti. Černá vztahová komedie o ženách a manželském soužití, které může být někdy životu nebezpečné.…",
-          "endTime": "21:00",
           "organizerUrl": "https://divadlotramtarie.cz/inscenace/proc-zeny-zabijeji-sve-muze/",
           "detailCheckedAt": "2026-11-30T02:02:10+01:00",
+          "endTime": "21:00",
           "addedAt": "2026-11-28T00:30:44+01:00"
         },
         {
@@ -10640,9 +10621,9 @@
           "topics": [],
           "url": "https://tourism.olomouc.eu/akce/proc-zeny-zabijeji-sve-muze-7/",
           "description": "Každé manželství má své problémy. A některé i své oběti. Černá vztahová komedie o ženách a manželském soužití, které může být někdy životu nebezpečné.…",
-          "endTime": "21:00",
           "organizerUrl": "https://divadlotramtarie.cz/inscenace/proc-zeny-zabijeji-sve-muze/",
           "detailCheckedAt": "2026-11-30T02:02:10+01:00",
+          "endTime": "21:00",
           "addedAt": "2026-11-28T00:30:44+01:00"
         },
         {
@@ -10659,9 +10640,9 @@
           "topics": [],
           "url": "https://tourism.olomouc.eu/akce/osklivec-21/",
           "description": "Příběh muže, který se jednoho dne v práci dozví, že není dostatečně pohledný na to, aby mohl prezentovat nejnovější výrobek…",
-          "endTime": "21:00",
           "organizerUrl": "https://divadlotramtarie.cz/inscenace/osklivec/",
           "detailCheckedAt": "2026-11-30T02:02:10+01:00",
+          "endTime": "21:00",
           "addedAt": "2026-11-28T00:30:44+01:00"
         },
         {
@@ -10697,9 +10678,9 @@
           "topics": [],
           "url": "https://tourism.olomouc.eu/akce/pani-bovaryova-24/",
           "description": "Divadelní adaptace slavného románu Gustava Flauberta. Strhující. Fascinující. Tragický – a ve své době skandální – příběh Emy Bovaryové.",
-          "endTime": "21:00",
           "organizerUrl": "https://divadlotramtarie.cz/inscenace/pani-bovaryova/",
           "detailCheckedAt": "2026-11-30T02:02:10+01:00",
+          "endTime": "21:00",
           "addedAt": "2026-11-28T00:30:44+01:00"
         },
         {
@@ -10754,9 +10735,9 @@
           "topics": [],
           "url": "https://tourism.olomouc.eu/akce/carodejky-z-lipniku-11/",
           "description": "Tři kamarádky si jednoho večera u vína vysní dokonalého muže. Hned druhý den přijede do Lipníku záhadný cizinec, který jako by splňoval všechna jejich…",
-          "endTime": "21:00",
           "organizerUrl": "https://divadlotramtarie.cz/inscenace/carodejky-z-lipniku/",
           "detailCheckedAt": "2026-11-30T02:02:10+01:00",
+          "endTime": "21:00",
           "addedAt": "2026-11-28T00:30:44+01:00"
         },
         {
@@ -10791,9 +10772,9 @@
           "topics": [],
           "url": "https://tourism.olomouc.eu/akce/pejsek-a-kocicka-o-vanocich-4/",
           "description": "Vzpomínka za loňskými Vánocemi pro ty, kdo nestihli pohádku o Vánocích. Podíváme se, jak oblíbení hrdinové pejsek a kočička pekli cukroví, potkali Mikuláše s…",
-          "endTime": "16:00",
           "organizerUrl": "https://kasparkovarise.webnode.cz",
           "detailCheckedAt": "2026-11-30T02:02:10+01:00",
+          "endTime": "16:00",
           "addedAt": "2026-11-28T00:30:44+01:00"
         },
         {
@@ -10810,9 +10791,9 @@
           "topics": [],
           "url": "https://tourism.olomouc.eu/akce/carodejky-z-lipniku-12/",
           "description": "Tři kamarádky si jednoho večera u vína vysní dokonalého muže. Hned druhý den přijede do Lipníku záhadný cizinec, který jako by splňoval všechna jejich…",
-          "endTime": "21:00",
           "organizerUrl": "https://divadlotramtarie.cz/inscenace/carodejky-z-lipniku/",
           "detailCheckedAt": "2026-11-30T02:02:10+01:00",
+          "endTime": "21:00",
           "addedAt": "2026-11-28T00:30:44+01:00"
         },
         {
@@ -10867,9 +10848,9 @@
           "topics": [],
           "url": "https://tourism.olomouc.eu/akce/studio-dva-divadlo-beckham/",
           "description": "Co se vlastně stalo mezi fotbalovou hvězdou Davidem Beckhamem a jeho sekretářkou Rebekou Loos na podzim roku 2004? Byl to jen nevinný flirt? Možná.…",
-          "endTime": "21:30",
           "organizerUrl": "https://telegraph.cz/studio-dva-divadlo-beckham",
           "detailCheckedAt": "2026-11-30T02:02:10+01:00",
+          "endTime": "21:30",
           "addedAt": "2026-11-28T00:30:44+01:00"
         },
         {
@@ -10904,9 +10885,9 @@
           "topics": [],
           "url": "https://tourism.olomouc.eu/akce/proc-zeny-zabijeji-sve-muze-8/",
           "description": "Každé manželství má své problémy. A některé i své oběti. Černá vztahová komedie o ženách a manželském soužití, které může být někdy životu nebezpečné.…",
-          "endTime": "21:00",
           "organizerUrl": "https://divadlotramtarie.cz/inscenace/proc-zeny-zabijeji-sve-muze/",
           "detailCheckedAt": "2026-11-30T02:02:10+01:00",
+          "endTime": "21:00",
           "addedAt": "2026-11-28T00:30:44+01:00"
         },
         {
@@ -10942,9 +10923,9 @@
           "topics": [],
           "url": "https://tourism.olomouc.eu/akce/proc-zeny-zabijeji-sve-muze-9/",
           "description": "Každé manželství má své problémy. A některé i své oběti. Černá vztahová komedie o ženách a manželském soužití, které může být někdy životu nebezpečné.…",
-          "endTime": "21:00",
           "organizerUrl": "https://divadlotramtarie.cz/inscenace/proc-zeny-zabijeji-sve-muze/",
           "detailCheckedAt": "2026-11-30T02:02:10+01:00",
+          "endTime": "21:00",
           "addedAt": "2026-11-28T00:30:44+01:00"
         },
         {
@@ -10998,9 +10979,9 @@
           "topics": [],
           "url": "https://tourism.olomouc.eu/akce/proc-zeny-zabijeji-sve-muze-10/",
           "description": "Každé manželství má své problémy. A některé i své oběti. Černá vztahová komedie o ženách a manželském soužití, které může být někdy životu nebezpečné.…",
-          "endTime": "21:00",
           "organizerUrl": "https://divadlotramtarie.cz/inscenace/proc-zeny-zabijeji-sve-muze/",
           "detailCheckedAt": "2026-11-30T02:02:10+01:00",
+          "endTime": "21:00",
           "addedAt": "2026-11-28T00:30:44+01:00"
         },
         {
@@ -11091,9 +11072,9 @@
           "topics": [],
           "url": "https://tourism.olomouc.eu/akce/vse-o-muzich-13/",
           "description": "Tři herci, patnáct postav a jedna velká záhada jménem mužská duše. Komedie o tom, co muži dělají, říkají a cítí, když se zrovna nikdo…",
-          "endTime": "21:00",
           "organizerUrl": "https://divadlotramtarie.cz/inscenace/vse-o-muzich/",
           "detailCheckedAt": "2026-11-30T02:02:10+01:00",
+          "endTime": "21:00",
           "addedAt": "2026-11-29T02:03:27+01:00"
         },
         {
@@ -11110,14 +11091,14 @@
           "topics": [],
           "url": "https://tourism.olomouc.eu/akce/vsechny-barvy-parize/",
           "description": "Erik Satie / Claude Debussy, Zsolt Hamar Gymnopédie č. 1–3",
-          "endTime": "21:00",
           "organizerUrl": "https://www.mfo.cz/program/vsechny-barvy-parize/",
           "detailCheckedAt": "2026-11-30T02:02:10+01:00",
+          "endTime": "21:00",
           "addedAt": "2026-11-30T02:02:10+01:00"
         }
       ],
-      "lastSuccess": "2026-11-30T02:02:10+01:00",
-      "lastAttempt": "2026-11-30T02:02:10+01:00",
+      "lastSuccess": "2026-11-30T10:17:00+01:00",
+      "lastAttempt": "2026-11-30T10:17:00+01:00",
       "error": false
     }
   }
