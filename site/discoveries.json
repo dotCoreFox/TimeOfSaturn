@@ -584,6 +584,130 @@
       "url": "https://druidi.cz/pozvanka/jarni-rovnodennost-aktivace-energetickych-mist-prahy-a-okoli/",
       "addedAt": "2026-11-29T02:01:33+01:00",
       "detailText": "Předběžný program zahrnuje obřadní zastavení v Libomyšli a v Praze."
+    },
+    {
+      "id": "folklor-polsko-poznan-zamek-s-baterkami-2026-12-04",
+      "sourceId": "folklor-polsko",
+      "title": "Zwiedzanie Zamku z latarkami",
+      "date": "2026-12-04",
+      "time": "20:00",
+      "city": "Poznaň",
+      "venue": "Centrum Kultury ZAMEK, Císařský zámek",
+      "country": "PL",
+      "scope": "near",
+      "type": "Světlo a folklor",
+      "topics": [],
+      "description": "Při noční prohlídce Císařského zámku se návštěvníci s baterkami vydají do zámeckých interiérů hledat stopy místních příběhů.",
+      "url": "https://ckzamek.bilety24.pl/wydarzenie/?id=108541",
+      "addedAt": "2026-11-30T02:00:58+01:00",
+      "detailText": "Prohlídka trvá 75 minut.",
+      "price": "25 PLN základní, 20 PLN snížené",
+      "admission": "Vstupenky přes předprodej kulturního centra. Od 10 let, sraz ve Velké hale. Přineste si baterku."
+    },
+    {
+      "id": "projekty-brno-meetup-bea-ai-rewenda-2026-12-08",
+      "sourceId": "projekty-brno",
+      "title": "MeetUP BEA ČR Brno: David Rewenda",
+      "date": "2026-12-08",
+      "time": "15:30",
+      "city": "Brno",
+      "venue": "Impact Hub, Sky Room, Cyrilská 7",
+      "country": "CZ",
+      "scope": "cz",
+      "type": "Projekty a komunita",
+      "topics": [
+        "projekty",
+        "prakticke",
+        "debaty",
+        "hoste"
+      ],
+      "description": "David Rewenda ukáže pět skutečných projektů s AI a vysvětlí, kde při jejich přípravě pomohla automatizace. Potom si účastníci sepíšou opakující se činnosti ze své praxe a ve skupině proberou, co má smysl automatizovat.",
+      "url": "https://www.smsticket.cz/vstupenky/78428-meetup-bea-cr-brno-david-rewenda-impact-hub-brno",
+      "addedAt": "2026-11-30T02:00:58+01:00",
+      "detailText": "Mezi ukázkami jsou animovaný seriál, magazíny s AI redakcí a podcast.",
+      "price": "Zdarma",
+      "admission": "Bezplatná vstupenka přes smsticket."
+    },
+    {
+      "id": "kjm-ma21-anna-beata-hablova-viry-2026-12-08",
+      "sourceId": "kjm-ma21",
+      "title": "Literární salón No. 44: Anna Beata Háblová – Víry",
+      "date": "2026-12-08",
+      "time": "17:30",
+      "city": "Brno",
+      "venue": "Ústřední knihovna Jiřího Mahena, velký sál v 5. patře",
+      "country": "CZ",
+      "scope": "cz",
+      "type": "Přednášky a debaty",
+      "topics": [
+        "hoste"
+      ],
+      "description": "Autorské čtení architektky a básnířky Anny Beaty Háblové z románu Víry. Příběh sleduje Ester, která před okolím skrývá práci na česko-rakouském pohraničí a snaží se chránit svého syna.",
+      "url": "https://www.kjm.cz/akce/literarni-salon-no-44-anna-beata-hablova-viry",
+      "addedAt": "2026-11-30T02:00:58+01:00"
+    },
+    {
+      "id": "folklor-polsko-opowiesci-mrok-swiatlo-2026-12-12",
+      "sourceId": "folklor-polsko",
+      "title": "Opowieści o Mroku i Świetle – Przesilenie zimowe",
+      "date": "2026-12-12",
+      "time": "18:00",
+      "city": "Varšava",
+      "venue": "Białołęcki Ośrodek Kultury, Modlińska 257",
+      "country": "PL",
+      "scope": "near",
+      "type": "Světlo a folklor",
+      "topics": [
+        "divadlo",
+        "hudba"
+      ],
+      "description": "Večer slovanských příběhů zavede posluchače k Babě Jaze pro oheň i do tří podzemních království. Vyprávění doprovodí živá hudba a staré písně v podání Katarzyny Jackowské-Enemuo a Mateusze Szemraje.",
+      "url": "https://fundacjaucielesnienie.pl/2026/11/opowiesc-12-12-2026-bialoleka/",
+      "addedAt": "2026-11-30T02:00:58+01:00",
+      "price": "Zdarma",
+      "admission": "Je nutné se předem zapsat. Vstupenky jsou k vyzvednutí osobně na pokladnách Białołęckého kulturního centra."
+    },
+    {
+      "id": "kjm-ma21-stranska-skala-archeologie-2026-12-16",
+      "sourceId": "kjm-ma21",
+      "title": "Pravěká tajemství Stránské skály pohledem nejnovějších archeologických výzkumů",
+      "date": "2026-12-16",
+      "time": "17:00",
+      "city": "Brno",
+      "venue": "Ústřední knihovna Jiřího Mahena, velký sál v 5. patře",
+      "country": "CZ",
+      "scope": "cz",
+      "type": "Přednášky a debaty",
+      "topics": [
+        "hoste"
+      ],
+      "description": "Archeolog Jaroslav Bartík ukáže, jak jeho obor rozpoznává stopy pravěké těžby rohovce na Stránské skále a jak badatelé rekonstruují výrobu kamenných nástrojů.",
+      "url": "https://www.kjm.cz/akce/praveka-tajemstvi-stranske-skaly-pohledem-nejnovejsich-archeologickych-vyzkumu",
+      "addedAt": "2026-11-30T02:00:58+01:00",
+      "detailText": "Přednáška se věnuje také tomu, kudy se zdejší rohovec dostával k lidem v okolí."
+    },
+    {
+      "id": "kurzy-cr-vox-excel-nove-generace-2026-12-21",
+      "sourceId": "kurzy-cr",
+      "title": "Excel nové generace: Dynamická práce s daty, Power Query, Power Pivot a Copilot",
+      "date": "2026-12-21",
+      "time": "09:00",
+      "city": "Praha",
+      "venue": "SMOSK (K Centrum), Senovážné náměstí 23",
+      "country": "CZ",
+      "scope": "cz",
+      "type": "Kurzy a dovednosti",
+      "topics": [
+        "kurzy",
+        "prakticke"
+      ],
+      "description": "Jaroslav Nedoma ukáže, jak v Excelu třídit a filtrovat data dynamickými funkcemi a kdy sáhnout po Power Query, Power Pivotu nebo Copilotu.",
+      "url": "https://vox.cz/kurzy/excel-nove-generace-dynamicka-prace-s-daty-power-query-power-pivot-a-copilot-dvoudenni/?termin=371360",
+      "addedAt": "2026-11-30T02:00:58+01:00",
+      "endDate": "2026-12-22",
+      "detailText": "Součástí programu jsou dynamická pole a kombinování funkcí FILTER, SORT a UNIQUE.",
+      "price": "7 490 Kč s DPH",
+      "admission": "Prezenční výuka. Přihlášení přes objednávku na webu pořadatele."
     }
   ]
 }
