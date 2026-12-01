@@ -30,7 +30,10 @@
     "figarova svatba": "Bez hranic či za hranici? Jak dlouho vydrží ta pravá láska Rosiny a Almavivy, co měla být navždy,…",
     "visací zámek": "Kapela Visací zámek, která již více než čtyři desetiletí formuje českou punkovou scénu, představí na jarním turné speciální…",
     "dsb+ work-in-progress - me!": "",
-    "krásná anne‑marie": "Anne‑Marie bývala herečkou. Dnes je to stará osamělá dáma, jejíž někdejší esprit pomalu vyhasíná… zůstalo jí však mnoho…"
+    "krásná anne‑marie": "Anne‑Marie bývala herečkou. Dnes je to stará osamělá dáma, jejíž někdejší esprit pomalu vyhasíná… zůstalo jí však mnoho…",
+    "hamlet": "Hamleta navštíví duch otce a uloží mu úkol – zabít krále Claudia. Jakkoliv Hamlet ctí svého otce i…",
+    "krvavý měsíc": "Komorní tragikomedie o vlivu luny na lidské chování. Hlavní postava byla napsaná pro Petra Bláhu a původní songy…",
+    "r/evoluce": "Jak naše životy ovlivňuje umělá inteligence? Nestojíme na prahu digitálního diktátorství? Režisérka a dramatička izraelského původu Yael Ronen…"
   },
   "events": [
     {
@@ -200,7 +203,7 @@
       "cancelled": false,
       "ticket": "",
       "show": "prodaná nevěsta",
-      "missing": false
+      "missing": true
     },
     {
       "id": "1ac8dc3dc795be1ab70d",
@@ -588,7 +591,7 @@
       "category": "Činohra",
       "url": "https://www.ndbrno.cz/program/dsb-me/",
       "cancelled": false,
-      "ticket": "",
+      "ticket": "4714031",
       "show": "dsb+ work-in-progress - me!",
       "missing": false
     },
@@ -695,9 +698,90 @@
       "ticket": "4634191",
       "show": "sluha dvou pánů",
       "missing": false
+    },
+    {
+      "id": "3e6ac1ca3a9ca38fb23d",
+      "date": "2026-12-13",
+      "time": "14:00",
+      "title": "Louskáček",
+      "venue": "Janáčkovo divadlo",
+      "category": "Balet",
+      "url": "https://www.ndbrno.cz/program/louskacek-10/",
+      "cancelled": false,
+      "ticket": "4223615",
+      "show": "louskáček",
+      "missing": false
+    },
+    {
+      "id": "dcf21e5223d873687b1f",
+      "date": "2026-12-13",
+      "time": "17:00",
+      "title": "Hamlet",
+      "venue": "Mahenovo divadlo",
+      "category": "Činohra",
+      "url": "https://www.ndbrno.cz/program/hamlet-6/",
+      "cancelled": false,
+      "ticket": "4634251",
+      "show": "hamlet",
+      "missing": false
+    },
+    {
+      "id": "7ccd09cdc8eaa5420266",
+      "date": "2026-12-13",
+      "time": "17:00",
+      "title": "Krvavý měsíc",
+      "venue": "divadlo Reduta",
+      "category": "Činohra",
+      "url": "https://www.ndbrno.cz/program/krvavy-mesic-3/",
+      "cancelled": false,
+      "ticket": "4634258",
+      "show": "krvavý měsíc",
+      "missing": false
+    },
+    {
+      "id": "3afdddf0f4fcfa1fb715",
+      "date": "2026-12-14",
+      "time": "19:00",
+      "title": "R/Evoluce",
+      "venue": "divadlo Reduta",
+      "category": "Činohra",
+      "url": "https://www.ndbrno.cz/program/revoluce-3/",
+      "cancelled": false,
+      "ticket": "4634260",
+      "show": "r/evoluce",
+      "missing": false
     }
   ],
   "feed": [
+    {
+      "kind": "recovered",
+      "at": "2026-12-01T17:52:45+01:00"
+    },
+    {
+      "kind": "new",
+      "event": "dcf21e5223d873687b1f",
+      "at": "2026-12-01T17:52:45+01:00"
+    },
+    {
+      "kind": "new",
+      "event": "7ccd09cdc8eaa5420266",
+      "at": "2026-12-01T17:52:45+01:00"
+    },
+    {
+      "kind": "new",
+      "event": "3e6ac1ca3a9ca38fb23d",
+      "at": "2026-12-01T17:52:45+01:00"
+    },
+    {
+      "kind": "new",
+      "event": "3afdddf0f4fcfa1fb715",
+      "at": "2026-12-01T17:52:45+01:00"
+    },
+    {
+      "kind": "missing",
+      "event": "d5a71b22177c82de70f2",
+      "at": "2026-12-01T17:52:45+01:00"
+    },
     {
       "kind": "error",
       "at": "2026-11-30T02:02:05+01:00"
@@ -958,9 +1042,9 @@
       "at": "2026-11-27T19:04:02+01:00"
     }
   ],
-  "lastSuccess": "2026-11-29T09:10:11+01:00",
-  "lastAttempt": "2026-11-30T10:16:52+01:00",
-  "error": true,
-  "fromDate": "2026-11-29",
-  "throughDate": "2026-12-12"
+  "lastSuccess": "2026-12-01T17:52:45+01:00",
+  "lastAttempt": "2026-12-01T17:52:45+01:00",
+  "error": false,
+  "fromDate": "2026-12-01",
+  "throughDate": "2026-12-14"
 }
