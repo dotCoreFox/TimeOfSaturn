@@ -34,7 +34,8 @@
     "hamlet": "Hamleta navštíví duch otce a uloží mu úkol – zabít krále Claudia. Jakkoliv Hamlet ctí svého otce i…",
     "krvavý měsíc": "Komorní tragikomedie o vlivu luny na lidské chování. Hlavní postava byla napsaná pro Petra Bláhu a původní songy…",
     "r/evoluce": "Jak naše životy ovlivňuje umělá inteligence? Nestojíme na prahu digitálního diktátorství? Režisérka a dramatička izraelského původu Yael Ronen…",
-    "čertova stěna": "Kdo by netoužil po pravé lásce… výjimkou není ani stárnoucí pan Vok z Rožmberka, ale najít ji zatím…"
+    "čertova stěna": "Kdo by netoužil po pravé lásce… výjimkou není ani stárnoucí pan Vok z Rožmberka, ale najít ji zatím…",
+    "písňový recitál pavly vykopalové": "Adventní čas to není jen Jan Jakub Ryba a jeho Česká mše vánoční, i když ani ten nebude…"
   },
   "events": [
     {
@@ -790,9 +791,45 @@
       "ticket": "4223617",
       "show": "čertova stěna",
       "missing": false
+    },
+    {
+      "id": "27bc29b6ede0e456a481",
+      "date": "2026-12-16",
+      "time": "10:00",
+      "title": "Ze života hmyzu",
+      "venue": "Mahenovo divadlo",
+      "category": "Činohra",
+      "url": "https://www.ndbrno.cz/program/ze-zivota-hmyzu-6/",
+      "cancelled": false,
+      "ticket": "4634050",
+      "show": "ze života hmyzu",
+      "missing": false
+    },
+    {
+      "id": "9708113dc6f776198976",
+      "date": "2026-12-16",
+      "time": "18:00",
+      "title": "Písňový recitál Pavly Vykopalové",
+      "venue": "Foyer Janáčkova divadla",
+      "category": "Opera",
+      "url": "https://www.ndbrno.cz/program/recital-pavla-vykopalova/",
+      "cancelled": false,
+      "ticket": "4427250",
+      "show": "písňový recitál pavly vykopalové",
+      "missing": false
     }
   ],
   "feed": [
+    {
+      "kind": "new",
+      "event": "9708113dc6f776198976",
+      "at": "2026-12-03T02:00:56+01:00"
+    },
+    {
+      "kind": "new",
+      "event": "27bc29b6ede0e456a481",
+      "at": "2026-12-03T02:00:56+01:00"
+    },
     {
       "kind": "new",
       "event": "6a249afbdc33d2436f57",
@@ -1097,9 +1134,9 @@
       "at": "2026-11-27T19:04:02+01:00"
     }
   ],
-  "lastSuccess": "2026-12-02T23:16:17+01:00",
-  "lastAttempt": "2026-12-02T23:16:17+01:00",
+  "lastSuccess": "2026-12-03T02:00:56+01:00",
+  "lastAttempt": "2026-12-03T02:00:56+01:00",
   "error": false,
-  "fromDate": "2026-12-02",
-  "throughDate": "2026-12-15"
+  "fromDate": "2026-12-03",
+  "throughDate": "2026-12-16"
 }
