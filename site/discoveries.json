@@ -708,6 +708,149 @@
       "detailText": "Součástí programu jsou dynamická pole a kombinování funkcí FILTER, SORT a UNIQUE.",
       "price": "7 490 Kč s DPH",
       "admission": "Prezenční výuka. Přihlášení přes objednávku na webu pořadatele."
+    },
+    {
+      "id": "folklor-polsko-varsava-svatecni-iluminace-2026-12-04",
+      "sourceId": "folklor-polsko",
+      "title": "Świąteczna iluminacja w Warszawie",
+      "date": "2026-12-04",
+      "time": "",
+      "city": "Varšava",
+      "venue": "Staré a Nové Město, Královská cesta a centrum Varšavy",
+      "country": "PL",
+      "scope": "near",
+      "type": "Světlo a folklor",
+      "topics": [
+        "svetlo"
+      ],
+      "description": "Večerní světelná trasa představuje varšavské pověsti. U Zámeckého náměstí se rozsvítí Bazilišek a Kamenný medvěd, na Novém Městě se objeví Zlatá kachna, Wars a Sawa.",
+      "url": "https://warszawa19115.pl/-/iluminacja-w-warszawie",
+      "addedAt": "2026-12-03T02:00:11+01:00",
+      "endDate": "2027-02-14",
+      "detailText": "Na fasádě paláce Staszica se promítá videomapping s animací a hudbou. Trasa pokračuje z historického centra na Plac Centralny a do Świętokrzyského parku.",
+      "admission": "Instalace jsou ve veřejném prostoru."
+    },
+    {
+      "id": "folklor-cesko-svojanov-certobrani-2026-12-04",
+      "sourceId": "folklor-cesko",
+      "title": "Svojanovské čertobraní",
+      "date": "2026-12-04",
+      "time": "15:00",
+      "city": "Svojanov",
+      "venue": "Hrad Svojanov",
+      "country": "CZ",
+      "scope": "cz",
+      "type": "Světlo a folklor",
+      "topics": [],
+      "description": "V hradním sklepení děti potkají čerty a můžou si vyzkoušet zkoušky odvahy. Návštěvu lze spojit s mikulášskou nadílkou a tvořivými dílnami.",
+      "url": "https://svojanov.cz/akce-a-aktuality/?id=svojanovske-certobrani&z=akce-1556",
+      "addedAt": "2026-12-03T02:00:11+01:00",
+      "price": "150 Kč děti 3–15 let, 100 Kč dospělí, studenti a senioři",
+      "admission": "Do sklepení se vstupuje průběžně do 20:00 bez rezervace času. Na setkání s Mikulášem je nutná rezervace konkrétního času."
+    },
+    {
+      "id": "folklor-cesko-svojanov-certobrani-2026-12-05",
+      "sourceId": "folklor-cesko",
+      "title": "Svojanovské čertobraní",
+      "date": "2026-12-05",
+      "time": "10:00",
+      "city": "Svojanov",
+      "venue": "Hrad Svojanov",
+      "country": "CZ",
+      "scope": "cz",
+      "type": "Světlo a folklor",
+      "topics": [],
+      "description": "V hradním sklepení děti potkají čerty a můžou si vyzkoušet zkoušky odvahy. Návštěvu lze spojit s mikulášskou nadílkou a tvořivými dílnami.",
+      "url": "https://svojanov.cz/akce-a-aktuality/?id=svojanovske-certobrani&z=akce-1556",
+      "addedAt": "2026-12-03T02:00:11+01:00",
+      "price": "150 Kč děti 3–15 let, 100 Kč dospělí, studenti a senioři",
+      "admission": "Do sklepení se vstupuje průběžně do 20:00 bez rezervace času. Na setkání s Mikulášem je nutná rezervace konkrétního času."
+    },
+    {
+      "id": "kjm-ma21-babicka-kunsthistoricka-detektivka-2026-12-09",
+      "sourceId": "kjm-ma21",
+      "title": "Lenka Babická: Kunsthistorická detektivka",
+      "date": "2026-12-09",
+      "time": "17:00",
+      "city": "Brno",
+      "venue": "Ústřední knihovna Jiřího Mahena, velký sál v 5. patře",
+      "country": "CZ",
+      "scope": "cz",
+      "type": "Přednášky a debaty",
+      "topics": [
+        "hoste"
+      ],
+      "description": "Lenka Babická z Národní galerie Praha ukáže, co sběratelská razítka a poznámky na rubu grafik prozrazují o původu děl ze sbírky rodiny Klazarů.",
+      "url": "https://www.kjm.cz/akce/lenka-babicka-kunsthistoricka-detektivka",
+      "addedAt": "2026-12-03T02:00:11+01:00",
+      "detailText": "Přednáška sleduje cesty grafických listů mezi Dvorem Králové, Brnem, Vídní a Prahou a přibližuje sběratelství prací na papíře v 19. století."
+    },
+    {
+      "id": "kjm-ma21-frantisek-hamada-primas-2026-12-10",
+      "sourceId": "kjm-ma21",
+      "title": "František Hamada – Primáš a člověk",
+      "date": "2026-12-10",
+      "time": "17:00",
+      "city": "Brno",
+      "venue": "Ústřední knihovna Jiřího Mahena, velký sál v 5. patře",
+      "country": "CZ",
+      "scope": "cz",
+      "type": "Světlo a folklor",
+      "topics": [
+        "hudba",
+        "hoste"
+      ],
+      "description": "Jiří Plocek představí knihu o Františku Hamadovi, spoluzakladateli Hradišťanu. Přiblíží jeho hudební dráhu i to, jak se v ní odrážely dějiny slováckého folkloru ve 20. století.",
+      "url": "https://www.kjm.cz/akce/frantisek-hamada-primas-a-clovek",
+      "addedAt": "2026-12-03T02:00:11+01:00"
+    },
+    {
+      "id": "diana-vera-bodymechanika-2026-12-13",
+      "sourceId": "diana-vera",
+      "title": "Dominance provazem a vlastním tělem aneb lekce z bodymechaniky",
+      "date": "2026-12-13",
+      "time": "11:00",
+      "city": "Praha",
+      "venue": "Alive Kinbaku Dojo, Letná",
+      "country": "CZ",
+      "scope": "cz",
+      "type": "Kink a shibari",
+      "topics": [
+        "kink",
+        "kurzy",
+        "prakticke"
+      ],
+      "description": "Diana Vera střídá ukázky, výklad a práci ve dvojicích. Účastníci si vyzkoušejí vedení pohybu provazem a dotekem a procvičí komunikaci o intenzitě a hranicích.",
+      "url": "https://dianavera.com/event/domiance-provazem-a-vlastnim-telem/",
+      "addedAt": "2026-12-03T02:00:11+01:00",
+      "price": "1 800 Kč za osobu",
+      "admission": "Rezervace předem. Kurz je pro mírně pokročilé se základy shibari. Dvojice potřebuje dvě vstupenky. Jednotlivci mají před nákupem kontaktovat lektorku a domluvit si dvojici."
+    },
+    {
+      "id": "ritualy-cesko-aumakua-zimni-slunovrat-2026-12-21",
+      "sourceId": "ritualy-cesko",
+      "title": "Zimní Slunovrat",
+      "date": "2026-12-21",
+      "time": "17:00",
+      "city": "Praha",
+      "venue": "Aumakua centrum, Praha-Běchovice",
+      "country": "CZ",
+      "scope": "cz",
+      "type": "Pohanství a rituály",
+      "topics": [
+        "ritualy"
+      ],
+      "description": "Večerní kruh v Aumakua centru je věnovaný rituálnímu uzavření končícího roku. Účastníci mohou v kruhu zhodnotit uplynulý rok a formulovat vlastní záměr pro ten příští.",
+      "url": "https://www.aumakua.cz/udalost/slunovrat/",
+      "addedAt": "2026-12-03T02:00:11+01:00",
+      "admission": "Otevřený kruh. Přihlášení prostřednictvím formuláře na stránce pořadatele."
+    }
+  ],
+  "failures": [
+    {
+      "sourceId": "kjm-ma21",
+      "at": "2026-12-03T02:00:11+01:00",
+      "message": "Konfigurovanou adresu knihvnici.kjm.cz/ma21 se opakovaně nepodařilo načíst. Program je dostupný na www.kjm.cz/ma21."
     }
   ]
 }
