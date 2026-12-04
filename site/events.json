@@ -35,7 +35,8 @@
     "krvavý měsíc": "Komorní tragikomedie o vlivu luny na lidské chování. Hlavní postava byla napsaná pro Petra Bláhu a původní songy…",
     "r/evoluce": "Jak naše životy ovlivňuje umělá inteligence? Nestojíme na prahu digitálního diktátorství? Režisérka a dramatička izraelského původu Yael Ronen…",
     "čertova stěna": "Kdo by netoužil po pravé lásce… výjimkou není ani stárnoucí pan Vok z Rožmberka, ale najít ji zatím…",
-    "písňový recitál pavly vykopalové": "Adventní čas to není jen Jan Jakub Ryba a jeho Česká mše vánoční, i když ani ten nebude…"
+    "písňový recitál pavly vykopalové": "Adventní čas to není jen Jan Jakub Ryba a jeho Česká mše vánoční, i když ani ten nebude…",
+    "nabucco": "Je Verdiho slavný Nabucco jen operou o touze po svobodě? Inscenace Jiřího Heřmana nabízí poutavý pohled na příběh…"
   },
   "events": [
     {
@@ -333,7 +334,7 @@
       "category": "Balet",
       "url": "https://www.ndbrno.cz/program/louskacek-5/",
       "cancelled": false,
-      "ticket": "",
+      "ticket": "4421898",
       "show": "louskáček",
       "missing": false
     },
@@ -359,7 +360,7 @@
       "category": "Balet",
       "url": "https://www.ndbrno.cz/program/louskacek-4/",
       "cancelled": false,
-      "ticket": "",
+      "ticket": "4223547",
       "show": "louskáček",
       "missing": false
     },
@@ -684,7 +685,7 @@
       "category": "Balet",
       "url": "https://www.ndbrno.cz/program/louskacek-9/",
       "cancelled": false,
-      "ticket": "4223606",
+      "ticket": "",
       "show": "louskáček",
       "missing": false
     },
@@ -710,7 +711,7 @@
       "category": "Balet",
       "url": "https://www.ndbrno.cz/program/louskacek-10/",
       "cancelled": false,
-      "ticket": "",
+      "ticket": "4223615",
       "show": "louskáček",
       "missing": false
     },
@@ -817,9 +818,45 @@
       "ticket": "4427250",
       "show": "písňový recitál pavly vykopalové",
       "missing": false
+    },
+    {
+      "id": "c714d95f9f8476e032c1",
+      "date": "2026-12-17",
+      "time": "19:00",
+      "title": "Maryša",
+      "venue": "Mahenovo divadlo",
+      "category": "Činohra",
+      "url": "https://www.ndbrno.cz/program/marysa-5/",
+      "cancelled": false,
+      "ticket": "4634262",
+      "show": "maryša",
+      "missing": false
+    },
+    {
+      "id": "58d7b8461c7b99d7299b",
+      "date": "2026-12-17",
+      "time": "19:00",
+      "title": "Nabucco",
+      "venue": "Janáčkovo divadlo",
+      "category": "Opera",
+      "url": "https://www.ndbrno.cz/program/nabucco-4/",
+      "cancelled": false,
+      "ticket": "4223619",
+      "show": "nabucco",
+      "missing": false
     }
   ],
   "feed": [
+    {
+      "kind": "new",
+      "event": "c714d95f9f8476e032c1",
+      "at": "2026-12-04T02:37:31+01:00"
+    },
+    {
+      "kind": "new",
+      "event": "58d7b8461c7b99d7299b",
+      "at": "2026-12-04T02:37:31+01:00"
+    },
     {
       "kind": "new",
       "event": "9708113dc6f776198976",
@@ -1134,9 +1171,9 @@
       "at": "2026-11-27T19:04:02+01:00"
     }
   ],
-  "lastSuccess": "2026-12-03T02:00:56+01:00",
-  "lastAttempt": "2026-12-03T02:00:56+01:00",
+  "lastSuccess": "2026-12-04T02:37:31+01:00",
+  "lastAttempt": "2026-12-04T02:37:31+01:00",
   "error": false,
-  "fromDate": "2026-12-03",
-  "throughDate": "2026-12-16"
+  "fromDate": "2026-12-04",
+  "throughDate": "2026-12-17"
 }
