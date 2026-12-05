@@ -2956,8 +2956,8 @@
         }
       ],
       "lastSuccess": "2026-12-04T02:37:38+01:00",
-      "lastAttempt": "2026-12-04T02:37:38+01:00",
-      "error": false
+      "lastAttempt": "2026-12-05T09:40:01+01:00",
+      "error": true
     },
     "jic": {
       "events": [
@@ -3052,8 +3052,8 @@
           "addedAt": "2026-12-02T23:16:28+01:00"
         }
       ],
-      "lastSuccess": "2026-12-04T02:37:38+01:00",
-      "lastAttempt": "2026-12-04T02:37:38+01:00",
+      "lastSuccess": "2026-12-05T09:40:01+01:00",
+      "lastAttempt": "2026-12-05T09:40:01+01:00",
       "error": false
     },
     "kumst": {
@@ -3167,8 +3167,8 @@
           "addedAt": "2026-12-01T17:52:53+01:00"
         }
       ],
-      "lastSuccess": "2026-12-04T02:37:38+01:00",
-      "lastAttempt": "2026-12-04T02:37:38+01:00",
+      "lastSuccess": "2026-12-05T09:40:01+01:00",
+      "lastAttempt": "2026-12-05T09:40:01+01:00",
       "error": false
     },
     "nicom": {
@@ -3314,8 +3314,8 @@
           "addedAt": "2026-12-04T02:37:38+01:00"
         }
       ],
-      "lastSuccess": "2026-12-04T02:37:38+01:00",
-      "lastAttempt": "2026-12-04T02:37:38+01:00",
+      "lastSuccess": "2026-12-05T09:40:01+01:00",
+      "lastAttempt": "2026-12-05T09:40:01+01:00",
       "error": false
     },
     "sono": {
@@ -3833,6 +3833,24 @@
           "addedAt": "2026-11-27T22:36:15+01:00"
         },
         {
+          "id": "sono-437d05a79ab2621258",
+          "sourceId": "sono",
+          "title": "Julian Lage Quartet",
+          "date": "2027-02-16",
+          "time": "19:30",
+          "city": "Brno",
+          "venue": "Sono Centrum",
+          "country": "CZ",
+          "scope": "cz",
+          "type": "Hudba",
+          "topics": [
+            "hoste"
+          ],
+          "url": "https://www.sono.cz/event/julian-lage-quartet/",
+          "description": "Příběh kalifornského rodáka přitom začal jako z učebnice pro zázračné děti. Už v osmi letech o něm natočili dokument Jules at Eight, v devíti jamoval na pódiu s Carlosem Santanou,…",
+          "addedAt": "2026-12-05T09:40:01+01:00"
+        },
+        {
           "id": "sono-72113cce0cce45ccb7",
           "sourceId": "sono",
           "title": "LABUTÍ JEZERO - GRAND ROYAL CLASSIC BALLET",
@@ -3879,6 +3897,22 @@
           "url": "https://www.sono.cz/event/gruzinsky-balet-aphkhazeti/",
           "description": "APHKHAZETI – Gruzínský národní balet se živým pěveckým sborem a orchestrem",
           "addedAt": "2026-12-01T17:52:53+01:00"
+        },
+        {
+          "id": "sono-b16af7e8ef36168777",
+          "sourceId": "sono",
+          "title": "John Scofield Combo 75",
+          "date": "2027-02-28",
+          "time": "19:30",
+          "city": "Brno",
+          "venue": "Sono Centrum",
+          "country": "CZ",
+          "scope": "cz",
+          "type": "Hudba",
+          "topics": [],
+          "url": "https://www.sono.cz/event/john-scofield-combo-75/",
+          "description": "Málokterý hudebník dokázal propojit jazzové myšlení se syrovostí blues a rocku tak přirozeně jako John Scofield. Tento trojnásobný držitel Grammy a mistr nezaměnitelného, lehce…",
+          "addedAt": "2026-12-05T09:40:01+01:00"
         },
         {
           "id": "sono-4c55b912ae405dbb7e",
@@ -3943,6 +3977,22 @@
           "url": "https://www.sono.cz/event/kamelot/",
           "description": "KAMELOT přijíždí představit svoji desku „Dark Asylum“ v březnu 2027 do BRNA!",
           "addedAt": "2026-11-27T22:36:15+01:00"
+        },
+        {
+          "id": "sono-a7c5dd03aa3703b866",
+          "sourceId": "sono",
+          "title": "Stella Cole",
+          "date": "2027-03-21",
+          "time": "19:30",
+          "city": "Brno",
+          "venue": "Sono Centrum",
+          "country": "CZ",
+          "scope": "cz",
+          "type": "Hudba",
+          "topics": [],
+          "url": "https://www.sono.cz/event/stella-cole/",
+          "description": "Americká zpěvačka Stella Cole má dar přenést každý koncertní sál jedním nadechnutím do oslnivé éry klasických hollywoodských muzikálů a noblesních newyorských jazzových klubů.…",
+          "addedAt": "2026-12-05T09:40:01+01:00"
         },
         {
           "id": "sono-db9ae37d37ffc5fec6",
@@ -4219,14 +4269,14 @@
           "addedAt": "2026-11-27T22:36:15+01:00"
         }
       ],
-      "lastSuccess": "2026-12-04T02:37:38+01:00",
-      "lastAttempt": "2026-12-04T02:37:38+01:00",
+      "lastSuccess": "2026-12-05T09:40:01+01:00",
+      "lastAttempt": "2026-12-05T09:40:01+01:00",
       "error": false
     },
     "light-move": {
       "events": [],
-      "lastSuccess": "2026-12-04T02:37:38+01:00",
-      "lastAttempt": "2026-12-04T02:37:38+01:00",
+      "lastSuccess": "2026-12-05T09:40:01+01:00",
+      "lastAttempt": "2026-12-05T09:40:01+01:00",
       "error": false
     },
     "torchlight": {
@@ -4250,8 +4300,8 @@
           "addedAt": "2026-11-27T22:31:59+01:00"
         }
       ],
-      "lastSuccess": "2026-12-04T02:37:38+01:00",
-      "lastAttempt": "2026-12-04T02:37:38+01:00",
+      "lastSuccess": "2026-12-05T09:40:01+01:00",
+      "lastAttempt": "2026-12-05T09:40:01+01:00",
       "error": false
     },
     "up-helly-aa": {
@@ -4275,8 +4325,8 @@
           "addedAt": "2026-11-27T22:31:59+01:00"
         }
       ],
-      "lastSuccess": "2026-12-04T02:37:38+01:00",
-      "lastAttempt": "2026-12-04T02:37:38+01:00",
+      "lastSuccess": "2026-12-05T09:40:01+01:00",
+      "lastAttempt": "2026-12-05T09:40:01+01:00",
       "error": false
     },
     "amsterdam-light": {
@@ -4301,9 +4351,9 @@
           "addedAt": "2026-11-27T22:31:59+01:00"
         }
       ],
-      "lastSuccess": "2026-12-03T02:01:31+01:00",
-      "lastAttempt": "2026-12-04T02:37:38+01:00",
-      "error": true
+      "lastSuccess": "2026-12-05T09:40:01+01:00",
+      "lastAttempt": "2026-12-05T09:40:01+01:00",
+      "error": false
     },
     "fablab": {
       "events": [
@@ -4660,8 +4710,8 @@
           "addedAt": "2026-12-04T02:37:38+01:00"
         }
       ],
-      "lastSuccess": "2026-12-04T02:37:38+01:00",
-      "lastAttempt": "2026-12-04T02:37:38+01:00",
+      "lastSuccess": "2026-12-05T09:40:01+01:00",
+      "lastAttempt": "2026-12-05T09:40:01+01:00",
       "error": false
     },
     "gopas": {
@@ -4747,14 +4797,14 @@
           "addedAt": "2026-11-27T23:12:20+01:00"
         }
       ],
-      "lastSuccess": "2026-12-04T02:37:38+01:00",
-      "lastAttempt": "2026-12-04T02:37:38+01:00",
+      "lastSuccess": "2026-12-05T09:40:01+01:00",
+      "lastAttempt": "2026-12-05T09:40:01+01:00",
       "error": false
     },
     "wianki": {
       "events": [],
-      "lastSuccess": "2026-12-04T02:37:38+01:00",
-      "lastAttempt": "2026-12-04T02:37:38+01:00",
+      "lastSuccess": "2026-12-05T09:40:01+01:00",
+      "lastAttempt": "2026-12-05T09:40:01+01:00",
       "error": false
     },
     "pisklata": {
@@ -4779,8 +4829,8 @@
           "addedAt": "2026-11-27T23:16:42+01:00"
         }
       ],
-      "lastSuccess": "2026-12-04T02:37:38+01:00",
-      "lastAttempt": "2026-12-04T02:37:38+01:00",
+      "lastSuccess": "2026-12-05T09:40:01+01:00",
+      "lastAttempt": "2026-12-05T09:40:01+01:00",
       "error": false
     },
     "bad-reputation": {
@@ -5184,8 +5234,8 @@
           "addedAt": "2026-11-27T23:12:20+01:00"
         }
       ],
-      "lastSuccess": "2026-12-04T02:37:38+01:00",
-      "lastAttempt": "2026-12-04T02:37:38+01:00",
+      "lastSuccess": "2026-12-05T09:40:01+01:00",
+      "lastAttempt": "2026-12-05T09:40:01+01:00",
       "error": false
     },
     "predator": {
@@ -5281,8 +5331,8 @@
           "addedAt": "2026-11-27T23:12:20+01:00"
         }
       ],
-      "lastSuccess": "2026-12-04T02:37:38+01:00",
-      "lastAttempt": "2026-12-04T02:37:38+01:00",
+      "lastSuccess": "2026-12-05T09:40:01+01:00",
+      "lastAttempt": "2026-12-05T09:40:01+01:00",
       "error": false
     },
     "spartan-cz": {
@@ -5324,8 +5374,8 @@
           "addedAt": "2026-11-27T23:12:20+01:00"
         }
       ],
-      "lastSuccess": "2026-12-04T02:37:38+01:00",
-      "lastAttempt": "2026-12-04T02:37:38+01:00",
+      "lastSuccess": "2026-12-05T09:40:01+01:00",
+      "lastAttempt": "2026-12-05T09:40:01+01:00",
       "error": false
     },
     "spartan-sk": {
@@ -5423,31 +5473,12 @@
           "addedAt": "2026-11-27T23:12:23+01:00"
         }
       ],
-      "lastSuccess": "2026-12-04T02:37:38+01:00",
-      "lastAttempt": "2026-12-04T02:37:38+01:00",
+      "lastSuccess": "2026-12-05T09:40:01+01:00",
+      "lastAttempt": "2026-12-05T09:40:01+01:00",
       "error": false
     },
     "naucmese": {
       "events": [
-        {
-          "id": "naucmese-dcc0b86c4da5cf930b",
-          "sourceId": "naucmese",
-          "title": "Vánoční zpívání: Rybovka pro ženské hlasy",
-          "date": "2026-12-04",
-          "time": "",
-          "city": "Praha",
-          "venue": "",
-          "country": "CZ",
-          "scope": "cz",
-          "type": "Praktické dovednosti",
-          "topics": [
-            "prakticke",
-            "kurzy"
-          ],
-          "url": "https://www.naucmese.cz/kurz/vanocni-zpivani-rybovka-pro-zenske-hlasy",
-          "description": "Láká vás přidat se k těm, co na Vánoce zpívají „Rybovku“? Česká mše Vánoční Jana Jakuba Ryby má mnoho provedení po celé České republice, ke kterých se můžete přidat a už vás…",
-          "addedAt": "2026-11-27T23:15:06+01:00"
-        },
         {
           "id": "naucmese-6e5c778b8a36842943",
           "sourceId": "naucmese",
@@ -5962,8 +5993,8 @@
           "addedAt": "2026-11-27T23:15:06+01:00"
         }
       ],
-      "lastSuccess": "2026-12-04T02:37:38+01:00",
-      "lastAttempt": "2026-12-04T02:37:38+01:00",
+      "lastSuccess": "2026-12-05T09:40:01+01:00",
+      "lastAttempt": "2026-12-05T09:40:01+01:00",
       "error": false
     },
     "olomouc-tourism": {
@@ -5984,7 +6015,7 @@
           "description": "Milí čtenáři, již tradičně se začátkem nového roku vznikla i nová knižní výzva. Neváhejte se zapojit a opět s námi sdílejte svoje knižní tipy.…",
           "endDate": "2026-12-31",
           "organizerUrl": "https://kmol.cz/29151-ctenarska-vyzva-2026/",
-          "detailCheckedAt": "2026-11-28T00:59:28+01:00",
+          "detailCheckedAt": "2026-12-05T09:40:01+01:00",
           "addedAt": "2026-11-28T00:30:44+01:00"
         },
         {
@@ -6003,7 +6034,7 @@
           "description": "Trénování mozku zábavnou formou prostřednictvím řešení různých úkolů, lekce na sebe nenavazují.",
           "endDate": "2026-12-07",
           "organizerUrl": "https://prorodinu.olomouc.eu",
-          "detailCheckedAt": "2026-11-28T00:59:28+01:00",
+          "detailCheckedAt": "2026-12-05T09:40:01+01:00",
           "addedAt": "2026-11-28T00:30:44+01:00"
         },
         {
@@ -6022,7 +6053,7 @@
           "description": "Cvičení pro seniory s Českou asociací Sport pro všechny.",
           "endDate": "2026-12-25",
           "organizerUrl": "https://prorodinu.olomouc.eu",
-          "detailCheckedAt": "2026-11-28T00:59:28+01:00",
+          "detailCheckedAt": "2026-12-05T09:40:01+01:00",
           "addedAt": "2026-11-28T00:30:44+01:00"
         },
         {
@@ -6041,7 +6072,7 @@
           "description": "Cvičení pro rodiče s dětmi (1-3 roky) s Terezou Hýskovou.",
           "endDate": "2026-12-18",
           "organizerUrl": "https://prorodinu.olomouc.eu",
-          "detailCheckedAt": "2026-11-28T00:59:28+01:00",
+          "detailCheckedAt": "2026-12-05T09:40:01+01:00",
           "addedAt": "2026-11-28T00:30:44+01:00"
         },
         {
@@ -6060,7 +6091,7 @@
           "description": "Termíny a bližší informace naleznete v rezervačním systému aktivni.olomouc.eu .",
           "endDate": "2026-12-18",
           "organizerUrl": "https://prorodinu.olomouc.eu",
-          "detailCheckedAt": "2026-11-28T00:59:28+01:00",
+          "detailCheckedAt": "2026-12-05T09:40:01+01:00",
           "addedAt": "2026-11-28T00:30:44+01:00"
         },
         {
@@ -6079,7 +6110,7 @@
           "description": "Cvičení pro zdravá záda, aneb aby záda nebolela.",
           "endDate": "2026-12-21",
           "organizerUrl": "https://prorodinu.olomouc.eu",
-          "detailCheckedAt": "2026-11-28T00:59:28+01:00",
+          "detailCheckedAt": "2026-12-05T09:40:01+01:00",
           "addedAt": "2026-11-28T00:30:44+01:00"
         },
         {
@@ -6098,7 +6129,7 @@
           "description": "Line dance nejen pro seniory s Centrem pohybu Olomouc.",
           "endDate": "2026-12-18",
           "organizerUrl": "https://prorodinu.olomouc.eu",
-          "detailCheckedAt": "2026-11-28T00:59:28+01:00",
+          "detailCheckedAt": "2026-12-05T09:40:01+01:00",
           "addedAt": "2026-11-28T00:30:44+01:00"
         },
         {
@@ -6117,7 +6148,7 @@
           "description": "Jak hra funguje? V knihovně se nacházejí knihy, které jsou na hřbetu označeny žlutozelenou samolepkou (perlorodky). Soutěžící nahlásí své jméno knihovnici, zvolí si přezdívku…",
           "endDate": "2027-01-30",
           "organizerUrl": "https://kmol.cz/29307-lovci-perel-2026-2027/",
-          "detailCheckedAt": "2026-11-28T00:59:28+01:00",
+          "detailCheckedAt": "2026-12-05T09:40:01+01:00",
           "addedAt": "2026-11-28T00:30:44+01:00"
         },
         {
@@ -6136,7 +6167,7 @@
           "description": "Jak vznikla města, písmo, obchod nebo náboženství? Jaké principy spojují civilizace napříč časem a kontinenty? Na tyto otázky hledá odpovědi výstava Pilíře civilizace.",
           "endDate": "2027-07-30",
           "organizerUrl": "https://www.vmo.cz/vystavy/252/pilire-civilizace",
-          "detailCheckedAt": "2026-11-28T00:59:28+01:00",
+          "detailCheckedAt": "2026-12-05T09:40:01+01:00",
           "addedAt": "2026-11-28T00:30:44+01:00"
         },
         {
@@ -6155,7 +6186,7 @@
           "description": "Soutěžní arch najdete v prostorách oddělení pro dospělé čtenáře nebo jako online formulář zde:",
           "endDate": "2026-12-31",
           "organizerUrl": "https://kmol.cz/akce/soutez-o-knihu-petry-klabouchove/",
-          "detailCheckedAt": "2026-11-28T00:59:28+01:00",
+          "detailCheckedAt": "2026-12-05T09:40:01+01:00",
           "addedAt": "2026-11-28T00:30:44+01:00"
         },
         {
@@ -6174,7 +6205,7 @@
           "description": "Výstava prací studentů střední školy grafiky a médií Olomouc.",
           "endDate": "2026-12-29",
           "organizerUrl": "https://kmol.cz/akce/vystava-studentu-sgmo/",
-          "detailCheckedAt": "2026-11-28T00:59:28+01:00",
+          "detailCheckedAt": "2026-12-05T09:40:01+01:00",
           "addedAt": "2026-11-28T00:30:44+01:00"
         },
         {
@@ -6193,7 +6224,7 @@
           "description": "Kolekce, vyznačující se výjimečným kurátorským citem a otevřeností, zahrnuje téměř sto autorů a autorek napříč generacemi a médii – od malby, kresby a sochy…",
           "endDate": "2027-02-07",
           "organizerUrl": "https://muo.cz/vystavy/soucasne-zavislosti/",
-          "detailCheckedAt": "2026-11-28T00:59:28+01:00",
+          "detailCheckedAt": "2026-12-05T09:40:01+01:00",
           "addedAt": "2026-11-28T00:30:44+01:00"
         },
         {
@@ -6212,7 +6243,7 @@
           "description": "Výstava a obsáhlá doprovodná publikace završí „volnou trilogii“, která postupně mapuje výtvarné dění na střední Moravě od roku 1945 až do současnosti. Naváže tak…",
           "endDate": "2027-03-14",
           "organizerUrl": "https://muo.cz/vystavy/kvarky-a-skvarky/",
-          "detailCheckedAt": "2026-11-28T00:59:28+01:00",
+          "detailCheckedAt": "2026-12-05T09:40:01+01:00",
           "addedAt": "2026-11-28T00:30:44+01:00"
         },
         {
@@ -6231,7 +6262,7 @@
           "description": "Výstava Paměť není archiv vznikla jako součást výzkumného a výstavního projektu Kvarky a škvarky: Olomoucká výtvarná scéna a příbuzné zóny 1990–2020+. Projekt doprovozený odbornou…",
           "endDate": "2027-03-21",
           "organizerUrl": "https://muo.cz/vystavy/kvarky-a-skvarky/",
-          "detailCheckedAt": "2026-11-28T00:59:28+01:00",
+          "detailCheckedAt": "2026-12-05T09:40:01+01:00",
           "addedAt": "2026-11-28T00:30:44+01:00"
         },
         {
@@ -6250,7 +6281,7 @@
           "description": "Výstava časově a tematicky navazuje na oceňovaný projekt z roku 2022, který byl zaměřený na české sakrální umění v letech 1948-1989. Připravovaná výstava a…",
           "endDate": "2027-03-14",
           "organizerUrl": "https://muo.cz/vystavy/posvatne-umeni-v-dobe-komerce/",
-          "detailCheckedAt": "2026-11-28T01:23:11+01:00",
+          "detailCheckedAt": "2026-12-05T09:40:01+01:00",
           "addedAt": "2026-11-28T00:30:44+01:00"
         },
         {
@@ -6684,7 +6715,7 @@
           "description": "Zveme vás na příjemné setkání s autorkou Ludmilou E. Čapkovou, která nám představí svou knihu Důchodkyně, nedejte se aneb Lásky jedné šedovlásky a podělí…",
           "endDate": "2026-12-18",
           "organizerUrl": "https://artrubikon.com/udalosti/autorska-beseda-s-ludmilou-e-capkovou-duchodkyne-nedejte-se",
-          "detailCheckedAt": "2026-11-28T00:59:28+01:00",
+          "detailCheckedAt": "2026-12-05T09:40:01+01:00",
           "addedAt": "2026-11-28T00:30:44+01:00"
         },
         {
@@ -6783,61 +6814,6 @@
           "addedAt": "2026-11-28T00:30:44+01:00"
         },
         {
-          "id": "olomouc-tourism-3f29b411fb0c67a38f",
-          "sourceId": "olomouc-tourism",
-          "title": "Vánoční prohlídky ve Vile Primavesi",
-          "date": "2026-12-04",
-          "time": "14:00",
-          "city": "Olomouc",
-          "venue": "Vila Primavesi, Univerzitní 7, Olomouc",
-          "country": "CZ",
-          "scope": "cz",
-          "type": "Výstavy",
-          "topics": [],
-          "url": "https://tourism.olomouc.eu/akce/vanocni-prohlidky-ve-vile-primavesi-34/",
-          "description": "Zažijte jedinečnou atmosféru adventu v secesní perle Olomouce! Vila Primavesi, národní kulturní památka a bývalé rodinné sídlo významných mecenášů umění, se i letos otevře…",
-          "organizerUrl": "https://www.vilaprimavesi.cz/prohlidky",
-          "detailCheckedAt": "2026-11-28T01:38:22+01:00",
-          "endTime": "18:00",
-          "addedAt": "2026-11-28T00:30:44+01:00"
-        },
-        {
-          "id": "olomouc-tourism-996bd12193a271297c",
-          "sourceId": "olomouc-tourism",
-          "title": "MS Word",
-          "date": "2026-12-04",
-          "time": "15:00",
-          "city": "Olomouc",
-          "venue": "Náměstí republiky 1, edukační centrum",
-          "country": "CZ",
-          "scope": "cz",
-          "type": "Kurzy a dovednosti",
-          "topics": [],
-          "url": "https://tourism.olomouc.eu/akce/ms-word-4/",
-          "description": "Vzdělávací kurz pro mírně pokročilé (nutnost umět ovládat a používat PC). Základní seznámení s tvorbou dokumentů, práce s textem, vkládání obrázků.",
-          "detailCheckedAt": "2026-11-28T00:59:28+01:00",
-          "addedAt": "2026-11-28T00:30:44+01:00"
-        },
-        {
-          "id": "olomouc-tourism-5a8a46f25b59eac836",
-          "sourceId": "olomouc-tourism",
-          "title": "Fjord",
-          "date": "2026-12-04",
-          "time": "17:00",
-          "city": "Olomouc",
-          "venue": "Minikino Čekárna",
-          "country": "CZ",
-          "scope": "cz",
-          "type": "Kino",
-          "topics": [],
-          "url": "https://tourism.olomouc.eu/akce/fjord-4/",
-          "description": "Mladá rumunsko-norská rodina Gheorgiových (Renate Reinsve a Sebastian Stan) se usadí v odlehlé vesnici u norských fjordů, kde hledá nový začátek. Vřelé přijetí ze…",
-          "organizerUrl": "https://cekarnaolomouc.cz/produkt/fjord-3/",
-          "detailCheckedAt": "2026-11-29T02:03:27+01:00",
-          "endTime": "19:00",
-          "addedAt": "2026-11-28T00:30:44+01:00"
-        },
-        {
           "id": "olomouc-tourism-f9620f0299d4f0455b",
           "sourceId": "olomouc-tourism",
           "title": "Jenkin van Zyl: Lost Property",
@@ -6874,119 +6850,6 @@
           "organizerUrl": "https://www.xy.nacucky.cz",
           "detailCheckedAt": "2026-12-01T17:52:53+01:00",
           "addedAt": "2026-12-01T17:52:53+01:00"
-        },
-        {
-          "id": "olomouc-tourism-b90ca1ee2a9d7f382c",
-          "sourceId": "olomouc-tourism",
-          "title": "Vila Primavesi, domov vídeňské herečky Eugenie Primavesi",
-          "date": "2026-12-04",
-          "time": "18:00",
-          "city": "Olomouc",
-          "venue": "Vila Primavesi, Univerzitní 7, Olomouc",
-          "country": "CZ",
-          "scope": "cz",
-          "type": "Výstavy",
-          "topics": [],
-          "url": "https://tourism.olomouc.eu/akce/vila-primavesi-domov-videnske-herecky-eugenie-primavesi-4/",
-          "description": "Jedná se o prohlídku historických prostor vily s důrazem na osobnost a život Eugenie Primavesi, herečky a významné kulturní osobnosti Olomouce z počátku 20.…",
-          "organizerUrl": "https://www.vilaprimavesi.cz/prohlidka-eugenie-primavesi/",
-          "detailCheckedAt": "2026-11-28T01:38:22+01:00",
-          "endTime": "19:00",
-          "addedAt": "2026-11-28T00:30:44+01:00"
-        },
-        {
-          "id": "olomouc-tourism-0de033af348f2936aa",
-          "sourceId": "olomouc-tourism",
-          "title": "Vánoční koncert",
-          "date": "2026-12-04",
-          "time": "18:00",
-          "city": "Olomouc",
-          "venue": "Galerie Šantovka Olomouc",
-          "country": "CZ",
-          "scope": "cz",
-          "type": "Hudba",
-          "topics": [],
-          "url": "https://tourism.olomouc.eu/akce/vanocni-koncert-3/",
-          "description": "Přijďte se naladit na vánoční atmosféru a užít si to nejlepší ze světové populární hudby v podání symfonického orchestru, sborů a sólistů.",
-          "detailCheckedAt": "2026-11-28T01:38:22+01:00",
-          "endTime": "20:00",
-          "addedAt": "2026-11-28T00:30:44+01:00"
-        },
-        {
-          "id": "olomouc-tourism-17cab57f86fbc2270a",
-          "sourceId": "olomouc-tourism",
-          "title": "Lea Vítková zve na… Mikulášskou nadílku",
-          "date": "2026-12-04",
-          "time": "18:30",
-          "city": "Olomouc",
-          "venue": "Arcidiecézní muzeum Olomouc",
-          "country": "CZ",
-          "scope": "cz",
-          "type": "Hudba",
-          "topics": [],
-          "url": "https://tourism.olomouc.eu/akce/lea-vitkova-zve-na-mikulasskou-nadilku/",
-          "description": "Účinkují Lea Vítková, Jiří Přibyl, Lucie Kaucká.",
-          "organizerUrl": "https://muo.cz/program/lea-vitkova-zve-na-mikulasskou-nadilku/",
-          "detailCheckedAt": "2026-11-28T01:38:22+01:00",
-          "endTime": "20:30",
-          "addedAt": "2026-11-28T00:30:44+01:00"
-        },
-        {
-          "id": "olomouc-tourism-a8f14e7efc117113a1",
-          "sourceId": "olomouc-tourism",
-          "title": "Studio SEN – (K)roky",
-          "date": "2026-12-04",
-          "time": "18:30",
-          "city": "Olomouc",
-          "venue": "Dolní náměstí 23/42",
-          "country": "CZ",
-          "scope": "cz",
-          "type": "Divadlo",
-          "topics": [],
-          "url": "https://tourism.olomouc.eu/akce/studio-sen-kroky-5/",
-          "description": "Fragmenty osobních příběhů – na pomezí snu, fikce a reality – se vracejí ve vzpomínkách, zůstávají v těle a znovu ožívají v drobných pohybech…",
-          "organizerUrl": "https://divadlo.nacucky.cz/studio-sen-k-roky",
-          "detailCheckedAt": "2026-11-29T02:03:27+01:00",
-          "endTime": "20:30",
-          "addedAt": "2026-11-28T00:30:44+01:00"
-        },
-        {
-          "id": "olomouc-tourism-973261b3378ecfd1e1",
-          "sourceId": "olomouc-tourism",
-          "title": "Vánoční koncert barytonisty Adama Plachetky",
-          "date": "2026-12-04",
-          "time": "19:00",
-          "city": "Olomouc",
-          "venue": "Sál Reduta, Olomouc",
-          "country": "CZ",
-          "scope": "cz",
-          "type": "Hudba",
-          "topics": [],
-          "url": "https://tourism.olomouc.eu/akce/vanocni-koncert-barytonisty-adama-plachetky/",
-          "description": "Olomouc nabídne v předvánočním čase koncert barytonisty Adama Plachetky, jednoho z nejvýraznějších českých operních pěvců současnosti. Koncert se uskuteční 4. prosince 2026 na…",
-          "organizerUrl": "https://goout.net/cs/vanocni-koncert-barytonisty-adama-plachetky/szmabiy/",
-          "detailCheckedAt": "2026-11-28T01:38:22+01:00",
-          "endTime": "21:00",
-          "addedAt": "2026-11-28T00:30:44+01:00"
-        },
-        {
-          "id": "olomouc-tourism-d349053b5bccd8a42f",
-          "sourceId": "olomouc-tourism",
-          "title": "Primetime",
-          "date": "2026-12-04",
-          "time": "20:00",
-          "city": "Olomouc",
-          "venue": "Minikino Čekárna",
-          "country": "CZ",
-          "scope": "cz",
-          "type": "Kino",
-          "topics": [],
-          "url": "https://tourism.olomouc.eu/akce/primetime-2/",
-          "description": "Napínavý kriminální thriller Primetime zasazený do roku 2006 přivádí na filmová plátna Roberta Pattinsona v úloze ambiciózního novináře Chrise Hansena, který se ve své…",
-          "organizerUrl": "https://cekarnaolomouc.cz/produkt/primetime/",
-          "detailCheckedAt": "2026-11-29T02:03:27+01:00",
-          "endTime": "22:00",
-          "addedAt": "2026-11-28T00:30:44+01:00"
         },
         {
           "id": "olomouc-tourism-cf2a6bb75de9b1e507",
@@ -7044,6 +6907,25 @@
           "detailCheckedAt": "2026-11-28T01:38:22+01:00",
           "endTime": "12:00",
           "addedAt": "2026-11-28T00:30:44+01:00"
+        },
+        {
+          "id": "olomouc-tourism-82a74523163fd6d822",
+          "sourceId": "olomouc-tourism",
+          "title": "Vánoční prohlídky ve Vile Primavesi",
+          "date": "2026-12-05",
+          "time": "10:30",
+          "city": "Olomouc",
+          "venue": "Vila Primavesi, Univerzitní 7, Olomouc",
+          "country": "CZ",
+          "scope": "cz",
+          "type": "Výstavy",
+          "topics": [],
+          "url": "https://tourism.olomouc.eu/akce/vanocni-prohlidky-ve-vile-primavesi-35/",
+          "description": "Zažijte jedinečnou atmosféru adventu v secesní perle Olomouce! Vila Primavesi, národní kulturní památka a bývalé rodinné sídlo významných mecenášů umění, se i letos otevře…",
+          "endTime": "17:30",
+          "organizerUrl": "https://www.vilaprimavesi.cz/prohlidky",
+          "detailCheckedAt": "2026-12-05T09:40:01+01:00",
+          "addedAt": "2026-12-05T09:40:01+01:00"
         },
         {
           "id": "olomouc-tourism-7d7a7b0bd3ca2f5dac",
@@ -7329,6 +7211,25 @@
           "addedAt": "2026-12-01T17:52:53+01:00"
         },
         {
+          "id": "olomouc-tourism-72cc7b7d25060e05cf",
+          "sourceId": "olomouc-tourism",
+          "title": "Vánoční prohlídky ve Vile Primavesi",
+          "date": "2026-12-06",
+          "time": "10:30",
+          "city": "Olomouc",
+          "venue": "Vila Primavesi, Univerzitní 7, Olomouc",
+          "country": "CZ",
+          "scope": "cz",
+          "type": "Výstavy",
+          "topics": [],
+          "url": "https://tourism.olomouc.eu/akce/vanocni-prohlidky-ve-vile-primavesi-36/",
+          "description": "Zažijte jedinečnou atmosféru adventu v secesní perle Olomouce! Vila Primavesi, národní kulturní památka a bývalé rodinné sídlo významných mecenášů umění, se i letos otevře…",
+          "endTime": "16:00",
+          "organizerUrl": "https://www.vilaprimavesi.cz/prohlidky",
+          "detailCheckedAt": "2026-12-05T09:40:01+01:00",
+          "addedAt": "2026-12-05T09:40:01+01:00"
+        },
+        {
           "id": "olomouc-tourism-5d0b90d4bd6653149c",
           "sourceId": "olomouc-tourism",
           "title": "Dětský den s tenisem s ITS Clubem",
@@ -7342,9 +7243,9 @@
           "topics": [],
           "url": "https://tourism.olomouc.eu/akce/detsky-den-s-tenisem-s-its-clubem/",
           "description": "Máte doma malé sportovce nebo děti, které rády objevují něco nového? Přijďte si s námi užít mikulášské odpoledne plné her, tenisu a zábavy! ITS…",
-          "endTime": "15:00",
           "organizerUrl": "https://www.itstennisclub.cz",
           "detailCheckedAt": "2026-12-04T02:37:38+01:00",
+          "endTime": "15:00",
           "addedAt": "2026-12-04T02:37:38+01:00"
         },
         {
@@ -7361,7 +7262,8 @@
           "topics": [],
           "url": "https://tourism.olomouc.eu/akce/longevity-olomouc-2026-zdravi-veda-inovace-byznys/",
           "description": "Co kdybychom o svém zdraví věděli víc, než nám říká náš aktuální pocit?",
-          "detailCheckedAt": "2026-11-28T00:59:28+01:00",
+          "detailCheckedAt": "2026-12-05T09:40:01+01:00",
+          "endTime": "17:00",
           "addedAt": "2026-11-28T00:30:44+01:00"
         },
         {
@@ -7568,7 +7470,8 @@
           "url": "https://tourism.olomouc.eu/akce/zamecek-na-nove-ulici-a-jeho-obyvatele/",
           "description": "",
           "organizerUrl": "https://kmol.cz/program/",
-          "detailCheckedAt": "2026-11-28T00:59:28+01:00",
+          "detailCheckedAt": "2026-12-05T09:40:01+01:00",
+          "endTime": "16:00",
           "addedAt": "2026-11-28T00:30:44+01:00"
         },
         {
@@ -7680,7 +7583,8 @@
           "url": "https://tourism.olomouc.eu/akce/3p-nac-ten-spech/",
           "description": "Zastav se na chvíli… V dnešní uspěchané době není jednoduché najít prostor pro zamyšlení nad tím, kam směřujeme a co je v životě skutečně…",
           "organizerUrl": "https://olomouc.casd.cz/akce/3p-prostor-pro-priblizeni-2026/",
-          "detailCheckedAt": "2026-11-28T00:59:28+01:00",
+          "detailCheckedAt": "2026-12-05T09:40:01+01:00",
+          "endTime": "20:30",
           "addedAt": "2026-11-28T00:30:44+01:00"
         },
         {
@@ -7772,7 +7676,8 @@
           "topics": [],
           "url": "https://tourism.olomouc.eu/akce/digitalni-odysea-3-casti-prosinec-2026-2/",
           "description": "V rámci vzdělávacího programu Digitální odysea nabízíme seniorům příležitost seznámit se s moderními technologiemi a osvojit si dovednosti pro práci s chytrými zařízeními.",
-          "detailCheckedAt": "2026-11-28T00:59:28+01:00",
+          "detailCheckedAt": "2026-12-05T09:40:01+01:00",
+          "endTime": "15:30",
           "addedAt": "2026-11-28T00:30:44+01:00"
         },
         {
@@ -7809,7 +7714,8 @@
           "url": "https://tourism.olomouc.eu/akce/pevnostni-dejiny-olomouce-2/",
           "description": "Pohledy do minulosti – Pevnostní dějiny Olomouce",
           "organizerUrl": "https://www.vkol.cz/udalosti-a-akce/pevnostni-dejiny-olomouce",
-          "detailCheckedAt": "2026-11-28T00:59:28+01:00",
+          "detailCheckedAt": "2026-12-05T09:40:01+01:00",
+          "endTime": "18:30",
           "addedAt": "2026-11-28T00:30:44+01:00"
         },
         {
@@ -7864,7 +7770,8 @@
           "url": "https://tourism.olomouc.eu/akce/idealni-c-k-pevnost-biedermeierska-olomouc-a-kromerizske-finale/",
           "description": "PŘEDNÁŠKA PAVLA ZATLOUKALA ZE SÉRIE KOUZELNÁ FLÉTNA: EVROPSKÁ A MORAVSKÁ ARCHITEKTURA A ZAHRADNÍ KULTURA 18. A PRVNÍ POLOVINY 19. STOLETÍ",
           "organizerUrl": "https://muo.cz/program/idealni-c-k-pevnost-biedermeierska-olomouc-a-kromerizske-finale/",
-          "detailCheckedAt": "2026-11-28T00:59:28+01:00",
+          "detailCheckedAt": "2026-12-05T09:40:01+01:00",
+          "endTime": "20:00",
           "addedAt": "2026-11-28T00:30:44+01:00"
         },
         {
@@ -7976,7 +7883,8 @@
           "topics": [],
           "url": "https://tourism.olomouc.eu/akce/prace-se-soubory-4/",
           "description": "Počítačový kurz pro začátečníky. Základní seznámení se soubory a složkami. Kopírování, přesuny, vytváření složek a jejich úpravy.",
-          "detailCheckedAt": "2026-11-28T00:59:28+01:00",
+          "detailCheckedAt": "2026-12-05T09:40:01+01:00",
+          "endTime": "13:30",
           "addedAt": "2026-11-28T00:30:44+01:00"
         },
         {
@@ -7997,6 +7905,25 @@
           "detailCheckedAt": "2026-11-28T01:54:40+01:00",
           "endTime": "16:30",
           "addedAt": "2026-11-28T00:30:44+01:00"
+        },
+        {
+          "id": "olomouc-tourism-e85dedf9c4dfd4e5f4",
+          "sourceId": "olomouc-tourism",
+          "title": "Kinderklub - Weihnachtsparty",
+          "date": "2026-12-09",
+          "time": "16:30",
+          "city": "Olomouc",
+          "venue": "německá knihovna, Bezručova 2",
+          "country": "CZ",
+          "scope": "cz",
+          "type": "Ostatní",
+          "topics": [],
+          "url": "https://tourism.olomouc.eu/akce/kinderklub-weihnachtsparty/",
+          "description": "Kinderklub je skupina dětí a mládeže, které pocházejí ze smíšených rodin, umí dobře německy nebo se chtějí německy učit.",
+          "endTime": "17:30",
+          "organizerUrl": "https://www.vkol.cz/udalosti-a-akce/kinderklub-weihnachtsparty",
+          "detailCheckedAt": "2026-12-05T09:40:01+01:00",
+          "addedAt": "2026-12-05T09:40:01+01:00"
         },
         {
           "id": "olomouc-tourism-466d1f6aac2d3aaf64",
@@ -8202,9 +8129,9 @@
           "topics": [],
           "url": "https://tourism.olomouc.eu/akce/masarykova-25/",
           "description": "One woman show Milady Vyhnálkové zkoumající životní příběh Charlotte Garrigue Masaryk(ové).",
-          "endTime": "21:00",
           "organizerUrl": "https://divadlo.nacucky.cz/masaryk-ova",
           "detailCheckedAt": "2026-12-04T02:37:38+01:00",
+          "endTime": "21:00",
           "addedAt": "2026-12-04T02:37:38+01:00"
         },
         {
@@ -8296,7 +8223,8 @@
           "topics": [],
           "url": "https://tourism.olomouc.eu/akce/ms-excel-4/",
           "description": "Vzdělávací kurz pro mírně pokročilé (nutnost umět ovládat a používat PC). Základní seznámení s tvorbou tabulek, práce se vzorci a funkcemi, jednoduché grafy.",
-          "detailCheckedAt": "2026-11-28T00:59:28+01:00",
+          "detailCheckedAt": "2026-12-05T09:40:01+01:00",
+          "endTime": "17:00",
           "addedAt": "2026-11-28T00:30:44+01:00"
         },
         {
@@ -9013,9 +8941,9 @@
           "topics": [],
           "url": "https://tourism.olomouc.eu/akce/swap-detskeho-obleceni-obuvi-a-hracek/",
           "description": "PRO RODINY, KTERÉ OCENÍ MOŽNOST ZÍSKAT DĚTSKÉ OBLEČENÍ, OBUV A HRAČKY ZDARMA.",
-          "endTime": "17:00",
           "organizerUrl": "https://www.olomouc.eu",
           "detailCheckedAt": "2026-12-04T02:37:38+01:00",
+          "endTime": "17:00",
           "addedAt": "2026-12-04T02:37:38+01:00"
         },
         {
@@ -9128,7 +9056,8 @@
           "url": "https://tourism.olomouc.eu/akce/3p-k-jadru-krestanstvi-nejdulezitejsi-otazka-bible/",
           "description": "Zastav se na chvíli… V dnešní uspěchané době není jednoduché najít prostor pro zamyšlení nad tím, kam směřujeme a co je v životě skutečně…",
           "organizerUrl": "https://olomouc.casd.cz/akce/3p-prostor-pro-priblizeni-2026/",
-          "detailCheckedAt": "2026-11-28T00:59:28+01:00",
+          "detailCheckedAt": "2026-12-05T09:40:01+01:00",
+          "endTime": "20:30",
           "addedAt": "2026-11-28T00:30:44+01:00"
         },
         {
@@ -9202,7 +9131,8 @@
           "topics": [],
           "url": "https://tourism.olomouc.eu/akce/digitalni-odysea-3-casti-prosinec-2026-3/",
           "description": "V rámci vzdělávacího programu Digitální odysea nabízíme seniorům příležitost seznámit se s moderními technologiemi a osvojit si dovednosti pro práci s chytrými zařízeními.",
-          "detailCheckedAt": "2026-11-28T00:59:28+01:00",
+          "detailCheckedAt": "2026-12-05T09:40:01+01:00",
+          "endTime": "15:30",
           "addedAt": "2026-11-28T00:30:44+01:00"
         },
         {
@@ -9296,7 +9226,8 @@
           "url": "https://tourism.olomouc.eu/akce/ttalk-jan-jaromersky/",
           "description": "Prosincovým hostem talkshow TTalk bude Jan Jaroměřský, který po úspěšné kariéře profesionálního hokejisty, během níž stihl vystřelit Olomouci postupový gól do extraligy a získal…",
           "organizerUrl": "https://telegraph.cz/ttalk-jan-jaromersky",
-          "detailCheckedAt": "2026-11-28T00:59:28+01:00",
+          "detailCheckedAt": "2026-12-05T09:40:01+01:00",
+          "endTime": "21:00",
           "addedAt": "2026-11-28T00:30:44+01:00"
         },
         {
@@ -9464,7 +9395,8 @@
           "topics": [],
           "url": "https://tourism.olomouc.eu/akce/3d-tisk-4/",
           "description": "Vzdělávací kurz pro mírně pokročilé (nutnost umět ovládat a používat PC). Typy 3D tiskáren, různé druhy materiálů, zdroje modelů a základní modelování.",
-          "detailCheckedAt": "2026-11-28T00:59:28+01:00",
+          "detailCheckedAt": "2026-12-05T09:40:01+01:00",
+          "endTime": "17:00",
           "addedAt": "2026-11-28T00:30:44+01:00"
         },
         {
@@ -9501,7 +9433,8 @@
           "url": "https://tourism.olomouc.eu/akce/vanocni-hvezdna-obloha/",
           "description": "",
           "organizerUrl": "https://kmol.cz/akce/vanocni-hvezdna-obloha/",
-          "detailCheckedAt": "2026-11-28T00:59:28+01:00",
+          "detailCheckedAt": "2026-12-05T09:40:01+01:00",
+          "endTime": "18:00",
           "addedAt": "2026-11-28T00:30:44+01:00"
         },
         {
@@ -10465,9 +10398,9 @@
           "topics": [],
           "url": "https://tourism.olomouc.eu/akce/hlas-antifonare/",
           "description": "Zaposlouchejte se do krásy gregoriánského chorálu v podání Svatomichalské gregoriánské scholy z Brna pod vedením RNDr. Josefa Gerbricha. Hudební vystoupení doplní muzikolog doc.…",
-          "endTime": "18:00",
           "organizerUrl": "https://www.vkol.cz/udalosti-a-akce/hlas-antifonare",
           "detailCheckedAt": "2026-12-04T02:37:38+01:00",
+          "endTime": "18:00",
           "addedAt": "2026-12-04T02:37:38+01:00"
         },
         {
@@ -10484,9 +10417,9 @@
           "topics": [],
           "url": "https://tourism.olomouc.eu/akce/hlas-antifonare-koncert/",
           "description": "Zaposlouchejte se do krásy gregoriánského chorálu v podání Svatomichalské gregoriánské scholy z Brna pod vedením RNDr. Josefa Gerbricha. Hudební vystoupení doplní muzikolog doc.…",
-          "endTime": "18:00",
           "organizerUrl": "https://www.vkol.cz/udalosti-a-akce/hlas-antifonare-koncert",
           "detailCheckedAt": "2026-12-04T02:37:38+01:00",
+          "endTime": "18:00",
           "addedAt": "2026-12-04T02:37:38+01:00"
         },
         {
@@ -10958,9 +10891,9 @@
           "topics": [],
           "url": "https://tourism.olomouc.eu/akce/beranci-a-cert-z-rokle/",
           "description": "Co se stane, když beránci dostanou chuť na trávu na druhé straně rokle? Jak se tam dostanou? A co na to řekne čert, který…",
-          "endTime": "16:00",
           "organizerUrl": "https://kasparkovarise.webnode.cz/",
           "detailCheckedAt": "2026-12-04T02:37:38+01:00",
+          "endTime": "16:00",
           "addedAt": "2026-12-04T02:37:38+01:00"
         },
         {
@@ -11056,6 +10989,25 @@
           "detailCheckedAt": "2026-11-30T02:02:10+01:00",
           "endTime": "21:00",
           "addedAt": "2026-11-28T00:30:44+01:00"
+        },
+        {
+          "id": "olomouc-tourism-80da1ddb3720b7cf33",
+          "sourceId": "olomouc-tourism",
+          "title": "Workshop pro členy TLG CLB: knižní vazba",
+          "date": "2027-01-21",
+          "time": "17:00",
+          "city": "Olomouc",
+          "venue": "Telegraph Olomouc",
+          "country": "CZ",
+          "scope": "cz",
+          "type": "Ostatní",
+          "topics": [],
+          "url": "https://tourism.olomouc.eu/akce/workshop-pro-cleny-tlg-clb-knizni-vazba/",
+          "description": "Pro členy Telegraph Clubu přinášíme další pokračování našeho exkluzivního formátu – kreativních workshopů!",
+          "endTime": "19:00",
+          "organizerUrl": "https://telegraph.cz/workshop-pro-cleny-tlg-clb-knizni-vazba",
+          "detailCheckedAt": "2026-12-05T09:40:01+01:00",
+          "addedAt": "2026-12-05T09:40:01+01:00"
         },
         {
           "id": "olomouc-tourism-c7935073cbd7d866f5",
@@ -11221,9 +11173,9 @@
           "topics": [],
           "url": "https://tourism.olomouc.eu/akce/beranci-a-cert-z-rokle-2/",
           "description": "Co se stane, když beránci dostanou chuť na trávu na druhé straně rokle? Jak se tam dostanou? A co na to řekne čert, který…",
-          "endTime": "16:00",
           "organizerUrl": "https://kasparkovarise.webnode.cz/",
           "detailCheckedAt": "2026-12-04T02:37:38+01:00",
+          "endTime": "16:00",
           "addedAt": "2026-12-04T02:37:38+01:00"
         },
         {
@@ -11278,7 +11230,8 @@
           "url": "https://tourism.olomouc.eu/akce/hudebni-setkani-s-filharmonickou-archivarkou/",
           "description": "Zamysleli jste se někdy při koncertě nad tím, odkud se vzaly noty, ze kterých orchestr právě hraje? Než se dirigentská partitura a zejména orchestrální…",
           "organizerUrl": "https://www.mfo.cz/program/hudebni-setkani-s-filharmonickou-archivarkou/",
-          "detailCheckedAt": "2026-11-28T00:59:28+01:00",
+          "detailCheckedAt": "2026-12-05T09:40:01+01:00",
+          "endTime": "12:30",
           "addedAt": "2026-11-28T00:30:44+01:00"
         },
         {
@@ -11356,6 +11309,25 @@
           "detailCheckedAt": "2026-11-29T02:03:27+01:00",
           "endTime": "18:15",
           "addedAt": "2026-11-29T02:03:27+01:00"
+        },
+        {
+          "id": "olomouc-tourism-d2048f787fb9c112ae",
+          "sourceId": "olomouc-tourism",
+          "title": "Sběratelství současného umění",
+          "date": "2027-01-27",
+          "time": "18:00",
+          "city": "Olomouc",
+          "venue": "Telegraph Olomouc",
+          "country": "CZ",
+          "scope": "cz",
+          "type": "Debaty a přednášky",
+          "topics": [],
+          "url": "https://tourism.olomouc.eu/akce/sberatelstvi-soucasneho-umeni-8/",
+          "description": "Přednáškový cyklus Telegraph Gallery přináší setkání se sběrateli současného umění, kurátory i dalšími odborníky, kteří se podílejí na fungování současné umělecké scény a sdílejí…",
+          "endTime": "19:00",
+          "organizerUrl": "https://telegraph.cz/sberatelstvi-soucasneho-umeni-16",
+          "detailCheckedAt": "2026-12-05T09:40:01+01:00",
+          "addedAt": "2026-12-05T09:40:01+01:00"
         },
         {
           "id": "olomouc-tourism-187d90e3d5acc52fe0",
@@ -11504,9 +11476,9 @@
           "topics": [],
           "url": "https://tourism.olomouc.eu/akce/beranci-a-cert-z-rokle-3/",
           "description": "Co se stane, když beránci dostanou chuť na trávu na druhé straně rokle? Jak se tam dostanou? A co na to řekne čert, který…",
-          "endTime": "16:00",
           "organizerUrl": "https://kasparkovarise.webnode.cz/",
           "detailCheckedAt": "2026-12-04T02:37:38+01:00",
+          "endTime": "16:00",
           "addedAt": "2026-12-04T02:37:38+01:00"
         },
         {
@@ -11527,10 +11499,29 @@
           "detailCheckedAt": "2026-12-03T02:01:31+01:00",
           "endTime": "19:00",
           "addedAt": "2026-12-03T02:01:31+01:00"
+        },
+        {
+          "id": "olomouc-tourism-23ee6a39ec91f18e05",
+          "sourceId": "olomouc-tourism",
+          "title": "BLAHObytí",
+          "date": "2027-02-02",
+          "time": "18:30",
+          "city": "Olomouc",
+          "venue": "Dolní náměstí 23/42",
+          "country": "CZ",
+          "scope": "cz",
+          "type": "Divadlo",
+          "topics": [],
+          "url": "https://tourism.olomouc.eu/akce/blahobyti-21/",
+          "description": "",
+          "endTime": "20:30",
+          "organizerUrl": "https://divadlo.nacucky.cz/blahobyti",
+          "detailCheckedAt": "2026-12-05T09:40:01+01:00",
+          "addedAt": "2026-12-05T09:40:01+01:00"
         }
       ],
-      "lastSuccess": "2026-12-04T02:37:38+01:00",
-      "lastAttempt": "2026-12-04T02:37:38+01:00",
+      "lastSuccess": "2026-12-05T09:40:01+01:00",
+      "lastAttempt": "2026-12-05T09:40:01+01:00",
       "error": false
     }
   }

@@ -36,7 +36,8 @@
     "r/evoluce": "Jak naše životy ovlivňuje umělá inteligence? Nestojíme na prahu digitálního diktátorství? Režisérka a dramatička izraelského původu Yael Ronen…",
     "čertova stěna": "Kdo by netoužil po pravé lásce… výjimkou není ani stárnoucí pan Vok z Rožmberka, ale najít ji zatím…",
     "písňový recitál pavly vykopalové": "Adventní čas to není jen Jan Jakub Ryba a jeho Česká mše vánoční, i když ani ten nebude…",
-    "nabucco": "Je Verdiho slavný Nabucco jen operou o touze po svobodě? Inscenace Jiřího Heřmana nabízí poutavý pohled na příběh…"
+    "nabucco": "Je Verdiho slavný Nabucco jen operou o touze po svobodě? Inscenace Jiřího Heřmana nabízí poutavý pohled na příběh…",
+    "divoká kachna": "Jeden z nejvýznamnějších dramatiků moderního evropského divadla se v Divoké kachně, hře z roku 1884, zabývá tématem iluze…"
   },
   "events": [
     {
@@ -685,7 +686,7 @@
       "category": "Balet",
       "url": "https://www.ndbrno.cz/program/louskacek-9/",
       "cancelled": false,
-      "ticket": "",
+      "ticket": "4223606",
       "show": "louskáček",
       "missing": false
     },
@@ -711,7 +712,7 @@
       "category": "Balet",
       "url": "https://www.ndbrno.cz/program/louskacek-10/",
       "cancelled": false,
-      "ticket": "4223615",
+      "ticket": "",
       "show": "louskáček",
       "missing": false
     },
@@ -844,9 +845,81 @@
       "ticket": "4223619",
       "show": "nabucco",
       "missing": false
+    },
+    {
+      "id": "2c3a441d2beeec5b4f77",
+      "date": "2026-12-18",
+      "time": "",
+      "title": "Hurvínek prodává nevěstu",
+      "venue": "Zájezd - Praha",
+      "category": "Opera",
+      "url": "https://www.ndbrno.cz/program/hurvinek-zajezd/",
+      "cancelled": false,
+      "ticket": "",
+      "show": "hurvínek prodává nevěstu",
+      "missing": false
+    },
+    {
+      "id": "6f07d1b6042d074c9ecd",
+      "date": "2026-12-18",
+      "time": "18:00",
+      "title": "Louskáček",
+      "venue": "Janáčkovo divadlo",
+      "category": "Balet",
+      "url": "https://www.ndbrno.cz/program/louskacek-11/",
+      "cancelled": false,
+      "ticket": "",
+      "show": "louskáček",
+      "missing": false
+    },
+    {
+      "id": "7c3e72a8a0b94022ad94",
+      "date": "2026-12-18",
+      "time": "19:00",
+      "title": "Divoká kachna",
+      "venue": "Mahenovo divadlo",
+      "category": "Činohra",
+      "url": "https://www.ndbrno.cz/program/divoka-kachna-5/",
+      "cancelled": false,
+      "ticket": "4634265",
+      "show": "divoká kachna",
+      "missing": false
+    },
+    {
+      "id": "d03c4b82eb16e87c27e8",
+      "date": "2026-12-18",
+      "time": "19:00",
+      "title": "Obraz",
+      "venue": "divadlo Reduta",
+      "category": "Činohra",
+      "url": "https://www.ndbrno.cz/program/obraz-5/",
+      "cancelled": false,
+      "ticket": "4634266",
+      "show": "obraz",
+      "missing": false
     }
   ],
   "feed": [
+    {
+      "kind": "new",
+      "event": "7c3e72a8a0b94022ad94",
+      "at": "2026-12-05T09:39:03+01:00"
+    },
+    {
+      "kind": "new",
+      "event": "2c3a441d2beeec5b4f77",
+      "at": "2026-12-05T09:39:03+01:00"
+    },
+    {
+      "kind": "new",
+      "event": "6f07d1b6042d074c9ecd",
+      "at": "2026-12-05T09:39:03+01:00"
+    },
+    {
+      "kind": "new",
+      "event": "d03c4b82eb16e87c27e8",
+      "at": "2026-12-05T09:39:03+01:00"
+    },
     {
       "kind": "new",
       "event": "c714d95f9f8476e032c1",
@@ -1171,9 +1244,9 @@
       "at": "2026-11-27T19:04:02+01:00"
     }
   ],
-  "lastSuccess": "2026-12-04T02:37:31+01:00",
-  "lastAttempt": "2026-12-04T02:37:31+01:00",
+  "lastSuccess": "2026-12-05T09:39:03+01:00",
+  "lastAttempt": "2026-12-05T09:39:03+01:00",
   "error": false,
-  "fromDate": "2026-12-04",
-  "throughDate": "2026-12-17"
+  "fromDate": "2026-12-05",
+  "throughDate": "2026-12-18"
 }
