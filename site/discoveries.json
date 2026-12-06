@@ -844,6 +844,192 @@
       "url": "https://www.aumakua.cz/udalost/slunovrat/",
       "addedAt": "2026-12-03T02:00:11+01:00",
       "admission": "Otevřený kruh. Přihlášení prostřednictvím formuláře na stránce pořadatele."
+    },
+    {
+      "id": "scala-holubi-projekce-debata-2026-12-15",
+      "sourceId": "scala",
+      "title": "Kdyby se holubi proměnili ve zlato – projekce s debatou",
+      "date": "2026-12-15",
+      "time": "17:00",
+      "city": "Brno",
+      "venue": "Scalka, Univerzitní kino Scala",
+      "country": "CZ",
+      "scope": "cz",
+      "type": "Kino",
+      "topics": [
+        "kino",
+        "debaty"
+      ],
+      "description": "Projekci dokumentu Pepy Lubojacki o zkušenosti s bezdomovectvím ve Scalce doprovodí debata.",
+      "url": "https://www.kinoscala.cz/#:~:text=Kdyby%20se%20holubi%20prom%C4%9Bnili%20ve%20zlato",
+      "addedAt": "2026-12-06T02:05:22+01:00",
+      "price": "170 Kč"
+    },
+    {
+      "id": "ritualy-polsko-szczodry-wieczor-konarzyny-2026-12-19",
+      "sourceId": "ritualy-polsko",
+      "title": "Szczodry Wieczór – Obrzędowość grudniowa",
+      "date": "2026-12-19",
+      "time": "17:00",
+      "city": "Konarzyny",
+      "venue": "Gminny Ośrodek Kultury, Strażacka 2",
+      "country": "PL",
+      "scope": "near",
+      "type": "Pohanství a rituály",
+      "topics": [
+        "ritualy",
+        "hudba",
+        "hoste"
+      ],
+      "description": "Společná oslava přelomu roku navazuje na předkřesťanské a lidové zvyky. Vystoupí zpěváci Białogłosy a koledníci s přáními a požehnáním. O tradicích promluví Sara Orzechowska.",
+      "url": "https://www.kupbilecik.pl/pl/event/229062/konarzyny/szczodry-wieczor",
+      "addedAt": "2026-12-06T02:05:22+01:00",
+      "detailText": "Pořadatel chystá společné občerstvení a vystoupení Moniky Stasiak.",
+      "price": "Od 115 PLN, případný servisní poplatek navíc",
+      "admission": "Veřejná oslava. Vstupenky v předprodeji KupBilecik."
+    },
+    {
+      "id": "kurzy-cr-abecedapc-power-bi-pokrocily-2027-01-18",
+      "sourceId": "kurzy-cr",
+      "title": "Power BI pokročilý",
+      "date": "2027-01-18",
+      "time": "08:00",
+      "city": "Praha",
+      "venue": "AbecedaPC, Poděbradská 1067/7a",
+      "country": "CZ",
+      "scope": "cz",
+      "type": "Kurzy a dovednosti",
+      "topics": [
+        "kurzy",
+        "prakticke"
+      ],
+      "description": "Na dvoudenním kurzu si procvičíte kombinování dotazů v Power Query, tvorbu datového modelu a výpočty v DAXu. Vyzkoušíte si také interaktivní vizuály v sestavách.",
+      "url": "https://skoleni.abecedapc.cz/power-bi-desktop-pokrocily/objednavka-otevreny?misto=Praha&termin=93199",
+      "addedAt": "2026-12-06T02:05:22+01:00",
+      "endDate": "2027-01-19",
+      "detailText": "Osnova zahrnuje relace mezi tabulkami, vlastní hierarchie, práci s průřezy, záložkami a publikaci reportů v Power BI.",
+      "admission": "Prezenční výuka v pražské učebně oba dny od 8:00 do 14:00. Přihlášení prostřednictvím objednávky.",
+      "price": "7 696 Kč s DPH"
+    },
+    {
+      "id": "folklor-cesko-nefaust-2027-04-16",
+      "sourceId": "folklor-cesko",
+      "title": "Nefaust",
+      "date": "2027-04-16",
+      "time": "20:00",
+      "city": "Praha",
+      "venue": "Muzeum alchymistů a mágů staré Prahy, Jánský vršek 8",
+      "country": "CZ",
+      "scope": "cz",
+      "type": "Světlo a folklor",
+      "topics": [
+        "divadlo"
+      ],
+      "description": "V inscenaci zasazené přímo do prostor muzea provázejí Mefisto, Wagner a Markétka diváky různými verzemi faustovské legendy. Představení zavede publikum až na starou půdu.",
+      "url": "https://mysteriapragensia.cz/nefaust-2/",
+      "addedAt": "2026-12-06T02:05:22+01:00",
+      "organizerUrl": "https://mysteriapragensia.cz/program/",
+      "admission": "Termín je uvedený v programu Mysteria Pragensia, který odkazuje na předprodej."
+    },
+    {
+      "id": "folklor-cesko-nefaust-2027-04-24",
+      "sourceId": "folklor-cesko",
+      "title": "Nefaust",
+      "date": "2027-04-24",
+      "time": "20:00",
+      "city": "Praha",
+      "venue": "Muzeum alchymistů a mágů staré Prahy, Jánský vršek 8",
+      "country": "CZ",
+      "scope": "cz",
+      "type": "Světlo a folklor",
+      "topics": [
+        "divadlo"
+      ],
+      "description": "V inscenaci zasazené přímo do prostor muzea provázejí Mefisto, Wagner a Markétka diváky různými verzemi faustovské legendy. Představení zavede publikum až na starou půdu.",
+      "url": "https://mysteriapragensia.cz/nefaust-2/",
+      "addedAt": "2026-12-06T02:05:22+01:00",
+      "organizerUrl": "https://mysteriapragensia.cz/program/",
+      "admission": "Termín je uvedený v programu Mysteria Pragensia, který odkazuje na předprodej."
+    },
+    {
+      "id": "folklor-cesko-nefaust-2027-04-28",
+      "sourceId": "folklor-cesko",
+      "title": "Nefaust",
+      "date": "2027-04-28",
+      "time": "20:00",
+      "city": "Praha",
+      "venue": "Muzeum alchymistů a mágů staré Prahy, Jánský vršek 8",
+      "country": "CZ",
+      "scope": "cz",
+      "type": "Světlo a folklor",
+      "topics": [
+        "divadlo"
+      ],
+      "description": "V inscenaci zasazené přímo do prostor muzea provázejí Mefisto, Wagner a Markétka diváky různými verzemi faustovské legendy. Představení zavede publikum až na starou půdu.",
+      "url": "https://mysteriapragensia.cz/nefaust-2/",
+      "addedAt": "2026-12-06T02:05:22+01:00",
+      "organizerUrl": "https://mysteriapragensia.cz/program/",
+      "admission": "Termín je uvedený v programu Mysteria Pragensia, který odkazuje na předprodej."
+    },
+    {
+      "id": "folklor-cesko-nefaust-2027-05-13",
+      "sourceId": "folklor-cesko",
+      "title": "Nefaust",
+      "date": "2027-05-13",
+      "time": "20:00",
+      "city": "Praha",
+      "venue": "Muzeum alchymistů a mágů staré Prahy, Jánský vršek 8",
+      "country": "CZ",
+      "scope": "cz",
+      "type": "Světlo a folklor",
+      "topics": [
+        "divadlo"
+      ],
+      "description": "V inscenaci zasazené přímo do prostor muzea provázejí Mefisto, Wagner a Markétka diváky různými verzemi faustovské legendy. Představení zavede publikum až na starou půdu.",
+      "url": "https://mysteriapragensia.cz/nefaust-2/",
+      "addedAt": "2026-12-06T02:05:22+01:00",
+      "organizerUrl": "https://mysteriapragensia.cz/program/",
+      "admission": "Termín je uvedený v programu Mysteria Pragensia, který odkazuje na předprodej."
+    },
+    {
+      "id": "folklor-cesko-nefaust-2027-05-19",
+      "sourceId": "folklor-cesko",
+      "title": "Nefaust",
+      "date": "2027-05-19",
+      "time": "20:00",
+      "city": "Praha",
+      "venue": "Muzeum alchymistů a mágů staré Prahy, Jánský vršek 8",
+      "country": "CZ",
+      "scope": "cz",
+      "type": "Světlo a folklor",
+      "topics": [
+        "divadlo"
+      ],
+      "description": "V inscenaci zasazené přímo do prostor muzea provázejí Mefisto, Wagner a Markétka diváky různými verzemi faustovské legendy. Představení zavede publikum až na starou půdu.",
+      "url": "https://mysteriapragensia.cz/nefaust-2/",
+      "addedAt": "2026-12-06T02:05:22+01:00",
+      "organizerUrl": "https://mysteriapragensia.cz/program/",
+      "admission": "Termín je uvedený v programu Mysteria Pragensia, který odkazuje na předprodej."
+    },
+    {
+      "id": "folklor-cesko-nefaust-2027-05-31",
+      "sourceId": "folklor-cesko",
+      "title": "Nefaust",
+      "date": "2027-05-31",
+      "time": "20:00",
+      "city": "Praha",
+      "venue": "Muzeum alchymistů a mágů staré Prahy, Jánský vršek 8",
+      "country": "CZ",
+      "scope": "cz",
+      "type": "Světlo a folklor",
+      "topics": [
+        "divadlo"
+      ],
+      "description": "V inscenaci zasazené přímo do prostor muzea provázejí Mefisto, Wagner a Markétka diváky různými verzemi faustovské legendy. Představení zavede publikum až na starou půdu.",
+      "url": "https://mysteriapragensia.cz/nefaust-2/",
+      "addedAt": "2026-12-06T02:05:22+01:00",
+      "organizerUrl": "https://mysteriapragensia.cz/program/",
+      "admission": "Termín je uvedený v programu Mysteria Pragensia, který odkazuje na předprodej."
     }
   ],
   "failures": [
