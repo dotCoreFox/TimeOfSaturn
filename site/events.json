@@ -37,7 +37,10 @@
     "čertova stěna": "Kdo by netoužil po pravé lásce… výjimkou není ani stárnoucí pan Vok z Rožmberka, ale najít ji zatím…",
     "písňový recitál pavly vykopalové": "Adventní čas to není jen Jan Jakub Ryba a jeho Česká mše vánoční, i když ani ten nebude…",
     "nabucco": "Je Verdiho slavný Nabucco jen operou o touze po svobodě? Inscenace Jiřího Heřmana nabízí poutavý pohled na příběh…",
-    "divoká kachna": "Jeden z nejvýznamnějších dramatiků moderního evropského divadla se v Divoké kachně, hře z roku 1884, zabývá tématem iluze…"
+    "divoká kachna": "Jeden z nejvýznamnějších dramatiků moderního evropského divadla se v Divoké kachně, hře z roku 1884, zabývá tématem iluze…",
+    "brněnské metro": "V nejmenovaném brněnském vykřičeném domě zemře dirigent Janáčkovy opery – aby se tak řeklo in flagranti. Vzhledem k…",
+    "komentovaná prohlídka janáčkova divadla": "Prohlídky divadelních budov jsou mezi návštěvníky velmi oblíbené. I pro toto léto vám jsou k dispozici odborní průvodci,…",
+    "vlastenci": "Svět od prezidenta Jelcina očekával, že do Ruska přivede svobodu a demokracii. Místo toho skončil jako nemohoucí opilec…"
   },
   "events": [
     {
@@ -686,7 +689,7 @@
       "category": "Balet",
       "url": "https://www.ndbrno.cz/program/louskacek-9/",
       "cancelled": false,
-      "ticket": "4223606",
+      "ticket": "",
       "show": "louskáček",
       "missing": false
     },
@@ -897,9 +900,135 @@
       "ticket": "4634266",
       "show": "obraz",
       "missing": false
+    },
+    {
+      "id": "c3b2b432bfc8e60cb447",
+      "date": "2026-12-19",
+      "time": "",
+      "title": "Hurvínek prodává nevěstu",
+      "venue": "Zájezd - Praha",
+      "category": "Opera",
+      "url": "https://www.ndbrno.cz/program/hurvinek-zajezd-2/",
+      "cancelled": false,
+      "ticket": "",
+      "show": "hurvínek prodává nevěstu",
+      "missing": false
+    },
+    {
+      "id": "ff8b066d4feccc61e511",
+      "date": "2026-12-19",
+      "time": "10:00",
+      "title": "Komentovaná prohlídka Janáčkova divadla",
+      "venue": "Janáčkovo divadlo",
+      "category": "Janáčkovo divadlo",
+      "url": "https://www.ndbrno.cz/program/prohlidky/",
+      "cancelled": false,
+      "ticket": "",
+      "show": "komentovaná prohlídka janáčkova divadla",
+      "missing": false
+    },
+    {
+      "id": "2d71a06761a232d3bd56",
+      "date": "2026-12-19",
+      "time": "14:00",
+      "title": "Louskáček",
+      "venue": "Janáčkovo divadlo",
+      "category": "Balet",
+      "url": "https://www.ndbrno.cz/program/louskacek-13/",
+      "cancelled": false,
+      "ticket": "",
+      "show": "louskáček",
+      "missing": false
+    },
+    {
+      "id": "499177cd8ec559d9f45a",
+      "date": "2026-12-19",
+      "time": "15:00",
+      "title": "Kubula a Kuba Kubikula",
+      "venue": "Mahenovo divadlo - Malá scéna",
+      "category": "Činohra",
+      "url": "https://www.ndbrno.cz/program/kubula-7/",
+      "cancelled": false,
+      "ticket": "",
+      "show": "kubula a kuba kubikula",
+      "missing": false
+    },
+    {
+      "id": "c2f155a8b7e10506c54a",
+      "date": "2026-12-19",
+      "time": "18:00",
+      "title": "Louskáček",
+      "venue": "Janáčkovo divadlo",
+      "category": "Balet",
+      "url": "https://www.ndbrno.cz/program/louskacek-12/",
+      "cancelled": false,
+      "ticket": "",
+      "show": "louskáček",
+      "missing": false
+    },
+    {
+      "id": "6050fd621d5ed0430c25",
+      "date": "2026-12-19",
+      "time": "19:00",
+      "title": "Brněnské metro",
+      "venue": "divadlo Reduta",
+      "category": "Činohra",
+      "url": "https://www.ndbrno.cz/program/brnenske-metro-5/",
+      "cancelled": false,
+      "ticket": "4635400",
+      "show": "brněnské metro",
+      "missing": false
+    },
+    {
+      "id": "52db4ddd0090f9620c0c",
+      "date": "2026-12-19",
+      "time": "19:00",
+      "title": "Vlastenci",
+      "venue": "Mahenovo divadlo",
+      "category": "Činohra",
+      "url": "https://www.ndbrno.cz/program/vlastenci-3/",
+      "cancelled": false,
+      "ticket": "4635389",
+      "show": "vlastenci",
+      "missing": false
     }
   ],
   "feed": [
+    {
+      "kind": "new",
+      "event": "6050fd621d5ed0430c25",
+      "at": "2026-12-06T02:06:12+01:00"
+    },
+    {
+      "kind": "new",
+      "event": "c3b2b432bfc8e60cb447",
+      "at": "2026-12-06T02:06:12+01:00"
+    },
+    {
+      "kind": "new",
+      "event": "ff8b066d4feccc61e511",
+      "at": "2026-12-06T02:06:12+01:00"
+    },
+    {
+      "kind": "new",
+      "event": "499177cd8ec559d9f45a",
+      "at": "2026-12-06T02:06:12+01:00"
+    },
+    {
+      "kind": "new",
+      "event": "2d71a06761a232d3bd56",
+      "at": "2026-12-06T02:06:12+01:00"
+    },
+    {
+      "kind": "new",
+      "event": "c2f155a8b7e10506c54a",
+      "at": "2026-12-06T02:06:12+01:00"
+    },
+    {
+      "kind": "new",
+      "event": "52db4ddd0090f9620c0c",
+      "at": "2026-12-06T02:06:12+01:00"
+    },
     {
       "kind": "new",
       "event": "7c3e72a8a0b94022ad94",
@@ -1244,9 +1373,9 @@
       "at": "2026-11-27T19:04:02+01:00"
     }
   ],
-  "lastSuccess": "2026-12-05T09:39:03+01:00",
-  "lastAttempt": "2026-12-05T09:39:03+01:00",
+  "lastSuccess": "2026-12-06T02:06:12+01:00",
+  "lastAttempt": "2026-12-06T02:06:12+01:00",
   "error": false,
-  "fromDate": "2026-12-05",
-  "throughDate": "2026-12-18"
+  "fromDate": "2026-12-06",
+  "throughDate": "2026-12-19"
 }
