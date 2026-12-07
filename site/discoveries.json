@@ -1030,6 +1030,91 @@
       "addedAt": "2026-12-06T02:05:22+01:00",
       "organizerUrl": "https://mysteriapragensia.cz/program/",
       "admission": "Termín je uvedený v programu Mysteria Pragensia, který odkazuje na předprodej."
+    },
+    {
+      "id": "projekty-brno-skrivanek-ai-grafika-2026-12-10",
+      "sourceId": "projekty-brno",
+      "title": "AI grafika v praxi – celodenní workshop",
+      "date": "2026-12-10",
+      "time": "",
+      "city": "Brno",
+      "venue": "Učebna Skřivánek, Brno",
+      "country": "CZ",
+      "scope": "cz",
+      "type": "Praktické dovednosti",
+      "topics": [
+        "projekty",
+        "kurzy",
+        "prakticke"
+      ],
+      "description": "Na vlastním projektu si projdete tvorbu vizuálu od nápadu a zadání pro AI přes generování a retuš až po hotovou grafiku pro web nebo kampaň.",
+      "url": "https://skrivanek.cz/cz/produkt/skoleni-ai-grafika/",
+      "addedAt": "2026-12-07T02:02:53+01:00",
+      "detailText": "V programu je generování obrazu a generativní výplň v Adobe Firefly, retuš v Zoneru, skládání vizuálu v Canvě a rozbor autorských práv.",
+      "price": "4 990 Kč s DPH",
+      "admission": "Brněnský termín se vybírá při objednávce. Skupina má 4 až 10 účastníků. Je potřeba vlastní notebook, účet Google a projekt, na kterém chcete pracovat."
+    },
+    {
+      "id": "projekty-brno-gamedev-area-meetup-84-2026-12-15",
+      "sourceId": "projekty-brno",
+      "title": "GameDev Area Meetup #84",
+      "date": "2026-12-15",
+      "time": "18:30",
+      "city": "Brno",
+      "venue": "Music Lab, Opletalova 1",
+      "country": "CZ",
+      "scope": "cz",
+      "type": "Projekty a komunita",
+      "topics": [
+        "projekty",
+        "debaty"
+      ],
+      "description": "Neformální setkání herních vývojářů, kde se sdílejí zkušenosti z vývoje a rozebírá, co se na dokončených projektech povedlo nebo nepovedlo. Součástí je přednáška nebo diskuse.",
+      "url": "https://gda.network/cz/events/245-gamedev-area-meetup-84/",
+      "addedAt": "2026-12-07T02:02:53+01:00",
+      "price": "Zdarma"
+    },
+    {
+      "id": "projekty-brno-gamedev-area-meetup-85-2027-01-26",
+      "sourceId": "projekty-brno",
+      "title": "GameDev Area Meetup #85",
+      "date": "2027-01-26",
+      "time": "18:30",
+      "city": "Brno",
+      "venue": "Music Lab, Opletalova 1",
+      "country": "CZ",
+      "scope": "cz",
+      "type": "Projekty a komunita",
+      "topics": [
+        "projekty",
+        "debaty"
+      ],
+      "description": "Neformální setkání herních vývojářů, kde se sdílejí zkušenosti z vývoje a rozebírá, co se na dokončených projektech povedlo nebo nepovedlo. Součástí je přednáška nebo diskuse.",
+      "url": "https://gda.network/cz/events/246-gamedev-area-meetup-85/",
+      "addedAt": "2026-12-07T02:02:53+01:00",
+      "price": "Zdarma"
+    },
+    {
+      "id": "projekty-brno-digitari-claude-cowork-2027-01-27",
+      "sourceId": "projekty-brno",
+      "title": "Mistrovství v Claude Cowork",
+      "date": "2027-01-27",
+      "time": "09:30",
+      "city": "Brno",
+      "venue": "Hudcova 250/72, Brno-Medlánky",
+      "country": "CZ",
+      "scope": "cz",
+      "type": "Praktické dovednosti",
+      "topics": [
+        "projekty",
+        "kurzy",
+        "prakticke"
+      ],
+      "description": "V praktické výuce si v Claude Cowork nastavíte automatizaci opakované práce. Program ukazuje tvorbu vlastních dovedností a rutin na příkladech z marketingu, obchodu a administrativy.",
+      "url": "https://digitari.cz/kurzy/mistrovstvi-v-claude-cowork#:~:text=27.%201.%202027",
+      "addedAt": "2026-12-07T02:02:53+01:00",
+      "price": "5 900 Kč bez DPH při včasné registraci",
+      "admission": "Přihlášení předem. Pořadatel uvádí kapacitu 15 až 20 míst a očekává základní zkušenost s nástroji AI."
     }
   ],
   "failures": [
