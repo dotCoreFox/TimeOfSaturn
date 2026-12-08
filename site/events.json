@@ -43,7 +43,9 @@
     "vlastenci": "Svět od prezidenta Jelcina očekával, že do Ruska přivede svobodu a demokracii. Místo toho skončil jako nemohoucí opilec…",
     "dasha s kapelou a vokalisté": "DASHA se narodila v roce 1981 ve Zlíně. Už jako malá hrála na klavír a na housle, ale…",
     "mešita": "Nabídka obrovského sponzorského daru od zahraničního investora obci výměnou za povolení postavení mešity vyvolá v malé jihomoravské vesnici…",
-    "česká a moravská mše vánoční": "Láskyplně přezdívaná Rybovka vznikla v roce 1796 a jejím autorem je český skladatel Jakub Jan Ryba, který ke…"
+    "česká a moravská mše vánoční": "Láskyplně přezdívaná Rybovka vznikla v roce 1796 a jejím autorem je český skladatel Jakub Jan Ryba, který ke…",
+    "déšť": "Kdo je hlavní hrdina hry Déšť ? Spisovatel. Spisovatel, který už sedmnáct let nic nenapsal. To číslo není…",
+    "matka": "Je možné vyrovnat se s tím, že jeden lidský život je jen kapka v moři velkého příběhu lidstva?…"
   },
   "events": [
     {
@@ -601,7 +603,7 @@
       "category": "Činohra",
       "url": "https://www.ndbrno.cz/program/dsb-me/",
       "cancelled": false,
-      "ticket": "",
+      "ticket": "4714031",
       "show": "dsb+ work-in-progress - me!",
       "missing": false
     },
@@ -1059,9 +1061,63 @@
       "ticket": "4635401",
       "show": "mešita",
       "missing": false
+    },
+    {
+      "id": "88acfedcc3c03510dd56",
+      "date": "2026-12-21",
+      "time": "18:00",
+      "title": "Louskáček",
+      "venue": "Janáčkovo divadlo",
+      "category": "Balet",
+      "url": "https://www.ndbrno.cz/program/louskacek-14/",
+      "cancelled": false,
+      "ticket": "",
+      "show": "louskáček",
+      "missing": false
+    },
+    {
+      "id": "f1c6643b09f2a7c27f55",
+      "date": "2026-12-21",
+      "time": "19:00",
+      "title": "Déšť",
+      "venue": "Mahenovo divadlo - Malá scéna",
+      "category": "Činohra",
+      "url": "https://www.ndbrno.cz/program/dest-2/",
+      "cancelled": false,
+      "ticket": "4635405",
+      "show": "déšť",
+      "missing": false
+    },
+    {
+      "id": "2797ec643c0f06a615a1",
+      "date": "2026-12-21",
+      "time": "19:00",
+      "title": "Matka",
+      "venue": "divadlo Reduta",
+      "category": "Činohra",
+      "url": "https://www.ndbrno.cz/program/matka-5/",
+      "cancelled": false,
+      "ticket": "4439489",
+      "show": "matka",
+      "missing": false
     }
   ],
   "feed": [
+    {
+      "kind": "new",
+      "event": "f1c6643b09f2a7c27f55",
+      "at": "2026-12-08T12:30:18+01:00"
+    },
+    {
+      "kind": "new",
+      "event": "88acfedcc3c03510dd56",
+      "at": "2026-12-08T12:30:18+01:00"
+    },
+    {
+      "kind": "new",
+      "event": "2797ec643c0f06a615a1",
+      "at": "2026-12-08T12:30:18+01:00"
+    },
     {
       "kind": "new",
       "event": "27f31171e3ba6655e8f7",
@@ -1466,9 +1522,9 @@
       "at": "2026-11-27T19:04:02+01:00"
     }
   ],
-  "lastSuccess": "2026-12-07T10:15:44+01:00",
-  "lastAttempt": "2026-12-07T10:15:44+01:00",
+  "lastSuccess": "2026-12-08T12:30:18+01:00",
+  "lastAttempt": "2026-12-08T12:30:18+01:00",
   "error": false,
-  "fromDate": "2026-12-07",
-  "throughDate": "2026-12-20"
+  "fromDate": "2026-12-08",
+  "throughDate": "2026-12-21"
 }
