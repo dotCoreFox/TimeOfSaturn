@@ -941,7 +941,7 @@
       "category": "Balet",
       "url": "https://www.ndbrno.cz/program/louskacek-13/",
       "cancelled": false,
-      "ticket": "",
+      "ticket": "4223622",
       "show": "louskáček",
       "missing": false
     },
@@ -1100,9 +1100,45 @@
       "ticket": "4439489",
       "show": "matka",
       "missing": false
+    },
+    {
+      "id": "29b8b423a3f4568acea6",
+      "date": "2026-12-22",
+      "time": "14:00",
+      "title": "Louskáček",
+      "venue": "Janáčkovo divadlo",
+      "category": "Balet",
+      "url": "https://www.ndbrno.cz/program/louskacek-17/",
+      "cancelled": false,
+      "ticket": "",
+      "show": "louskáček",
+      "missing": false
+    },
+    {
+      "id": "e7cf9fecf0a4c4564f21",
+      "date": "2026-12-22",
+      "time": "18:00",
+      "title": "Louskáček",
+      "venue": "Janáčkovo divadlo",
+      "category": "Balet",
+      "url": "https://www.ndbrno.cz/program/louskacek-16/",
+      "cancelled": false,
+      "ticket": "",
+      "show": "louskáček",
+      "missing": false
     }
   ],
   "feed": [
+    {
+      "kind": "new",
+      "event": "29b8b423a3f4568acea6",
+      "at": "2026-12-09T13:11:49+01:00"
+    },
+    {
+      "kind": "new",
+      "event": "e7cf9fecf0a4c4564f21",
+      "at": "2026-12-09T13:11:49+01:00"
+    },
     {
       "kind": "new",
       "event": "f1c6643b09f2a7c27f55",
@@ -1522,9 +1558,9 @@
       "at": "2026-11-27T19:04:02+01:00"
     }
   ],
-  "lastSuccess": "2026-12-08T12:30:18+01:00",
-  "lastAttempt": "2026-12-08T12:30:18+01:00",
+  "lastSuccess": "2026-12-09T13:11:49+01:00",
+  "lastAttempt": "2026-12-09T13:11:49+01:00",
   "error": false,
-  "fromDate": "2026-12-08",
-  "throughDate": "2026-12-21"
+  "fromDate": "2026-12-09",
+  "throughDate": "2026-12-22"
 }
