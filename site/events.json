@@ -941,7 +941,7 @@
       "category": "Balet",
       "url": "https://www.ndbrno.cz/program/louskacek-13/",
       "cancelled": false,
-      "ticket": "4223622",
+      "ticket": "",
       "show": "louskáček",
       "missing": false
     },
@@ -967,7 +967,7 @@
       "category": "Balet",
       "url": "https://www.ndbrno.cz/program/louskacek-12/",
       "cancelled": false,
-      "ticket": "4223623",
+      "ticket": "",
       "show": "louskáček",
       "missing": false
     },
@@ -1045,7 +1045,7 @@
       "category": "Koncerty",
       "url": "https://www.ndbrno.cz/program/dasha/",
       "cancelled": false,
-      "ticket": "4255925",
+      "ticket": "",
       "show": "dasha s kapelou a vokalisté",
       "missing": false
     },
@@ -1558,8 +1558,8 @@
       "at": "2026-11-27T19:04:02+01:00"
     }
   ],
-  "lastSuccess": "2026-12-10T02:07:28+01:00",
-  "lastAttempt": "2026-12-10T02:07:28+01:00",
+  "lastSuccess": "2026-12-10T15:56:47+01:00",
+  "lastAttempt": "2026-12-10T15:56:47+01:00",
   "error": false,
   "fromDate": "2026-12-10",
   "throughDate": "2026-12-23"
