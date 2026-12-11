@@ -655,7 +655,7 @@
       "category": "Balet",
       "url": "https://www.ndbrno.cz/program/louskacek-8/",
       "cancelled": false,
-      "ticket": "",
+      "ticket": "4223605",
       "show": "louskáček",
       "missing": false
     },
@@ -694,7 +694,7 @@
       "category": "Balet",
       "url": "https://www.ndbrno.cz/program/louskacek-9/",
       "cancelled": false,
-      "ticket": "",
+      "ticket": "4223606",
       "show": "louskáček",
       "missing": false
     },
@@ -720,7 +720,7 @@
       "category": "Balet",
       "url": "https://www.ndbrno.cz/program/louskacek-10/",
       "cancelled": false,
-      "ticket": "",
+      "ticket": "4223615",
       "show": "louskáček",
       "missing": false
     },
@@ -1558,9 +1558,9 @@
       "at": "2026-11-27T19:04:02+01:00"
     }
   ],
-  "lastSuccess": "2026-12-10T15:56:47+01:00",
-  "lastAttempt": "2026-12-10T15:56:47+01:00",
+  "lastSuccess": "2026-12-11T16:58:17+01:00",
+  "lastAttempt": "2026-12-11T16:58:17+01:00",
   "error": false,
-  "fromDate": "2026-12-10",
-  "throughDate": "2026-12-23"
+  "fromDate": "2026-12-11",
+  "throughDate": "2026-12-24"
 }
