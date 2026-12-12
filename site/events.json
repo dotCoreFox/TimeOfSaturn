@@ -655,7 +655,7 @@
       "category": "Balet",
       "url": "https://www.ndbrno.cz/program/louskacek-8/",
       "cancelled": false,
-      "ticket": "4223605",
+      "ticket": "",
       "show": "louskáček",
       "missing": false
     },
@@ -681,7 +681,7 @@
       "category": "Činohra",
       "url": "https://www.ndbrno.cz/program/krasna-anne-marie-3/",
       "cancelled": false,
-      "ticket": "4634194",
+      "ticket": "",
       "show": "krásná anne‑marie",
       "missing": false
     },
@@ -694,7 +694,7 @@
       "category": "Balet",
       "url": "https://www.ndbrno.cz/program/louskacek-9/",
       "cancelled": false,
-      "ticket": "4223606",
+      "ticket": "",
       "show": "louskáček",
       "missing": false
     },
@@ -720,7 +720,7 @@
       "category": "Balet",
       "url": "https://www.ndbrno.cz/program/louskacek-10/",
       "cancelled": false,
-      "ticket": "4223615",
+      "ticket": "",
       "show": "louskáček",
       "missing": false
     },
@@ -876,7 +876,7 @@
       "category": "Balet",
       "url": "https://www.ndbrno.cz/program/louskacek-11/",
       "cancelled": false,
-      "ticket": "",
+      "ticket": "4223620",
       "show": "louskáček",
       "missing": false
     },
@@ -967,7 +967,7 @@
       "category": "Balet",
       "url": "https://www.ndbrno.cz/program/louskacek-12/",
       "cancelled": false,
-      "ticket": "",
+      "ticket": "4223623",
       "show": "louskáček",
       "missing": false
     },
@@ -1558,9 +1558,9 @@
       "at": "2026-11-27T19:04:02+01:00"
     }
   ],
-  "lastSuccess": "2026-12-11T16:58:17+01:00",
-  "lastAttempt": "2026-12-11T16:58:17+01:00",
+  "lastSuccess": "2026-12-12T16:14:00+01:00",
+  "lastAttempt": "2026-12-12T16:14:00+01:00",
   "error": false,
-  "fromDate": "2026-12-11",
-  "throughDate": "2026-12-24"
+  "fromDate": "2026-12-12",
+  "throughDate": "2026-12-25"
 }
