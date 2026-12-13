@@ -1195,6 +1195,346 @@
       "description": "Etnoložka Martina Pavlicová a hudebník a dlouholetý primáš Hradišťanu Jiří Pavlica budou mluvit o moravském folklóru, svých profesních cestách a jejich prolínání s osobním životem. Publikum se může ptát.",
       "url": "https://www.kjm.cz/akce/martina-a-jiri-pavlicovi-odsouzeni-k-folkloru",
       "addedAt": "2026-12-10T02:06:28+01:00"
+    },
+    {
+      "id": "scala-tri-tydny-pod-morem-2026-12-14",
+      "sourceId": "scala",
+      "title": "Tři týdny pod mořem – projekce s debatou",
+      "date": "2026-12-14",
+      "time": "20:00",
+      "city": "Brno",
+      "venue": "Univerzitní kino Scala, Moravské náměstí 127/3",
+      "country": "CZ",
+      "scope": "cz",
+      "type": "Kino",
+      "topics": [
+        "kino",
+        "debaty"
+      ],
+      "description": "Film Martina Kuby sleduje mladého muže pátrajícího na Ukrajině po zmizelém otci; projekci doprovází debata.",
+      "url": "https://www.kinoscala.cz/filmy/katalog/tri-tydny-pod-morem",
+      "addedAt": "2026-12-13T02:01:15+01:00",
+      "price": "170 Kč",
+      "admission": "Film je přístupný od 15 let."
+    },
+    {
+      "id": "projekty-brno-pyvo-hardware-2026-12-17",
+      "sourceId": "projekty-brno",
+      "title": "Brněnské Pyvo – Předvánoční hardware speciál",
+      "date": "2026-12-17",
+      "time": "18:00",
+      "city": "Brno",
+      "venue": "Base48, Mojmírovo náměstí 17",
+      "country": "CZ",
+      "scope": "cz",
+      "type": "Projekty a komunita",
+      "topics": [
+        "projekty",
+        "debaty"
+      ],
+      "description": "Komunitní sraz příznivců Pythonu a hardwaru v hackerspace za účasti lidí z Espressifu. Místo plánovaných přednášek je prostor pro krátká spontánní vystoupení.",
+      "url": "https://pyvo.cz/brno-pyvo/2026-12/",
+      "addedAt": "2026-12-13T02:01:15+01:00",
+      "detailText": "Možná je i výměna samolepek, pokud je účastníci přinesou."
+    },
+    {
+      "id": "ritualy-polsko-rkp-szczodre-gody-barchow-2026-12-19",
+      "sourceId": "ritualy-polsko",
+      "title": "Szczodre Gody – Barchów",
+      "date": "2026-12-19",
+      "time": "10:00",
+      "city": "Barchów",
+      "venue": "Přesné místo sdělí pořadatel po přihlášení",
+      "country": "PL",
+      "scope": "near",
+      "type": "Pohanství a rituály",
+      "topics": [
+        "ritualy"
+      ],
+      "description": "Společná náboženská oslava slovanského svátku zimního slunovratu u varšavské komunity Rodzimy Kościół Polski. Svátek připomíná návrat světla a začátek nového slunečního cyklu.",
+      "url": "https://rkp.org.pl/kalendarz/#:~:text=Szczodre%20Gody%20%C2%B7%2019-20.12.2026%20%C2%B7%20Mazowieckie%2C%20Warszawa",
+      "addedAt": "2026-12-13T02:01:15+01:00",
+      "endDate": "2026-12-20",
+      "admission": "Účast i pro zájemce mimo spolek, kterým je blízká slovanská víra a kultura. Omezená kapacita; předem je třeba kontaktovat pořadatele prostřednictvím jeho veřejné stránky a domluvit účast. Možnost účasti jen jako divák pozvánka neuvádí."
+    },
+    {
+      "id": "ritualy-polsko-rkp-szczodre-gody-krakow-2026-12-19",
+      "sourceId": "ritualy-polsko",
+      "title": "Szczodre Gody – Kraków",
+      "date": "2026-12-19",
+      "time": "12:00",
+      "city": "Kraków",
+      "venue": "Přesné místo sdělí pořadatel po přihlášení",
+      "country": "PL",
+      "scope": "near",
+      "type": "Pohanství a rituály",
+      "topics": [
+        "ritualy"
+      ],
+      "description": "Společná náboženská oslava slovanského svátku zimního slunovratu u malopolské komunity Rodzimy Kościół Polski. Svátek připomíná návrat světla a začátek nového slunečního cyklu.",
+      "url": "https://rkp.org.pl/kalendarz/#:~:text=Szczodre%20Gody%20%C2%B7%2019.12.2026%20%C2%B7%20Ma%C5%82opolskie%2C%20Krak%C3%B3w",
+      "addedAt": "2026-12-13T02:01:15+01:00",
+      "admission": "Účast i pro zájemce mimo spolek, kterým je blízká slovanská víra a kultura. Omezená kapacita; předem je třeba kontaktovat pořadatele prostřednictvím jeho veřejné stránky a domluvit účast. Možnost účasti jen jako divák pozvánka neuvádí."
+    },
+    {
+      "id": "ritualy-polsko-rkp-szczodre-gody-dolhobyczow-2026-12-19",
+      "sourceId": "ritualy-polsko",
+      "title": "Szczodre Gody – Dołhobyczów",
+      "date": "2026-12-19",
+      "time": "12:00",
+      "city": "Dołhobyczów",
+      "venue": "Přesné místo sdělí pořadatel po přihlášení",
+      "country": "PL",
+      "scope": "near",
+      "type": "Pohanství a rituály",
+      "topics": [
+        "ritualy"
+      ],
+      "description": "Společná náboženská oslava slovanského svátku zimního slunovratu u lublinské komunity Rodzimy Kościół Polski. Svátek připomíná návrat světla a začátek nového slunečního cyklu.",
+      "url": "https://rkp.org.pl/kalendarz/#:~:text=Szczodre%20Gody%20%C2%B7%2019.12.2026%20%C2%B7%20Lubelskie",
+      "addedAt": "2026-12-13T02:01:15+01:00",
+      "admission": "Účast i pro zájemce mimo spolek, kterým je blízká slovanská víra a kultura. Omezená kapacita; předem je třeba kontaktovat pořadatele prostřednictvím jeho veřejné stránky a domluvit účast. Možnost účasti jen jako divák pozvánka neuvádí."
+    },
+    {
+      "id": "ritualy-cesko-studio-k3-slunovrat-jezulatko-2026-12-21",
+      "sourceId": "ritualy-cesko",
+      "title": "Rituál Slunovratu a kouzlo Pražského Jezulátka",
+      "date": "2026-12-21",
+      "time": "18:30",
+      "city": "Praha",
+      "venue": "Studio K3, Karlovo náměstí 319/3",
+      "country": "CZ",
+      "scope": "cz",
+      "type": "Pohanství a rituály",
+      "topics": [
+        "ritualy"
+      ],
+      "description": "Sofie Kalyani Sarras vede večerní slunovratový rituál propojený s vánoční symbolikou, vyprávěním a společnou mantrou.",
+      "url": "https://www.studio-k3.cz/akce/ritual-slunovratu-a-kouzlo-prazskeho-jezulatka",
+      "addedAt": "2026-12-13T02:01:15+01:00",
+      "price": "Doporučený příspěvek 444 Kč v hotovosti",
+      "detailText": "Dobrovolně lze přinést vlastní svíci, pramenitou vodu nebo předmět na symbolický oltář."
+    },
+    {
+      "id": "ritualy-polsko-rkp-szczodre-gody-smoldzino-2026-12-26",
+      "sourceId": "ritualy-polsko",
+      "title": "Szczodre Gody – Smołdzino",
+      "date": "2026-12-26",
+      "time": "12:00",
+      "city": "Smołdzino",
+      "venue": "Přesné místo sdělí pořadatel po přihlášení",
+      "country": "PL",
+      "scope": "near",
+      "type": "Pohanství a rituály",
+      "topics": [
+        "ritualy"
+      ],
+      "description": "Společná náboženská oslava slovanského svátku zimního slunovratu u pomořanské komunity Rodzimy Kościół Polski. Svátek připomíná návrat světla a začátek nového slunečního cyklu.",
+      "url": "https://rkp.org.pl/kalendarz/#:~:text=Szczodre%20Gody%20%C2%B7%2026.12.2026%20%C2%B7%20Pomorskie",
+      "addedAt": "2026-12-13T02:01:15+01:00",
+      "admission": "Účast i pro zájemce mimo spolek, kterým je blízká slovanská víra a kultura. Omezená kapacita; předem je třeba kontaktovat pořadatele prostřednictvím jeho veřejné stránky a domluvit účast. Možnost účasti jen jako divák pozvánka neuvádí."
+    },
+    {
+      "id": "ritualy-polsko-rkp-szczodre-gody-radom-2026-12-27",
+      "sourceId": "ritualy-polsko",
+      "title": "Szczodre Gody – Radom",
+      "date": "2026-12-27",
+      "time": "12:00",
+      "city": "Radom",
+      "venue": "Přesné místo sdělí pořadatel po přihlášení",
+      "country": "PL",
+      "scope": "near",
+      "type": "Pohanství a rituály",
+      "topics": [
+        "ritualy"
+      ],
+      "description": "Společná náboženská oslava slovanského svátku zimního slunovratu u radomské komunity Rodzimy Kościół Polski. Svátek připomíná návrat světla a začátek nového slunečního cyklu.",
+      "url": "https://rkp.org.pl/kalendarz/#:~:text=Szczodre%20Gody%20%C2%B7%2027.12.2026%20%C2%B7%20Mazowieckie%2C%20Radom",
+      "addedAt": "2026-12-13T02:01:15+01:00",
+      "admission": "Účast i pro zájemce mimo spolek, kterým je blízká slovanská víra a kultura. Omezená kapacita; předem je třeba kontaktovat pořadatele prostřednictvím jeho veřejné stránky a domluvit účast. Možnost účasti jen jako divák pozvánka neuvádí."
+    },
+    {
+      "id": "ceska-pohanska-spolecnost-dobra-spolecnost-praha-2027-01-08",
+      "sourceId": "ceska-pohanska-spolecnost",
+      "title": "V pražské dobré společnosti – leden",
+      "date": "2027-01-08",
+      "time": "19:00",
+      "city": "Praha",
+      "venue": "Skotský klub Šedý pes, Na Březince 16/1232",
+      "country": "CZ",
+      "scope": "cz",
+      "type": "Pohanství a rituály",
+      "topics": [
+        "ritualy",
+        "debaty"
+      ],
+      "description": "Neformální setkání pohanské komunity, na kterém je prostor pro rozhovor, otázky a poznávání lidí z různých pohanských směrů.",
+      "url": "https://pohanskaspolecnost.cz/kalendar-akci/#:~:text=V%20pra%C5%BEsk%C3%A9%20dobr%C3%A9%20spole%C4%8Dnosti%20%E2%80%93%20leden",
+      "addedAt": "2026-12-13T02:01:15+01:00",
+      "admission": "Určeno i pro nově příchozí a další zájemce. Jde o společenské setkání, nikoli o obřad."
+    },
+    {
+      "id": "kurzy-cr-exceltown-uvod-power-bi-2027-01-14",
+      "sourceId": "kurzy-cr",
+      "title": "Kurz Úvod do Power BI, 1 den",
+      "date": "2027-01-14",
+      "time": "09:00",
+      "city": "Praha",
+      "venue": "ExcelTown, Drtinova 8",
+      "country": "CZ",
+      "scope": "cz",
+      "type": "Kurzy a dovednosti",
+      "topics": [
+        "kurzy",
+        "prakticke"
+      ],
+      "description": "Na jednodenním školení se seznámíte s fungováním Power BI, přípravou dat v Power Query a vizualizací dat v reportech.",
+      "url": "https://exceltown.com/terminy/kurz-uvod-do-power-bi-1-den-2027-01-14-2027-01-14/",
+      "addedAt": "2026-12-13T02:01:15+01:00",
+      "price": "3 509 Kč s DPH (aktuální zvýhodněná cena)",
+      "admission": "Přihlášení u pořadatele; lze absolvovat prezenčně nebo online."
+    },
+    {
+      "id": "kjm-ma21-martin-falk-2027-01-18",
+      "sourceId": "kjm-ma21",
+      "title": "Martin Falk: Život v záři záření II.",
+      "date": "2027-01-18",
+      "time": "17:00",
+      "city": "Brno",
+      "venue": "Ústřední knihovna Jiřího Mahena, velký sál v 5. patře",
+      "country": "CZ",
+      "scope": "cz",
+      "type": "Přednášky a debaty",
+      "topics": [
+        "hoste"
+      ],
+      "description": "Radiobiolog Martin Falk z Biofyzikálního ústavu AV ČR přiblíží působení ionizujícího záření na živé buňky a lidskou DNA.",
+      "url": "https://www.kjm.cz/akce/martin-falk-zivot-v-zari-zareni-ii",
+      "addedAt": "2026-12-13T02:01:15+01:00"
+    },
+    {
+      "id": "kjm-ma21-pavel-kapler-2027-01-21",
+      "sourceId": "kjm-ma21",
+      "title": "Pavel Kapler: Antarktida proměnlivá",
+      "date": "2027-01-21",
+      "time": "17:00",
+      "city": "Brno",
+      "venue": "Ústřední knihovna Jiřího Mahena, velký sál v 5. patře",
+      "country": "CZ",
+      "scope": "cz",
+      "type": "Přednášky a debaty",
+      "topics": [
+        "hoste"
+      ],
+      "description": "Polárník Pavel Kapler, který vedl deset antarktických výprav, představí výzkum na české polární stanici, život na základně a setkání s místními zvířaty.",
+      "url": "https://www.kjm.cz/akce/pavel-kapler-antarktida-promenliva",
+      "addedAt": "2026-12-13T02:01:15+01:00"
+    },
+    {
+      "id": "kurzy-cr-exceltown-power-query-pivot-2027-01-27",
+      "sourceId": "kurzy-cr",
+      "title": "Kurz Power Query a Power Pivot – nové nástroje v Excelu",
+      "date": "2027-01-27",
+      "time": "09:00",
+      "city": "Praha",
+      "venue": "ExcelTown, Drtinova 8",
+      "country": "CZ",
+      "scope": "cz",
+      "type": "Kurzy a dovednosti",
+      "topics": [
+        "kurzy",
+        "prakticke"
+      ],
+      "description": "Vyzkoušíte si automatizaci úprav dat, slučování tabulek a hromadné načítání souborů v Power Query. V Power Pivotu propojíte tabulky pro společnou analýzu.",
+      "url": "https://exceltown.com/terminy/kurz-power-query-a-power-pivot-nove-nastroje-v-excelu-1-den-2027-01-27-2027-01-27/",
+      "addedAt": "2026-12-13T02:01:15+01:00",
+      "price": "4 598 Kč s DPH",
+      "admission": "Přihlášení u pořadatele; lze absolvovat prezenčně nebo online."
+    },
+    {
+      "id": "kjm-ma21-marie-zelbova-2027-01-27",
+      "sourceId": "kjm-ma21",
+      "title": "Literární salón No. 45: Marie Zelbová – Táňa / Praha 3 / Žižkov",
+      "date": "2027-01-27",
+      "time": "17:30",
+      "city": "Brno",
+      "venue": "Ústřední knihovna Jiřího Mahena, velký sál v 5. patře",
+      "country": "CZ",
+      "scope": "cz",
+      "type": "Přednášky a debaty",
+      "topics": [
+        "hoste",
+        "hudba",
+        "kino"
+      ],
+      "description": "Marie Zelbová představí autobiografickou knihu o dětství v prostředí pražského undergroundu na přelomu osmdesátých a devadesátých let.",
+      "url": "https://www.kjm.cz/akce/literarni-salon-no-45-marie-zelbova-tana-praha-3-zizkov",
+      "addedAt": "2026-12-13T02:01:15+01:00",
+      "detailText": "Večer doplní písně brněnské písničkářky a krátký dokument Kryštof Krnáč, žák (1999)."
+    },
+    {
+      "id": "kjm-ma21-libor-zajic-2027-01-28",
+      "sourceId": "kjm-ma21",
+      "title": "Libor Zajíc: Spasení a zatracení – svatí a hříšníci",
+      "date": "2027-01-28",
+      "time": "17:00",
+      "city": "Brno",
+      "venue": "Ústřední knihovna Jiřího Mahena, velký sál v 5. patře",
+      "country": "CZ",
+      "scope": "cz",
+      "type": "Přednášky a debaty",
+      "topics": [
+        "hoste"
+      ],
+      "description": "Historik Libor Zajíc vysvětlí, jak lidé ve středověkých českých zemích chápali smrt, posmrtný život a očistec.",
+      "url": "https://www.kjm.cz/akce/libor-zajic-spaseni-a-zatraceni-svati-a-hrisnici",
+      "addedAt": "2026-12-13T02:01:15+01:00",
+      "detailText": "Zabývat se bude také náhrobními památkami, úctou k předkům, svatým a jejich relikviím."
+    },
+    {
+      "id": "ceska-pohanska-spolecnost-bardsky-vecer-praha-2027-02-01",
+      "sourceId": "ceska-pohanska-spolecnost",
+      "title": "Bardský večer – Praha",
+      "date": "2027-02-01",
+      "time": "19:00",
+      "city": "Praha",
+      "venue": "Whisky & Kilt",
+      "country": "CZ",
+      "scope": "cz",
+      "type": "Pohanství a rituály",
+      "topics": [
+        "ritualy",
+        "hudba",
+        "projekty"
+      ],
+      "description": "Večer autorské poezie, prózy a hudby s pohanskými tématy. Účastníci mohou představit vlastní tvorbu nebo naslouchat vystoupením ostatních.",
+      "url": "https://pohanskaspolecnost.cz/kalendar-akci/#:~:text=Bardsk%C3%BD%20ve%C4%8Der%20%E2%80%93%20Praha",
+      "addedAt": "2026-12-13T02:01:15+01:00",
+      "admission": "Pořadatel zve i posluchače. Vystoupení je možné ohlásit předem, případně se zapojit na místě podle času; pouze vlastní tvorba.",
+      "detailText": "Na jedno vystoupení se předpokládá přibližně 10–15 minut."
+    },
+    {
+      "id": "kurzy-cr-exceltown-stredne-pokrocile-power-bi-2027-02-03",
+      "sourceId": "kurzy-cr",
+      "title": "Kurz Středně pokročilé Power BI, 2 dny",
+      "date": "2027-02-03",
+      "time": "09:00",
+      "city": "Praha",
+      "venue": "ExcelTown, Drtinova 8",
+      "country": "CZ",
+      "scope": "cz",
+      "type": "Kurzy a dovednosti",
+      "topics": [
+        "kurzy",
+        "prakticke"
+      ],
+      "description": "Dvoudenní kurz navazuje na základy Power BI a ukáže pokročilejší kombinace transformací dat v Power Query, výpočty DAX a další vizuály.",
+      "url": "https://exceltown.com/terminy/kurz-stredne-pokrocile-power-bi-2-dny-2027-02-03-2027-02-04/",
+      "addedAt": "2026-12-13T02:01:15+01:00",
+      "endDate": "2027-02-04",
+      "price": "8 470 Kč s DPH",
+      "admission": "Přihlášení u pořadatele; lze absolvovat prezenčně nebo online.",
+      "detailText": "Součástí je práce s funkcemi SUMX a CALCULATE, časovými výpočty a cloudovým prostředím Power BI."
     }
   ],
   "failures": [
