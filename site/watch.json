@@ -22,537 +22,6 @@
           "addedAt": "2026-11-27T22:31:59+01:00"
         },
         {
-          "id": "go-to-brno-7fca319e73b07240f3",
-          "sourceId": "go-to-brno",
-          "title": "Bleší trhy Brno ALFA pasáž/ Flea market",
-          "date": "2026-12-12",
-          "time": "",
-          "city": "Brno",
-          "venue": "Alfa pasáž Brno",
-          "country": "CZ",
-          "scope": "cz",
-          "type": "Ostatní",
-          "topics": [],
-          "url": "https://www.gotobrno.cz/akce/blesi-trhy-brno-alfa-pasaz-flea-market/",
-          "description": "Bleší trhy v Brně zaměřené na sběratelství, řemesla, hobby, umění a použité zboží.",
-          "endDate": "2026-12-13",
-          "organizerUrl": "",
-          "cancelled": false,
-          "addedAt": "2026-12-07T02:03:59+01:00"
-        },
-        {
-          "id": "go-to-brno-6b485fd6fe360f606d",
-          "sourceId": "go-to-brno",
-          "title": "Workshop KETTLEBELL: Základní techniky",
-          "date": "2026-12-12",
-          "time": "09:00",
-          "city": "Brno",
-          "venue": "GYM&Joy, Brno",
-          "country": "CZ",
-          "scope": "cz",
-          "type": "Ostatní",
-          "topics": [],
-          "url": "https://www.gotobrno.cz/akce/workshop-kettlebell-zakladni-techniky/",
-          "description": "Chodíš ve fitku kolem kettlebellů, ale raději sáhneš po něčem, s čím už umíš? Nebo už swing či clean cvičíš, ale nejsi si jistý…",
-          "organizerUrl": "https://zarezervuj.si/r/zuzana-urbanova/kettlebell-zakladni-techniky-2",
-          "cancelled": false,
-          "addedAt": "2026-12-07T02:03:59+01:00"
-        },
-        {
-          "id": "go-to-brno-cbdf0d3dc8e3c2882a",
-          "sourceId": "go-to-brno",
-          "title": "Vánoční MINT Market ve Wannieck Gallery vol. 2",
-          "date": "2026-12-12",
-          "time": "10:00",
-          "city": "Brno",
-          "venue": "Wannieck Gallery",
-          "country": "CZ",
-          "scope": "cz",
-          "type": "Ostatní",
-          "topics": [],
-          "url": "https://www.gotobrno.cz/akce/vanocni-mint-market-ve-wannieck-gallery-vol-2/",
-          "description": "Poslední šance pořídit vánoční dárky v Brně? Máme ji pro vás! MINT Market se 12. a 13. prosince vrátí do Wannieck Gallery a bude…",
-          "organizerUrl": "https://www.mintmarket.cz/cs/trh/brno-97",
-          "cancelled": false,
-          "addedAt": "2026-12-07T02:03:59+01:00"
-        },
-        {
-          "id": "go-to-brno-862d8f84d8234cb6ca",
-          "sourceId": "go-to-brno",
-          "title": "Vánoce v Lužánkách",
-          "date": "2026-12-12",
-          "time": "13:00",
-          "city": "Brno",
-          "venue": "SVČ Lužánky - Lidická",
-          "country": "CZ",
-          "scope": "cz",
-          "type": "Ostatní",
-          "topics": [],
-          "url": "https://www.gotobrno.cz/akce/vanoce-v-luzankach/",
-          "description": "Lužánecké pracoviště Lidická zve na Vánoce v Lužánkách! Na programu budou tvořivé dílny, vánoční obchůdek a divadelní vstupy s názvem Vánoční automat.",
-          "organizerUrl": "https://www.luzanky.cz/lidicka/akce/76617/vanoce-v-luzankach",
-          "cancelled": false,
-          "addedAt": "2026-12-07T02:03:59+01:00"
-        },
-        {
-          "id": "go-to-brno-8ea809c5253b0259a9",
-          "sourceId": "go-to-brno",
-          "title": "Víkendové prohlídky adventním Brnem",
-          "date": "2026-12-12",
-          "time": "13:00",
-          "city": "Brno",
-          "venue": "Začátek: Stará radnice, Radnická 8",
-          "country": "CZ",
-          "scope": "cz",
-          "type": "Ostatní",
-          "topics": [],
-          "url": "https://www.gotobrno.cz/akce/vikendove-prohlidky-adventnim-brnem/",
-          "description": "Jste v Brně poprvé? Objevte hlavní památky při komentované procházce historickým centrem!",
-          "readingFacts": [
-            [
-              "Délka",
-              "60 – 70 minut"
-            ],
-            [
-              "Místo srazu",
-              "Stará radnice, Radnická 8"
-            ],
-            [
-              "Trasa",
-              "Stará radnice – Zelný trh – Dominikánské náměstí – Nová radnice – náměstí Svobody – kostel sv. Jakuba – Moravské náměstí"
-            ],
-            [
-              "Vstupné",
-              "150 Kč"
-            ]
-          ],
-          "readingLinks": [
-            {
-              "name": "Vstupenky online",
-              "url": "https://vstupenky.ticbrno.cz/brno-s-pruvodcem"
-            }
-          ],
-          "cancelled": false,
-          "addedAt": "2026-12-07T02:03:59+01:00"
-        },
-        {
-          "id": "go-to-brno-bda788a6d22da83864",
-          "sourceId": "go-to-brno",
-          "title": "Advent u šlechtičen",
-          "date": "2026-12-12",
-          "time": "14:00",
-          "city": "Brno",
-          "venue": "Palácšlechtičen, Kobližná 1, Brno-střed",
-          "country": "CZ",
-          "scope": "cz",
-          "type": "Ostatní",
-          "topics": [],
-          "url": "https://www.gotobrno.cz/akce/advent-u-slechticen-3/",
-          "description": "Srdečně vás zveme na program z cyklu Advent u Šlechtičen, který vás přenese do časů, kdy byl prosinec pro děti nejradostnějším, ale i nejtajuplnějším…",
-          "organizerUrl": "https://www.mzm.cz/mista/oteviraci-doba-a-vstupne/",
-          "cancelled": false,
-          "addedAt": "2026-12-08T12:30:27+01:00"
-        },
-        {
-          "id": "go-to-brno-5e3207176878dbacf8",
-          "sourceId": "go-to-brno",
-          "title": "Hurvínek prodává nevěstu",
-          "date": "2026-12-12",
-          "time": "14:00",
-          "city": "Brno",
-          "venue": "Reduta – Národní divadlo Brno",
-          "country": "CZ",
-          "scope": "cz",
-          "type": "Ostatní",
-          "topics": [],
-          "url": "https://www.gotobrno.cz/akce/hurvinek-prodava-nevestu/",
-          "description": "Taťuldo, jak se prodává nevěsta? Jak jsi přišel na to, že by někdo prodal nevěstu, Hurvínku? No tady čtu: Národní divadlo Brno uvádí operu…",
-          "organizerUrl": "https://www.ndbrno.cz/opera/hurvinek-prodava-nevestu/",
-          "cancelled": false,
-          "addedAt": "2026-11-30T02:02:10+01:00"
-        },
-        {
-          "id": "go-to-brno-1229ddaf336e295222",
-          "sourceId": "go-to-brno",
-          "title": "Louskáček",
-          "date": "2026-12-12",
-          "time": "14:00",
-          "city": "Brno",
-          "venue": "Národní divadlo Brno - Janáčkovo divadlo",
-          "country": "CZ",
-          "scope": "cz",
-          "type": "Ostatní",
-          "topics": [],
-          "url": "https://www.gotobrno.cz/akce/louskacek/",
-          "description": "Proč se celý svět neobejde o Vánocích bez Louskáčka? Protože Čajkovského hudba spolu s vánočním příběhem malé Klárky chytne v tomto čase za srdce…",
-          "organizerUrl": "https://www.ndbrno.cz/balet/louskacek/",
-          "cancelled": false,
-          "addedAt": "2026-12-07T02:03:59+01:00"
-        },
-        {
-          "id": "go-to-brno-5e6578b6e9d1afa5a7",
-          "sourceId": "go-to-brno",
-          "title": "Vánoční ladění – tvořivé vánoční dílničky",
-          "date": "2026-12-12",
-          "time": "14:00",
-          "city": "Brno",
-          "venue": "Hrad Špilberk",
-          "country": "CZ",
-          "scope": "cz",
-          "type": "Ostatní",
-          "topics": [],
-          "url": "https://www.gotobrno.cz/akce/vanocni-ladeni-tvorive-vanocni-dilnicky/",
-          "description": "Zastavte předvánoční spěch a vyrobte si s dětmi dvě originální ozdoby. Čeká vás tvoření veselého sněhuláka se zářícím nosíkem i třpytivé drátkované vločky s…",
-          "readingFacts": [
-            [
-              "Vstupné",
-              "70 Kč/dítě (doprovod zdarma)"
-            ]
-          ],
-          "cancelled": false,
-          "addedAt": "2026-12-07T02:03:59+01:00"
-        },
-        {
-          "id": "go-to-brno-5fbc819603ba99e3be",
-          "sourceId": "go-to-brno",
-          "title": "Víkendové prohlídky adventním Brnem v angličtině nebo němčině",
-          "date": "2026-12-12",
-          "time": "14:00",
-          "city": "Brno",
-          "venue": "Začátek: Stará radnice, Radnická 8",
-          "country": "CZ",
-          "scope": "cz",
-          "type": "Ostatní",
-          "topics": [],
-          "url": "https://www.gotobrno.cz/akce/vikendove-prohlidky-adventnim-brnem-v-anglictine-nebo-nemcine/",
-          "description": "Jste v Brně poprvé? Objevte hlavní památky při komentované procházce historickým centrem! Vybrat si můžete prohlídku v angličtině nebo němčině.",
-          "readingFacts": [
-            [
-              "Délka",
-              "60 – 70 minut"
-            ],
-            [
-              "Místo srazu",
-              "Stará radnice, Radnická 8"
-            ],
-            [
-              "Trasa",
-              "Stará radnice – Zelný trh – Dominikánské náměstí – Nová radnice – náměstí Svobody – kostel sv. Jakuba – Moravské náměstí"
-            ],
-            [
-              "Vstupné",
-              "200 Kč"
-            ]
-          ],
-          "readingLinks": [
-            {
-              "name": "Anglická prohlídka",
-              "url": "https://vstupenky.ticbrno.cz/en/christmas-guided-tours"
-            },
-            {
-              "name": "Německá prohlídka",
-              "url": "https://vstupenky.ticbrno.cz/en/weihnachtsfuhrungen"
-            }
-          ],
-          "cancelled": false,
-          "addedAt": "2026-11-27T22:36:15+01:00"
-        },
-        {
-          "id": "go-to-brno-b3056f877f52a31d46",
-          "sourceId": "go-to-brno",
-          "title": "Vánoční ladění – tvořivé vánoční dílničky",
-          "date": "2026-12-12",
-          "time": "15:00",
-          "city": "Brno",
-          "venue": "Hrad Špilberk",
-          "country": "CZ",
-          "scope": "cz",
-          "type": "Ostatní",
-          "topics": [],
-          "url": "https://www.gotobrno.cz/akce/vanocni-ladeni-tvorive-vanocni-dilnicky/",
-          "description": "Zastavte předvánoční spěch a vyrobte si s dětmi dvě originální ozdoby. Čeká vás tvoření veselého sněhuláka se zářícím nosíkem i třpytivé drátkované vločky s…",
-          "readingFacts": [
-            [
-              "Vstupné",
-              "70 Kč/dítě (doprovod zdarma)"
-            ]
-          ],
-          "cancelled": false,
-          "addedAt": "2026-12-07T02:03:59+01:00"
-        },
-        {
-          "id": "go-to-brno-f7e496ca127073a209",
-          "sourceId": "go-to-brno",
-          "title": "Vranovský Noční Trail",
-          "date": "2026-12-12",
-          "time": "15:55",
-          "city": "Brno",
-          "venue": "Samovýčep pro dobré lidi",
-          "country": "CZ",
-          "scope": "cz",
-          "type": "Ostatní",
-          "topics": [],
-          "url": "https://www.gotobrno.cz/akce/vranovsky-nocni-trail-2/",
-          "description": "Vranovský noční trail je závod v zimě a po tmě! Bude to náročné, ale krásné. Zázemí klasicky v prostoru Samovýčepu, přidáme vyhřátý stan, teplou…",
-          "organizerUrl": "https://forms.gle/eFAYn8hMqDxMYZYH8",
-          "cancelled": false,
-          "addedAt": "2026-12-07T02:03:59+01:00"
-        },
-        {
-          "id": "go-to-brno-4732e47028f8b84cdb",
-          "sourceId": "go-to-brno",
-          "title": "Adventní prohlídka bastionu při svíčkách se svařákem nebo moštem",
-          "date": "2026-12-12",
-          "time": "16:00",
-          "city": "Brno",
-          "venue": "Hrad Špilberk",
-          "country": "CZ",
-          "scope": "cz",
-          "type": "Ostatní",
-          "topics": [],
-          "url": "https://www.gotobrno.cz/akce/adventni-prohlidka-bastionu-pri-svickach-se-svarakem-nebo-mostem/",
-          "description": "Zažijte vánoční atmosféru špilberského opevnění, které zachránilo Brno během obléhání města Švédskými vojsky v r. 1645 a poslechněte si jeho fascinující příběh za svitu…",
-          "cancelled": false,
-          "addedAt": "2026-12-07T02:03:59+01:00"
-        },
-        {
-          "id": "go-to-brno-c8fcf150cccaf6840d",
-          "sourceId": "go-to-brno",
-          "title": "Vánoční ladění – tvořivé vánoční dílničky",
-          "date": "2026-12-12",
-          "time": "16:00",
-          "city": "Brno",
-          "venue": "Hrad Špilberk",
-          "country": "CZ",
-          "scope": "cz",
-          "type": "Ostatní",
-          "topics": [],
-          "url": "https://www.gotobrno.cz/akce/vanocni-ladeni-tvorive-vanocni-dilnicky/",
-          "description": "Zastavte předvánoční spěch a vyrobte si s dětmi dvě originální ozdoby. Čeká vás tvoření veselého sněhuláka se zářícím nosíkem i třpytivé drátkované vločky s…",
-          "readingFacts": [
-            [
-              "Vstupné",
-              "70 Kč/dítě (doprovod zdarma)"
-            ]
-          ],
-          "cancelled": false,
-          "addedAt": "2026-12-07T02:03:59+01:00"
-        },
-        {
-          "id": "go-to-brno-b926a6d550e3c97791",
-          "sourceId": "go-to-brno",
-          "title": "Hurvínek prodává nevěstu",
-          "date": "2026-12-12",
-          "time": "16:30",
-          "city": "Brno",
-          "venue": "Reduta – Národní divadlo Brno",
-          "country": "CZ",
-          "scope": "cz",
-          "type": "Ostatní",
-          "topics": [],
-          "url": "https://www.gotobrno.cz/akce/hurvinek-prodava-nevestu/",
-          "description": "Taťuldo, jak se prodává nevěsta? Jak jsi přišel na to, že by někdo prodal nevěstu, Hurvínku? No tady čtu: Národní divadlo Brno uvádí operu…",
-          "organizerUrl": "https://www.ndbrno.cz/opera/hurvinek-prodava-nevestu/",
-          "cancelled": false,
-          "addedAt": "2026-11-30T02:02:10+01:00"
-        },
-        {
-          "id": "go-to-brno-2701d360d1f7bb5a41",
-          "sourceId": "go-to-brno",
-          "title": "Adventní koncert Vachova sboru moravských učitelek",
-          "date": "2026-12-12",
-          "time": "17:00",
-          "city": "Brno",
-          "venue": "Kostel Blahoslavené Marie Restituty, Brno-Lesná",
-          "country": "CZ",
-          "scope": "cz",
-          "type": "Ostatní",
-          "topics": [],
-          "url": "https://www.gotobrno.cz/akce/adventni-koncert-vachova-sboru-moravskych-ucitelek/",
-          "description": "Za doprovodu varhan zazní skladby C. Saint-saense a K. Andrého Arnesena. Sólového zpěvu se ujme Bedřiška Ponížilová. Koncert diriguje Emílie Adámková",
-          "cancelled": false,
-          "addedAt": "2026-12-08T12:30:27+01:00"
-        },
-        {
-          "id": "go-to-brno-b5580c147face500c4",
-          "sourceId": "go-to-brno",
-          "title": "Krásná Anne-Marie",
-          "date": "2026-12-12",
-          "time": "17:00",
-          "city": "Brno",
-          "venue": "Mahenovo divadlo – Národní divadlo Brno",
-          "country": "CZ",
-          "scope": "cz",
-          "type": "Ostatní",
-          "topics": [],
-          "url": "https://www.gotobrno.cz/akce/krasna-anne-marie/",
-          "description": "Zpověď druhořadé herečky",
-          "organizerUrl": "https://www.ndbrno.cz/cinohra/krasna-anne%e2%80%91marie/",
-          "cancelled": false,
-          "addedAt": "2026-12-08T12:30:27+01:00"
-        },
-        {
-          "id": "go-to-brno-0a782bcdf1f426cd85",
-          "sourceId": "go-to-brno",
-          "title": "Pan Biedermann a žháři",
-          "date": "2026-12-12",
-          "time": "17:30",
-          "city": "Brno",
-          "venue": "Poštovská 8a",
-          "country": "CZ",
-          "scope": "cz",
-          "type": "Ostatní",
-          "topics": [],
-          "url": "https://www.gotobrno.cz/akce/pan-biedermann-a-zhari/",
-          "description": "Poklidný život v plamenech.",
-          "organizerUrl": "https://www.hadivadlo.cz/inscenace/pan-biedermann-a-zhari",
-          "cancelled": false,
-          "addedAt": "2026-12-08T12:30:27+01:00"
-        },
-        {
-          "id": "go-to-brno-f1a295c7ac37d0936c",
-          "sourceId": "go-to-brno",
-          "title": "Louskáček",
-          "date": "2026-12-12",
-          "time": "18:00",
-          "city": "Brno",
-          "venue": "Národní divadlo Brno - Janáčkovo divadlo",
-          "country": "CZ",
-          "scope": "cz",
-          "type": "Ostatní",
-          "topics": [],
-          "url": "https://www.gotobrno.cz/akce/louskacek/",
-          "description": "Proč se celý svět neobejde o Vánocích bez Louskáčka? Protože Čajkovského hudba spolu s vánočním příběhem malé Klárky chytne v tomto čase za srdce…",
-          "organizerUrl": "https://www.ndbrno.cz/balet/louskacek/",
-          "cancelled": false,
-          "addedAt": "2026-12-07T02:03:59+01:00"
-        },
-        {
-          "id": "go-to-brno-3449baff3862730d33",
-          "sourceId": "go-to-brno",
-          "title": "Ten Vánoční Čas",
-          "date": "2026-12-12",
-          "time": "18:00",
-          "city": "Brno",
-          "venue": "Dělnický dům Židenice",
-          "country": "CZ",
-          "scope": "cz",
-          "type": "Ostatní",
-          "topics": [],
-          "url": "https://www.gotobrno.cz/akce/ten-vanocni-cas/",
-          "description": "Folklorní soubor Javorník Brno, jeden z nejstarších a největších folklorních souborů v Česku, zve na svůj tradiční vánoční pořad Ten vánoční čas.",
-          "organizerUrl": "https://javornikbrno.cz/vystoupeni/ten-vanocni-cas-2026/",
-          "cancelled": false,
-          "addedAt": "2026-12-08T12:30:27+01:00"
-        },
-        {
-          "id": "go-to-brno-8b5b9a75606054afc3",
-          "sourceId": "go-to-brno",
-          "title": "Divadlo Kam jdeš?: Je čas vyrazit",
-          "date": "2026-12-12",
-          "time": "19:00",
-          "city": "Brno",
-          "venue": "Divadlo Koráb",
-          "country": "CZ",
-          "scope": "cz",
-          "type": "Ostatní",
-          "topics": [],
-          "url": "https://www.gotobrno.cz/akce/divadlo-kam-jdes-je-cas-vyrazit-4/",
-          "description": "Syrová výpověď doprovázená živou hudbou. Linda je česká Bridget Jones: její ironie osvobozuje, ale bolí. Vypráví příběh o tom, co se stane, když vesmír…",
-          "organizerUrl": "https://goout.net/cs/je-cas-vyrazit/szlpnny/",
-          "cancelled": false,
-          "addedAt": "2026-12-08T12:30:27+01:00"
-        },
-        {
-          "id": "go-to-brno-634a3fda427132b69a",
-          "sourceId": "go-to-brno",
-          "title": "Johann Strauss Gala",
-          "date": "2026-12-12",
-          "time": "19:00",
-          "city": "Brno",
-          "venue": "Janáčkovo divadlo",
-          "country": "CZ",
-          "scope": "cz",
-          "type": "Ostatní",
-          "topics": [],
-          "url": "https://www.gotobrno.cz/akce/johann-strauss-gala/",
-          "description": "Jak lépe strávit silvestrovský předvečer, než ve společnosti slavných operetních melodií?",
-          "organizerUrl": "https://www.ndbrno.cz/program/johann-strass-gala/",
-          "cancelled": false,
-          "addedAt": "2026-12-09T13:11:56+01:00"
-        },
-        {
-          "id": "go-to-brno-694fea0bc079bd8758",
-          "sourceId": "go-to-brno",
-          "title": "KRUCIPÜSK, support Better Way",
-          "date": "2026-12-12",
-          "time": "19:00",
-          "city": "Brno",
-          "venue": "První Patro",
-          "country": "CZ",
-          "scope": "cz",
-          "type": "Ostatní",
-          "topics": [],
-          "url": "https://www.gotobrno.cz/akce/krucipusk-support-better-way/",
-          "description": "Krucipüsk vyráží na podzimní turné k novému EP „V prdeli je tma“, které spatří světlo našeho překrásného světa 1. listopadu 2026. Čerstvé skladby i…",
-          "organizerUrl": "https://goout.net/cs/listky/krucipusk+support-better-way/viinb/?fbclid=IwY2xjawVP-SdleHRuA2FlbQIxMABwZG9mBWJyaWQRMUVoRG1ObEN0b2M4cE03amRzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEfCoh2V7ufd6a2Dc55oB_SIe-0hvFQHY-TGPPW45cwnTQSTpPw1R2mwSnlxpY_aem_QbWeDGnGZSDgA-k6NlijwA",
-          "cancelled": false,
-          "addedAt": "2026-12-08T12:30:27+01:00"
-        },
-        {
-          "id": "go-to-brno-2fad236a0f1baef7d6",
-          "sourceId": "go-to-brno",
-          "title": "PLI – Viktor Černický",
-          "date": "2026-12-12",
-          "time": "19:00",
-          "city": "Brno",
-          "venue": "INDUSTRA",
-          "country": "CZ",
-          "scope": "cz",
-          "type": "Ostatní",
-          "topics": [],
-          "url": "https://www.gotobrno.cz/akce/pli-viktor-cernicky/",
-          "description": "Sólová inscenace na pomezí tance, fyzického divadla a výtvarného umění, která přináší vizuálně působivou studii rovnováhy, vytrvalosti a kreativity.",
-          "organizerUrl": "https://www.smsticket.cz/vstupenky/73168-pli-viktor-cernicky-industra-brno?utm_campaign=smsticket-prodejni-odkaz",
-          "cancelled": false,
-          "addedAt": "2026-12-08T12:30:27+01:00"
-        },
-        {
-          "id": "go-to-brno-499c057f54484346cf",
-          "sourceId": "go-to-brno",
-          "title": "Sluha dvou pánů",
-          "date": "2026-12-12",
-          "time": "19:00",
-          "city": "Brno",
-          "venue": "Mahenovo divadlo – Národní divadlo Brno",
-          "country": "CZ",
-          "scope": "cz",
-          "type": "Ostatní",
-          "topics": [],
-          "url": "https://www.gotobrno.cz/akce/sluha-dvou-panu/",
-          "description": "Truffaldino v nesnázích aneb jak správně servírovat pokrmy a informace?",
-          "organizerUrl": "https://www.ndbrno.cz/cinohra/sluha-dvou-panu/",
-          "cancelled": false,
-          "addedAt": "2026-12-03T02:01:31+01:00"
-        },
-        {
-          "id": "go-to-brno-e8915133c72d48b6d3",
-          "sourceId": "go-to-brno",
-          "title": "Pocta Zuzaně Navarové",
-          "date": "2026-12-12",
-          "time": "20:00",
-          "city": "Brno",
-          "venue": "Metro Music Bar",
-          "country": "CZ",
-          "scope": "cz",
-          "type": "Ostatní",
-          "topics": [],
-          "url": "https://www.gotobrno.cz/akce/pocta-zuzane-navarove/",
-          "description": "Jedinečné zpracování proslulých písní nejen kapel Nerez a KOA",
-          "cancelled": false,
-          "addedAt": "2026-12-09T13:11:56+01:00"
-        },
-        {
           "id": "go-to-brno-9cf07254da36e935f1",
           "sourceId": "go-to-brno",
           "title": "Vánoční oldies party U Dvořáků – DJ Aaron Jay a Littlebgabi",
@@ -613,6 +82,24 @@
           ],
           "cancelled": false,
           "addedAt": "2026-12-09T13:11:56+01:00"
+        },
+        {
+          "id": "go-to-brno-24cd9b2483127d8f4a",
+          "sourceId": "go-to-brno",
+          "title": "Bleší trhy Brno ALFA pasáž/ Flea market",
+          "date": "2026-12-13",
+          "time": "",
+          "city": "Brno",
+          "venue": "Alfa pasáž Brno",
+          "country": "CZ",
+          "scope": "cz",
+          "type": "Ostatní",
+          "topics": [],
+          "url": "https://www.gotobrno.cz/akce/blesi-trhy-brno-alfa-pasaz-flea-market/",
+          "description": "Bleší trhy v Brně zaměřené na sběratelství, řemesla, hobby, umění a použité zboží.",
+          "organizerUrl": "",
+          "cancelled": false,
+          "addedAt": "2026-12-13T02:02:57+01:00"
         },
         {
           "id": "go-to-brno-7a773a8e4a51076656",
@@ -1595,6 +1082,118 @@
           "addedAt": "2026-12-12T16:14:09+01:00"
         },
         {
+          "id": "go-to-brno-db83850edd106fd29f",
+          "sourceId": "go-to-brno",
+          "title": "Michal Prokop Trio",
+          "date": "2026-12-16",
+          "time": "20:00",
+          "city": "Brno",
+          "venue": "Metro Music Bar",
+          "country": "CZ",
+          "scope": "cz",
+          "type": "Ostatní",
+          "topics": [],
+          "url": "https://www.gotobrno.cz/akce/michal-prokop-trio/",
+          "description": "Akustické trio Michala Prokopa (zpěv, kytara, foukací harmonika), Luboše Andršta (kytara) a Jana Hrubého (housle) hrálo od roku 1987 jako volné sdružení tří významných…",
+          "cancelled": false,
+          "addedAt": "2026-12-13T02:02:57+01:00"
+        },
+        {
+          "id": "go-to-brno-dd8761f8d8ce422a97",
+          "sourceId": "go-to-brno",
+          "title": "The Wilderness + Vydrapená Bužírka Punk System + Divadlo Láhev",
+          "date": "2026-12-16",
+          "time": "20:00",
+          "city": "Brno",
+          "venue": "Kabinet múz",
+          "country": "CZ",
+          "scope": "cz",
+          "type": "Ostatní",
+          "topics": [],
+          "url": "https://www.gotobrno.cz/akce/the-wilderness-vydrapena-buzirka-punk-system-divadlo-lahev/",
+          "description": "THE WILDERNESS",
+          "organizerUrl": "https://www.kabinetmuz.cz/program/2026-12-16-the-wilderness-vydrapena-buzirka-punk-system",
+          "cancelled": false,
+          "addedAt": "2026-12-13T02:02:57+01:00"
+        },
+        {
+          "id": "go-to-brno-d4d1e03f68696fb8e6",
+          "sourceId": "go-to-brno",
+          "title": "Vánoční hvězda na Vlněně",
+          "date": "2026-12-17",
+          "time": "",
+          "city": "Brno",
+          "venue": "Vlněna, Brno",
+          "country": "CZ",
+          "scope": "cz",
+          "type": "Ostatní",
+          "topics": [],
+          "url": "https://www.gotobrno.cz/akce/vanocni-hvezda-na-vlnene/",
+          "description": "Letos to na Vlněně bude pořádně zářit!",
+          "endDate": "2026-12-18",
+          "cancelled": false,
+          "addedAt": "2026-12-13T02:02:57+01:00"
+        },
+        {
+          "id": "go-to-brno-89d66cb79595f8fc89",
+          "sourceId": "go-to-brno",
+          "title": "Autentické prohlídky: Varhany Janáčkovy akademie múzických umění v Brně",
+          "date": "2026-12-17",
+          "time": "16:00",
+          "city": "Brno",
+          "venue": "Sraz: před budovou JAMU, Komenského nám. 6",
+          "country": "CZ",
+          "scope": "cz",
+          "type": "Ostatní",
+          "topics": [],
+          "url": "https://www.gotobrno.cz/akce/autenticke-prohlidky-varhany-jamu/",
+          "description": "Účastníci prohlídky se mohou těšit na seznámení se s novými varhanami Janáčkovy akademie múzických umění v Brně od francouzské firmy Koenig Sarre-Union. Hudební univerzita…",
+          "readingFacts": [
+            [
+              "Místo srazu",
+              "před budovou školy Komenského náměstí 6"
+            ]
+          ],
+          "cancelled": false,
+          "addedAt": "2026-12-13T02:02:57+01:00"
+        },
+        {
+          "id": "go-to-brno-9f3444c2d3bee93a26",
+          "sourceId": "go-to-brno",
+          "title": "Komentovaná prohlídka s autory výstavy Stará dobrá reklama",
+          "date": "2026-12-17",
+          "time": "16:00",
+          "city": "Brno",
+          "venue": "sraz na Malém nádvoří",
+          "country": "CZ",
+          "scope": "cz",
+          "type": "Ostatní",
+          "topics": [],
+          "url": "https://www.gotobrno.cz/akce/komentovana-prohlidka-s-autory-vystavy-stara-dobra-reklama/",
+          "description": "Komentované prohlídky výstavy Stará dobrá reklama na Špilberku",
+          "organizerUrl": "https://www.brnoid.cz/en/tickets-spilberk?fbclid=IwY2xjawVyRDxleHRuA2FlbQIxMABwZG9mAWJyaWQRMFBvRWlRcHo0eVZsVEJJUjdzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEfZD4kvYxVYTb6PWUvFA13jGtn694pFVBqpr_Cp6PSLsLOd1tMUPJhmmMWJxM_aem_BIR0IMjr8aNS_65za5pFvw",
+          "cancelled": false,
+          "addedAt": "2026-12-13T02:02:57+01:00"
+        },
+        {
+          "id": "go-to-brno-5982e0884fffbbd7c2",
+          "sourceId": "go-to-brno",
+          "title": "Closer Together v Brně · Jemný pohyb a hra pro páry",
+          "date": "2026-12-17",
+          "time": "17:30",
+          "city": "Brno",
+          "venue": "VESNA",
+          "country": "CZ",
+          "scope": "cz",
+          "type": "Ostatní",
+          "topics": [],
+          "url": "https://www.gotobrno.cz/akce/closer-together-v-brne-%c2%b7-jemny-pohyb-a-hra-pro-pary/",
+          "description": "Přijďte ve dvou do Vesny na komorní workshop v češtině a angličtině. Čekají vás jednoduché pohybové aktivity ve dvojici, trocha humoru a pár překvapení.",
+          "organizerUrl": "https://www.esztersarody.com/closer-together-brno",
+          "cancelled": false,
+          "addedAt": "2026-12-13T02:02:57+01:00"
+        },
+        {
           "id": "go-to-brno-f3a5b4803f2319d772",
           "sourceId": "go-to-brno",
           "title": "Hra, která se zvrtla",
@@ -1611,6 +1210,207 @@
           "organizerUrl": "",
           "cancelled": false,
           "addedAt": "2026-12-12T16:14:09+01:00"
+        },
+        {
+          "id": "go-to-brno-706ef02af9475f5d4c",
+          "sourceId": "go-to-brno",
+          "title": "Martin Kundrík v Moravské zemské knihovně | Uvedení knihy: Zrozeni k zániku?",
+          "date": "2026-12-17",
+          "time": "18:00",
+          "city": "Brno",
+          "venue": "Konferenční sál - Přízemí",
+          "country": "CZ",
+          "scope": "cz",
+          "type": "Ostatní",
+          "topics": [],
+          "url": "https://www.gotobrno.cz/akce/martin-kundrik-v-moravske-zemske-knihovne-uvedeni-knihy-zrozeni-k-zaniku/",
+          "description": "",
+          "organizerUrl": "https://www.mzk.cz/akce/pro-verejnost/literarni-vecer/zrozeni-k-zaniku-martin-kundrik",
+          "cancelled": false,
+          "addedAt": "2026-12-13T02:02:57+01:00"
+        },
+        {
+          "id": "go-to-brno-a30a3caf6d7722cad5",
+          "sourceId": "go-to-brno",
+          "title": "POD JEDNOU HVĚZDOU, Adventní koncert",
+          "date": "2026-12-17",
+          "time": "18:00",
+          "city": "Brno",
+          "venue": "Červený kostel (Evangelický kostel J. A. Komenského).",
+          "country": "CZ",
+          "scope": "cz",
+          "type": "Ostatní",
+          "topics": [],
+          "url": "https://www.gotobrno.cz/akce/pod-jednou-hvezdou-adventni-koncert/",
+          "description": "Brno ožije vánočními tradicemi Slovenska i Podkrkonoší na adventním koncertu pro Dům pro Julii Folklorní sdružení Jánošík Brno společně s Československým legionářem – SPIA…",
+          "organizerUrl": "https://fosjanosik.cz/aktuality/",
+          "cancelled": false,
+          "addedAt": "2026-12-13T02:02:57+01:00"
+        },
+        {
+          "id": "go-to-brno-4143c4b7de8c766de6",
+          "sourceId": "go-to-brno",
+          "title": "provázek.kino – Občan Havel",
+          "date": "2026-12-17",
+          "time": "18:30",
+          "city": "Brno",
+          "venue": "Divadlo Husa na provázku",
+          "country": "CZ",
+          "scope": "cz",
+          "type": "Ostatní",
+          "topics": [],
+          "url": "https://www.gotobrno.cz/akce/provazek-kino-obcan-havel/",
+          "description": "Máte rádi filmy? My v Divadle Husa na provázku ano. V předvánočním čase proto v našem velkém sále mimořádně nabídneme divadelně-filmové párování „made in…",
+          "organizerUrl": "https://www.provazek.cz/udalost/provazek-kino-or-obcan-havel",
+          "cancelled": false,
+          "addedAt": "2026-12-13T02:02:57+01:00"
+        },
+        {
+          "id": "go-to-brno-e853957401ea6bea1f",
+          "sourceId": "go-to-brno",
+          "title": "Boží komise",
+          "date": "2026-12-17",
+          "time": "19:00",
+          "city": "Brno",
+          "venue": "",
+          "country": "CZ",
+          "scope": "cz",
+          "type": "Ostatní",
+          "topics": [],
+          "url": "https://www.gotobrno.cz/akce/bozi-komise/",
+          "description": "Významná americká nemocnice, špičkové centrum pro transplantace srdce. Je pondělní ráno. Tři pacienti bojují o život. K dispozici je však pouze jedno srdce. A…",
+          "organizerUrl": "",
+          "cancelled": false,
+          "addedAt": "2026-12-13T02:02:57+01:00"
+        },
+        {
+          "id": "go-to-brno-c962ce3be7d86dd215",
+          "sourceId": "go-to-brno",
+          "title": "Maryša",
+          "date": "2026-12-17",
+          "time": "19:00",
+          "city": "Brno",
+          "venue": "Mahenovo divadlo – Národní divadlo Brno",
+          "country": "CZ",
+          "scope": "cz",
+          "type": "Ostatní",
+          "topics": [],
+          "url": "https://www.gotobrno.cz/akce/marysa-3/",
+          "description": "Bude to život k utopení.",
+          "organizerUrl": "https://www.ndbrno.cz/cinohra/marysa/",
+          "cancelled": false,
+          "addedAt": "2026-12-13T02:02:57+01:00"
+        },
+        {
+          "id": "go-to-brno-8b9e06f5415331d209",
+          "sourceId": "go-to-brno",
+          "title": "Nabucco",
+          "date": "2026-12-17",
+          "time": "19:00",
+          "city": "Brno",
+          "venue": "Janáčkovo divadlo – Národní divadlo Brno",
+          "country": "CZ",
+          "scope": "cz",
+          "type": "Ostatní",
+          "topics": [],
+          "url": "https://www.gotobrno.cz/akce/nabucco/",
+          "description": "Je Verdiho slavný Nabucco jen operou o touze po svobodě? Inscenace Jiřího Heřmana nabízí poutavý pohled na příběh babylonského krále a židovského národa. Jeho…",
+          "organizerUrl": "",
+          "cancelled": false,
+          "addedAt": "2026-12-13T02:02:57+01:00"
+        },
+        {
+          "id": "go-to-brno-46b2a08ed8a329880f",
+          "sourceId": "go-to-brno",
+          "title": "PRASVĚTLO",
+          "date": "2026-12-17",
+          "time": "19:00",
+          "city": "Brno",
+          "venue": "Janáčkovo divadlo",
+          "country": "CZ",
+          "scope": "cz",
+          "type": "Ostatní",
+          "topics": [],
+          "url": "https://www.gotobrno.cz/akce/prasvetlo/",
+          "description": "RICHARD WAGNER Siegfriedova idyla pro komorní orchestr WWV 103 GUSTAV MAHLER Chlapcův kouzelný roh , výběr z písňového cyklu ANTONÍN REJCHA Ouvertura D dur…",
+          "cancelled": false,
+          "addedAt": "2026-12-13T02:02:57+01:00"
+        },
+        {
+          "id": "go-to-brno-5e0fe1b12058b81f95",
+          "sourceId": "go-to-brno",
+          "title": "JAM SESSION",
+          "date": "2026-12-17",
+          "time": "20:00",
+          "city": "Brno",
+          "venue": "Kabinet múz",
+          "country": "CZ",
+          "scope": "cz",
+          "type": "Ostatní",
+          "topics": [],
+          "url": "https://www.gotobrno.cz/akce/jam-session-5/",
+          "description": "Zveme všechny muzikanty, muzikantky i posluchačstvo na otevřenou jam session v srdci Brna. Vezmi nástroj přijď si užít večer plný spontánní hudby!",
+          "organizerUrl": "https://www.kabinetmuz.cz/program/2026-12-17-jam-session",
+          "cancelled": false,
+          "addedAt": "2026-12-13T02:02:57+01:00"
+        },
+        {
+          "id": "go-to-brno-c24c0d095e9f46cb3b",
+          "sourceId": "go-to-brno",
+          "title": "Metastavy x Dohor",
+          "date": "2026-12-17",
+          "time": "20:00",
+          "city": "Brno",
+          "venue": "ARTBAR",
+          "country": "CZ",
+          "scope": "cz",
+          "type": "Ostatní",
+          "topics": [],
+          "url": "https://www.gotobrno.cz/akce/metastavy-x-dohor/",
+          "description": "Příběhy o dospívání ve městě, lásce a prožívání života se sny: o tom všem zpívají Metastavy.",
+          "organizerUrl": "https://www.smsticket.cz/vstupenky/78278-metastavy-dohor-artbar-brno",
+          "readingFacts": [
+            [
+              "Místo srazu",
+              "20:00"
+            ]
+          ],
+          "cancelled": false,
+          "addedAt": "2026-12-13T02:02:57+01:00"
+        },
+        {
+          "id": "go-to-brno-a2d193fbbd57e1d0a5",
+          "sourceId": "go-to-brno",
+          "title": "The Doors Revival Band Brnov",
+          "date": "2026-12-17",
+          "time": "20:00",
+          "city": "Brno",
+          "venue": "Metro music bar",
+          "country": "CZ",
+          "scope": "cz",
+          "type": "Ostatní",
+          "topics": [],
+          "url": "https://www.gotobrno.cz/akce/the-doors-revival-band-brnov/",
+          "description": "Brněnský revival britské kapely The Doors, vzešlý z legendárního muzikálu brněnského Hadivadla Hvězdy na vrbě, přináší autentický zážitek z hudby jedné z nejlegendárnějších skupin…",
+          "cancelled": false,
+          "addedAt": "2026-12-13T02:02:57+01:00"
+        },
+        {
+          "id": "go-to-brno-58cbfd170ee7b82da8",
+          "sourceId": "go-to-brno",
+          "title": "Odpoledne portugalských vánočních chutí s Josém: pastely&dezerty",
+          "date": "2026-12-18",
+          "time": "15:00",
+          "city": "Brno",
+          "venue": "ZPortugalska",
+          "country": "CZ",
+          "scope": "cz",
+          "type": "Ostatní",
+          "topics": [],
+          "url": "https://www.gotobrno.cz/akce/odpoledne-portugalskych-vanocnich-chuti-s-josem-pastelydezerty/",
+          "description": "Jak chutnají portugalské Vánoce? Přijďte je poznat prostřednictvím tradičních vánočních specialit, rodinných receptů a příběhů o portugalské vánoční gastronomii!",
+          "cancelled": false,
+          "addedAt": "2026-12-13T02:02:57+01:00"
         },
         {
           "id": "go-to-brno-cccdbe46a7c82e3e75",
@@ -1648,6 +1448,24 @@
           "addedAt": "2026-12-07T02:03:59+01:00"
         },
         {
+          "id": "go-to-brno-f51ac95ed9388240e4",
+          "sourceId": "go-to-brno",
+          "title": "Boží komise",
+          "date": "2026-12-18",
+          "time": "19:00",
+          "city": "Brno",
+          "venue": "",
+          "country": "CZ",
+          "scope": "cz",
+          "type": "Ostatní",
+          "topics": [],
+          "url": "https://www.gotobrno.cz/akce/bozi-komise/",
+          "description": "Významná americká nemocnice, špičkové centrum pro transplantace srdce. Je pondělní ráno. Tři pacienti bojují o život. K dispozici je však pouze jedno srdce. A…",
+          "organizerUrl": "",
+          "cancelled": false,
+          "addedAt": "2026-12-13T02:02:57+01:00"
+        },
+        {
           "id": "go-to-brno-84137d3d30fb3f366a",
           "sourceId": "go-to-brno",
           "title": "Hra, která se zvrtla",
@@ -1666,45 +1484,21 @@
           "addedAt": "2026-12-12T16:14:09+01:00"
         },
         {
-          "id": "go-to-brno-4e8e90c3988e549bf8",
+          "id": "go-to-brno-6b934c4b3f7fc30981",
           "sourceId": "go-to-brno",
-          "title": "Víkendové prohlídky adventním Brnem",
-          "date": "2026-12-19",
-          "time": "13:00",
+          "title": "PRASVĚTLO",
+          "date": "2026-12-18",
+          "time": "19:00",
           "city": "Brno",
-          "venue": "Začátek: Stará radnice, Radnická 8",
+          "venue": "Janáčkovo divadlo",
           "country": "CZ",
           "scope": "cz",
           "type": "Ostatní",
           "topics": [],
-          "url": "https://www.gotobrno.cz/akce/vikendove-prohlidky-adventnim-brnem/",
-          "description": "Jste v Brně poprvé? Objevte hlavní památky při komentované procházce historickým centrem!",
-          "readingFacts": [
-            [
-              "Délka",
-              "60 – 70 minut"
-            ],
-            [
-              "Místo srazu",
-              "Stará radnice, Radnická 8"
-            ],
-            [
-              "Trasa",
-              "Stará radnice – Zelný trh – Dominikánské náměstí – Nová radnice – náměstí Svobody – kostel sv. Jakuba – Moravské náměstí"
-            ],
-            [
-              "Vstupné",
-              "150 Kč"
-            ]
-          ],
-          "readingLinks": [
-            {
-              "name": "Vstupenky online",
-              "url": "https://vstupenky.ticbrno.cz/brno-s-pruvodcem"
-            }
-          ],
+          "url": "https://www.gotobrno.cz/akce/prasvetlo/",
+          "description": "RICHARD WAGNER Siegfriedova idyla pro komorní orchestr WWV 103 GUSTAV MAHLER Chlapcův kouzelný roh , výběr z písňového cyklu ANTONÍN REJCHA Ouvertura D dur…",
           "cancelled": false,
-          "addedAt": "2026-12-07T02:03:59+01:00"
+          "addedAt": "2026-12-13T02:02:57+01:00"
         },
         {
           "id": "go-to-brno-84889b4ba21e201388",
@@ -1950,6 +1744,24 @@
           "addedAt": "2026-11-28T01:23:11+01:00"
         },
         {
+          "id": "go-to-brno-308b543aebb013ffad",
+          "sourceId": "go-to-brno",
+          "title": "Boží komise",
+          "date": "2026-12-20",
+          "time": "19:00",
+          "city": "Brno",
+          "venue": "",
+          "country": "CZ",
+          "scope": "cz",
+          "type": "Ostatní",
+          "topics": [],
+          "url": "https://www.gotobrno.cz/akce/bozi-komise/",
+          "description": "Významná americká nemocnice, špičkové centrum pro transplantace srdce. Je pondělní ráno. Tři pacienti bojují o život. K dispozici je však pouze jedno srdce. A…",
+          "organizerUrl": "",
+          "cancelled": false,
+          "addedAt": "2026-12-13T02:02:57+01:00"
+        },
+        {
           "id": "go-to-brno-20421b3029a021fe92",
           "sourceId": "go-to-brno",
           "title": "Adventní divadelní prohlídky v kostele sv. Jakuba",
@@ -2094,24 +1906,6 @@
           "addedAt": "2026-12-07T02:03:59+01:00"
         },
         {
-          "id": "go-to-brno-5e566282e08f826c7e",
-          "sourceId": "go-to-brno",
-          "title": "Sluha dvou pánů",
-          "date": "2026-12-31",
-          "time": "17:00",
-          "city": "Brno",
-          "venue": "Mahenovo divadlo – Národní divadlo Brno",
-          "country": "CZ",
-          "scope": "cz",
-          "type": "Ostatní",
-          "topics": [],
-          "url": "https://www.gotobrno.cz/akce/sluha-dvou-panu/",
-          "description": "Truffaldino v nesnázích aneb jak správně servírovat pokrmy a informace?",
-          "organizerUrl": "https://www.ndbrno.cz/cinohra/sluha-dvou-panu/",
-          "cancelled": false,
-          "addedAt": "2026-12-03T02:01:31+01:00"
-        },
-        {
           "id": "go-to-brno-bdbde5f05a4f879faf",
           "sourceId": "go-to-brno",
           "title": "Louskáček",
@@ -2146,24 +1940,6 @@
           "organizerUrl": "https://www.ndbrno.cz/cinohra/revoluce/",
           "cancelled": false,
           "addedAt": "2026-12-11T16:58:23+01:00"
-        },
-        {
-          "id": "go-to-brno-967d540554cf9a7bbe",
-          "sourceId": "go-to-brno",
-          "title": "Sluha dvou pánů",
-          "date": "2027-01-02",
-          "time": "19:00",
-          "city": "Brno",
-          "venue": "Mahenovo divadlo – Národní divadlo Brno",
-          "country": "CZ",
-          "scope": "cz",
-          "type": "Ostatní",
-          "topics": [],
-          "url": "https://www.gotobrno.cz/akce/sluha-dvou-panu/",
-          "description": "Truffaldino v nesnázích aneb jak správně servírovat pokrmy a informace?",
-          "organizerUrl": "https://www.ndbrno.cz/cinohra/sluha-dvou-panu/",
-          "cancelled": false,
-          "addedAt": "2026-12-03T02:01:31+01:00"
         },
         {
           "id": "go-to-brno-b9a8d13c8d93f65162",
@@ -2220,22 +1996,22 @@
           "addedAt": "2026-12-07T02:03:59+01:00"
         },
         {
-          "id": "go-to-brno-c096cfddbb34b45722",
+          "id": "go-to-brno-f54fc58c77f6acb2c0",
           "sourceId": "go-to-brno",
-          "title": "Sluha dvou pánů",
-          "date": "2027-01-09",
+          "title": "Boží komise",
+          "date": "2027-01-04",
           "time": "19:00",
           "city": "Brno",
-          "venue": "Mahenovo divadlo – Národní divadlo Brno",
+          "venue": "",
           "country": "CZ",
           "scope": "cz",
           "type": "Ostatní",
           "topics": [],
-          "url": "https://www.gotobrno.cz/akce/sluha-dvou-panu/",
-          "description": "Truffaldino v nesnázích aneb jak správně servírovat pokrmy a informace?",
-          "organizerUrl": "https://www.ndbrno.cz/cinohra/sluha-dvou-panu/",
+          "url": "https://www.gotobrno.cz/akce/bozi-komise/",
+          "description": "Významná americká nemocnice, špičkové centrum pro transplantace srdce. Je pondělní ráno. Tři pacienti bojují o život. K dispozici je však pouze jedno srdce. A…",
+          "organizerUrl": "",
           "cancelled": false,
-          "addedAt": "2026-12-03T02:01:31+01:00"
+          "addedAt": "2026-12-13T02:02:57+01:00"
         },
         {
           "id": "go-to-brno-2935c34ff03e5fdcf9",
@@ -2256,24 +2032,6 @@
           "addedAt": "2026-12-10T02:07:36+01:00"
         },
         {
-          "id": "go-to-brno-7cd64f8d96239d578f",
-          "sourceId": "go-to-brno",
-          "title": "Krásná Anne-Marie",
-          "date": "2027-01-12",
-          "time": "19:00",
-          "city": "Brno",
-          "venue": "Mahenovo divadlo – Národní divadlo Brno",
-          "country": "CZ",
-          "scope": "cz",
-          "type": "Ostatní",
-          "topics": [],
-          "url": "https://www.gotobrno.cz/akce/krasna-anne-marie/",
-          "description": "Zpověď druhořadé herečky",
-          "organizerUrl": "https://www.ndbrno.cz/cinohra/krasna-anne%e2%80%91marie/",
-          "cancelled": false,
-          "addedAt": "2026-12-08T12:30:27+01:00"
-        },
-        {
           "id": "go-to-brno-5facc6a1e509160063",
           "sourceId": "go-to-brno",
           "title": "NdB 2: Ticho plné lidí / Na konci každého světla je tunel",
@@ -2292,6 +2050,24 @@
           "addedAt": "2026-12-11T16:58:23+01:00"
         },
         {
+          "id": "go-to-brno-a42e10491a61fb7e2b",
+          "sourceId": "go-to-brno",
+          "title": "Maryša",
+          "date": "2027-01-22",
+          "time": "19:00",
+          "city": "Brno",
+          "venue": "Mahenovo divadlo – Národní divadlo Brno",
+          "country": "CZ",
+          "scope": "cz",
+          "type": "Ostatní",
+          "topics": [],
+          "url": "https://www.gotobrno.cz/akce/marysa-3/",
+          "description": "Bude to život k utopení.",
+          "organizerUrl": "https://www.ndbrno.cz/cinohra/marysa/",
+          "cancelled": false,
+          "addedAt": "2026-12-13T02:02:57+01:00"
+        },
+        {
           "id": "go-to-brno-13543499006155ba63",
           "sourceId": "go-to-brno",
           "title": "Ze života hmyzu",
@@ -2308,6 +2084,24 @@
           "organizerUrl": "https://www.ndbrno.cz/cinohra/ze-zivota-hmyzu/",
           "cancelled": false,
           "addedAt": "2026-12-11T16:58:23+01:00"
+        },
+        {
+          "id": "go-to-brno-0e241ad691a51b4bd4",
+          "sourceId": "go-to-brno",
+          "title": "Boží komise",
+          "date": "2027-01-25",
+          "time": "19:00",
+          "city": "Brno",
+          "venue": "",
+          "country": "CZ",
+          "scope": "cz",
+          "type": "Ostatní",
+          "topics": [],
+          "url": "https://www.gotobrno.cz/akce/bozi-komise/",
+          "description": "Významná americká nemocnice, špičkové centrum pro transplantace srdce. Je pondělní ráno. Tři pacienti bojují o život. K dispozici je však pouze jedno srdce. A…",
+          "organizerUrl": "",
+          "cancelled": false,
+          "addedAt": "2026-12-13T02:02:57+01:00"
         },
         {
           "id": "go-to-brno-7678cab4b7b0f3c327",
@@ -2364,22 +2158,22 @@
           "addedAt": "2026-12-12T16:14:09+01:00"
         },
         {
-          "id": "go-to-brno-10a079c5b10e513b5c",
+          "id": "go-to-brno-093aeb32ee96f5d47a",
           "sourceId": "go-to-brno",
-          "title": "Krásná Anne-Marie",
-          "date": "2027-02-01",
-          "time": "19:00",
+          "title": "Nabucco",
+          "date": "2027-01-30",
+          "time": "17:00",
           "city": "Brno",
-          "venue": "Mahenovo divadlo – Národní divadlo Brno",
+          "venue": "Janáčkovo divadlo – Národní divadlo Brno",
           "country": "CZ",
           "scope": "cz",
           "type": "Ostatní",
           "topics": [],
-          "url": "https://www.gotobrno.cz/akce/krasna-anne-marie/",
-          "description": "Zpověď druhořadé herečky",
-          "organizerUrl": "https://www.ndbrno.cz/cinohra/krasna-anne%e2%80%91marie/",
+          "url": "https://www.gotobrno.cz/akce/nabucco/",
+          "description": "Je Verdiho slavný Nabucco jen operou o touze po svobodě? Inscenace Jiřího Heřmana nabízí poutavý pohled na příběh babylonského krále a židovského národa. Jeho…",
+          "organizerUrl": "",
           "cancelled": false,
-          "addedAt": "2026-12-08T12:30:27+01:00"
+          "addedAt": "2026-12-13T02:02:57+01:00"
         },
         {
           "id": "go-to-brno-470901bb1c08a599fb",
@@ -2418,8 +2212,8 @@
           "addedAt": "2026-12-11T16:58:23+01:00"
         }
       ],
-      "lastSuccess": "2026-12-12T16:14:09+01:00",
-      "lastAttempt": "2026-12-12T16:14:09+01:00",
+      "lastSuccess": "2026-12-13T02:02:57+01:00",
+      "lastAttempt": "2026-12-13T02:02:57+01:00",
       "error": false
     },
     "jic": {
@@ -2533,8 +2327,8 @@
           "addedAt": "2026-12-10T15:56:58+01:00"
         }
       ],
-      "lastSuccess": "2026-12-12T16:14:09+01:00",
-      "lastAttempt": "2026-12-12T16:14:09+01:00",
+      "lastSuccess": "2026-12-13T02:02:57+01:00",
+      "lastAttempt": "2026-12-13T02:02:57+01:00",
       "error": false
     },
     "kumst": {
@@ -2630,8 +2424,8 @@
           "addedAt": "2026-12-01T17:52:53+01:00"
         }
       ],
-      "lastSuccess": "2026-12-12T16:14:09+01:00",
-      "lastAttempt": "2026-12-12T16:14:09+01:00",
+      "lastSuccess": "2026-12-13T02:02:57+01:00",
+      "lastAttempt": "2026-12-13T02:02:57+01:00",
       "error": false
     },
     "nicom": {
@@ -2757,8 +2551,8 @@
           "addedAt": "2026-12-04T02:37:38+01:00"
         }
       ],
-      "lastSuccess": "2026-12-12T16:14:09+01:00",
-      "lastAttempt": "2026-12-12T16:14:09+01:00",
+      "lastSuccess": "2026-12-13T02:02:57+01:00",
+      "lastAttempt": "2026-12-13T02:02:57+01:00",
       "error": false
     },
     "sono": {
@@ -3664,14 +3458,14 @@
           "addedAt": "2026-11-27T22:36:15+01:00"
         }
       ],
-      "lastSuccess": "2026-12-12T16:14:09+01:00",
-      "lastAttempt": "2026-12-12T16:14:09+01:00",
+      "lastSuccess": "2026-12-13T02:02:57+01:00",
+      "lastAttempt": "2026-12-13T02:02:57+01:00",
       "error": false
     },
     "light-move": {
       "events": [],
-      "lastSuccess": "2026-12-12T16:14:09+01:00",
-      "lastAttempt": "2026-12-12T16:14:09+01:00",
+      "lastSuccess": "2026-12-13T02:02:57+01:00",
+      "lastAttempt": "2026-12-13T02:02:57+01:00",
       "error": false
     },
     "torchlight": {
@@ -3695,8 +3489,8 @@
           "addedAt": "2026-11-27T22:31:59+01:00"
         }
       ],
-      "lastSuccess": "2026-12-12T16:14:09+01:00",
-      "lastAttempt": "2026-12-12T16:14:09+01:00",
+      "lastSuccess": "2026-12-13T02:02:57+01:00",
+      "lastAttempt": "2026-12-13T02:02:57+01:00",
       "error": false
     },
     "up-helly-aa": {
@@ -3720,8 +3514,8 @@
           "addedAt": "2026-11-27T22:31:59+01:00"
         }
       ],
-      "lastSuccess": "2026-12-12T16:14:09+01:00",
-      "lastAttempt": "2026-12-12T16:14:09+01:00",
+      "lastSuccess": "2026-12-13T02:02:57+01:00",
+      "lastAttempt": "2026-12-13T02:02:57+01:00",
       "error": false
     },
     "amsterdam-light": {
@@ -3746,30 +3540,12 @@
           "addedAt": "2026-11-27T22:31:59+01:00"
         }
       ],
-      "lastSuccess": "2026-12-12T16:14:09+01:00",
-      "lastAttempt": "2026-12-12T16:14:09+01:00",
+      "lastSuccess": "2026-12-13T02:02:57+01:00",
+      "lastAttempt": "2026-12-13T02:02:57+01:00",
       "error": false
     },
     "fablab": {
       "events": [
-        {
-          "id": "fablab-f29533b0a13104c2a9",
-          "sourceId": "fablab",
-          "title": "FabLab Tour",
-          "date": "2026-12-12",
-          "time": "10:00",
-          "city": "Brno",
-          "venue": "FabLab Brno",
-          "country": "CZ",
-          "scope": "cz",
-          "type": "Projekty a komunita",
-          "topics": [
-            "projekty"
-          ],
-          "url": "https://www.fablabbrno.cz/akce/fablab-tour/2026-12-12-1000/",
-          "description": "",
-          "addedAt": "2026-12-03T02:01:31+01:00"
-        },
         {
           "id": "fablab-673c126672f70acb59",
           "sourceId": "fablab",
@@ -3861,6 +3637,24 @@
           "url": "https://www.fablabbrno.cz/akce/fablab-tour/2026-12-19-1000/",
           "description": "",
           "addedAt": "2026-12-10T02:07:36+01:00"
+        },
+        {
+          "id": "fablab-7a6e0b23b8c6743424",
+          "sourceId": "fablab",
+          "title": "FabLab Tour",
+          "date": "2026-12-30",
+          "time": "18:00",
+          "city": "Brno",
+          "venue": "FabLab Brno",
+          "country": "CZ",
+          "scope": "cz",
+          "type": "Projekty a komunita",
+          "topics": [
+            "projekty"
+          ],
+          "url": "https://www.fablabbrno.cz/akce/fablab-tour/2026-12-30-1800/",
+          "description": "",
+          "addedAt": "2026-12-13T02:02:57+01:00"
         },
         {
           "id": "fablab-2a318b57e122eac6de",
@@ -4047,10 +3841,29 @@
           "url": "https://www.fablabbrno.cz/akce/3d-tiskarny/2027-02-03-1900/",
           "description": "",
           "addedAt": "2026-12-06T02:06:21+01:00"
+        },
+        {
+          "id": "fablab-708a14b3c38ffba996",
+          "sourceId": "fablab",
+          "title": "Školení Programovatelný šicí stroj - základy",
+          "date": "2027-02-10",
+          "time": "19:00",
+          "city": "Brno",
+          "venue": "FabLab Brno",
+          "country": "CZ",
+          "scope": "cz",
+          "type": "Praktické dovednosti",
+          "topics": [
+            "kurzy",
+            "prakticke"
+          ],
+          "url": "https://www.fablabbrno.cz/akce/skoleni-programovatelny-sici-stroj/2027-02-10-1900/",
+          "description": "",
+          "addedAt": "2026-12-13T02:02:57+01:00"
         }
       ],
-      "lastSuccess": "2026-12-12T16:14:09+01:00",
-      "lastAttempt": "2026-12-12T16:14:09+01:00",
+      "lastSuccess": "2026-12-13T02:02:57+01:00",
+      "lastAttempt": "2026-12-13T02:02:57+01:00",
       "error": false
     },
     "gopas": {
@@ -4116,14 +3929,14 @@
           "addedAt": "2026-11-27T23:12:20+01:00"
         }
       ],
-      "lastSuccess": "2026-12-12T16:14:09+01:00",
-      "lastAttempt": "2026-12-12T16:14:09+01:00",
+      "lastSuccess": "2026-12-13T02:02:57+01:00",
+      "lastAttempt": "2026-12-13T02:02:57+01:00",
       "error": false
     },
     "wianki": {
       "events": [],
-      "lastSuccess": "2026-12-12T16:14:09+01:00",
-      "lastAttempt": "2026-12-12T16:14:09+01:00",
+      "lastSuccess": "2026-12-13T02:02:57+01:00",
+      "lastAttempt": "2026-12-13T02:02:57+01:00",
       "error": false
     },
     "pisklata": {
@@ -4167,32 +3980,12 @@
           "addedAt": "2026-12-08T12:30:27+01:00"
         }
       ],
-      "lastSuccess": "2026-12-12T16:14:09+01:00",
-      "lastAttempt": "2026-12-12T16:14:09+01:00",
+      "lastSuccess": "2026-12-13T02:02:57+01:00",
+      "lastAttempt": "2026-12-13T02:02:57+01:00",
       "error": false
     },
     "bad-reputation": {
       "events": [
-        {
-          "id": "bad-reputation-ef17c615f502065795",
-          "sourceId": "bad-reputation",
-          "title": "Workshop: Bambusy I",
-          "date": "2026-12-12",
-          "time": "10:00",
-          "city": "Brno",
-          "venue": "Bad Reputation",
-          "country": "CZ",
-          "scope": "cz",
-          "type": "Kink a shibari",
-          "topics": [
-            "kink",
-            "kurzy",
-            "prakticke"
-          ],
-          "url": "https://badreputation.cz/akce/info/workshop-bambusy-i-885",
-          "description": "Workshop studia Bad Reputation.",
-          "addedAt": "2026-11-27T23:12:20+01:00"
-        },
         {
           "id": "bad-reputation-4ecb9e12578ae723b2",
           "sourceId": "bad-reputation",
@@ -4503,8 +4296,8 @@
           "addedAt": "2026-11-27T23:12:20+01:00"
         }
       ],
-      "lastSuccess": "2026-12-12T16:14:09+01:00",
-      "lastAttempt": "2026-12-12T16:14:09+01:00",
+      "lastSuccess": "2026-12-13T02:02:57+01:00",
+      "lastAttempt": "2026-12-13T02:02:57+01:00",
       "error": false
     },
     "predator": {
@@ -4600,8 +4393,8 @@
           "addedAt": "2026-11-27T23:12:20+01:00"
         }
       ],
-      "lastSuccess": "2026-12-12T16:14:09+01:00",
-      "lastAttempt": "2026-12-12T16:14:09+01:00",
+      "lastSuccess": "2026-12-13T02:02:57+01:00",
+      "lastAttempt": "2026-12-13T02:02:57+01:00",
       "error": false
     },
     "spartan-cz": {
@@ -4625,8 +4418,8 @@
           "addedAt": "2026-11-27T23:12:20+01:00"
         }
       ],
-      "lastSuccess": "2026-12-12T16:14:09+01:00",
-      "lastAttempt": "2026-12-12T16:14:09+01:00",
+      "lastSuccess": "2026-12-13T02:02:57+01:00",
+      "lastAttempt": "2026-12-13T02:02:57+01:00",
       "error": false
     },
     "spartan-sk": {
@@ -4724,31 +4517,12 @@
           "addedAt": "2026-11-27T23:12:23+01:00"
         }
       ],
-      "lastSuccess": "2026-12-12T16:14:09+01:00",
-      "lastAttempt": "2026-12-12T16:14:09+01:00",
+      "lastSuccess": "2026-12-13T02:02:57+01:00",
+      "lastAttempt": "2026-12-13T02:02:57+01:00",
       "error": false
     },
     "naucmese": {
       "events": [
-        {
-          "id": "naucmese-edb117f3cfdc4f6508",
-          "sourceId": "naucmese",
-          "title": "Workshop burlesky: pravidelné open class pro všechny úrovně",
-          "date": "2026-12-12",
-          "time": "",
-          "city": "Brno",
-          "venue": "",
-          "country": "CZ",
-          "scope": "cz",
-          "type": "Praktické dovednosti",
-          "topics": [
-            "prakticke",
-            "kurzy"
-          ],
-          "url": "https://www.naucmese.cz/kurz/workshop-burlesky-pravidelne-open-class-pro-vsechny-urovne",
-          "description": "Série oblíbených OPEN CLASS pro všechny úrovně. Každý měsíc jiná choreografie a jiné téma. Toužíš po zážitku plném elegance, sebevědomí a zábavy? Připoj se k populárním OPEN CLASS!",
-          "addedAt": "2026-11-27T23:15:06+01:00"
-        },
         {
           "id": "naucmese-126cf5ff3a5df39cf1",
           "sourceId": "naucmese",
@@ -5149,8 +4923,8 @@
           "addedAt": "2026-12-12T16:14:09+01:00"
         }
       ],
-      "lastSuccess": "2026-12-12T16:14:09+01:00",
-      "lastAttempt": "2026-12-12T16:14:09+01:00",
+      "lastSuccess": "2026-12-13T02:02:57+01:00",
+      "lastAttempt": "2026-12-13T02:02:57+01:00",
       "error": false
     },
     "olomouc-tourism": {
@@ -5761,25 +5535,6 @@
           "addedAt": "2026-11-28T00:30:44+01:00"
         },
         {
-          "id": "olomouc-tourism-7b727bfc1b16e6afa6",
-          "sourceId": "olomouc-tourism",
-          "title": "Adventní tvoření na Floře",
-          "date": "2026-11-28",
-          "time": "13:00",
-          "city": "Olomouc",
-          "venue": "Sbírkové skleníky, Smetanovy sady",
-          "country": "CZ",
-          "scope": "cz",
-          "type": "Ostatní",
-          "topics": [],
-          "url": "https://tourism.olomouc.eu/akce/adventni-tvoreni-na-flore/",
-          "description": "Výstaviště Flora Olomouc připravilo na adventní období dva floristické workshopy , během kterých si vytvoříte vlastní vánoční dekoraci. Tvoření se uskuteční v Palmovém skleníku…",
-          "endDate": "2026-12-12",
-          "organizerUrl": "https://akce.flora-ol.cz/adventni-tvoreni-na-flore",
-          "detailCheckedAt": "2026-12-06T02:06:21+01:00",
-          "addedAt": "2026-11-28T00:30:44+01:00"
-        },
-        {
           "id": "olomouc-tourism-d95b4a6f25b9b6b60a",
           "sourceId": "olomouc-tourism",
           "title": "Knihostromek",
@@ -5989,139 +5744,6 @@
           "addedAt": "2026-12-01T17:52:53+01:00"
         },
         {
-          "id": "olomouc-tourism-2e43c1b03e4cfb0253",
-          "sourceId": "olomouc-tourism",
-          "title": "Bruslení veřejnosti",
-          "date": "2026-12-12",
-          "time": "08:15",
-          "city": "Olomouc",
-          "venue": "Zimní stadion Olomouc",
-          "country": "CZ",
-          "scope": "cz",
-          "type": "Sport",
-          "topics": [],
-          "url": "https://tourism.olomouc.eu/akce/brusleni-verejnosti-359/",
-          "description": "",
-          "organizerUrl": "https://brusleni.olomouc.eu",
-          "detailCheckedAt": "2026-12-09T13:11:56+01:00",
-          "endTime": "09:15",
-          "addedAt": "2026-12-09T13:11:56+01:00"
-        },
-        {
-          "id": "olomouc-tourism-e1df8bb8a4c6decfd7",
-          "sourceId": "olomouc-tourism",
-          "title": "Vánoční pletení",
-          "date": "2026-12-12",
-          "time": "10:00",
-          "city": "Olomouc",
-          "venue": "Červený kostel",
-          "country": "CZ",
-          "scope": "cz",
-          "type": "Ostatní",
-          "topics": [],
-          "url": "https://tourism.olomouc.eu/akce/vanocni-pleteni/",
-          "description": "Dopřejte si předvánoční chvíle klidu a tvoření v Červeném kostele. V sobotu 12. prosince vás čeká vánoční pletení v příjemné společnosti a výstava hotových…",
-          "organizerUrl": "https://www.vkol.cz/udalosti-a-akce/vanocni-pleteni",
-          "detailCheckedAt": "2026-12-06T09:24:43+01:00",
-          "endTime": "17:00",
-          "addedAt": "2026-11-28T00:30:44+01:00"
-        },
-        {
-          "id": "olomouc-tourism-bacc75728ee0a0f800",
-          "sourceId": "olomouc-tourism",
-          "title": "Vánoční strom pro zvířata",
-          "date": "2026-12-12",
-          "time": "10:00",
-          "city": "Olomouc",
-          "venue": "Zoo Olomouc",
-          "country": "CZ",
-          "scope": "cz",
-          "type": "Ostatní",
-          "topics": [],
-          "url": "https://tourism.olomouc.eu/akce/vanocni-strom-pro-zvirata-3/",
-          "description": "Vánoční stromeček u nás není jen ozdoba – ale také hostina pro volně žijící ptáčky, veverky a další zvířátka. Místo třpytivých baněk na něm…",
-          "organizerUrl": "https://www.zoo-olomouc.cz/vanocni-strom-pro-zvirata-0",
-          "detailCheckedAt": "2026-12-06T09:24:43+01:00",
-          "endTime": "17:00",
-          "addedAt": "2026-11-28T00:30:44+01:00"
-        },
-        {
-          "id": "olomouc-tourism-86366d266e56cf39ba",
-          "sourceId": "olomouc-tourism",
-          "title": "Vánoční prohlídky ve Vile Primavesi",
-          "date": "2026-12-12",
-          "time": "10:30",
-          "city": "Olomouc",
-          "venue": "Vila Primavesi, Univerzitní 7, Olomouc",
-          "country": "CZ",
-          "scope": "cz",
-          "type": "Výstavy",
-          "topics": [],
-          "url": "https://tourism.olomouc.eu/akce/vanocni-prohlidky-ve-vile-primavesi-41/",
-          "description": "Zažijte jedinečnou atmosféru adventu v secesní perle Olomouce! Vila Primavesi, národní kulturní památka a bývalé rodinné sídlo významných mecenášů umění, se i letos otevře…",
-          "organizerUrl": "https://www.vilaprimavesi.cz/prohlidky",
-          "detailCheckedAt": "2026-12-07T02:03:59+01:00",
-          "endTime": "17:30",
-          "addedAt": "2026-12-07T02:03:59+01:00"
-        },
-        {
-          "id": "olomouc-tourism-33332c29ac864412e0",
-          "sourceId": "olomouc-tourism",
-          "title": "Liptovský večírek v Twinbergu",
-          "date": "2026-12-12",
-          "time": "12:00",
-          "city": "Olomouc",
-          "venue": "Pivovar Twinberg",
-          "country": "CZ",
-          "scope": "cz",
-          "type": "Ostatní",
-          "topics": [],
-          "url": "https://tourism.olomouc.eu/akce/liptovsky-vecirek-v-twinbergu/",
-          "description": "Přijďte ochutnat Slovensko v Olomouci – sobota plná tradičních chutí z Liptova, slovenských písní a řemeslného piva s báječným pivovarem Čierny kameň.",
-          "organizerUrl": "https://www.twinberg.cz/liptovsky-vecirek-12-12-26/",
-          "detailCheckedAt": "2026-12-06T09:24:43+01:00",
-          "endTime": "23:00",
-          "addedAt": "2026-11-28T00:30:44+01:00"
-        },
-        {
-          "id": "olomouc-tourism-159eff52f429ee4c3f",
-          "sourceId": "olomouc-tourism",
-          "title": "Pohádkový advent",
-          "date": "2026-12-12",
-          "time": "13:30",
-          "city": "Olomouc",
-          "venue": "Sluňákov - centrum ekologických aktivit města Olomouce, o.p.s",
-          "country": "CZ",
-          "scope": "cz",
-          "type": "Ostatní",
-          "topics": [],
-          "url": "https://tourism.olomouc.eu/akce/pohadkovy-advent/",
-          "description": "Vydejte se do galerie v přírodě za kouzelnými bytostmi z vánočních pohádek! Vodníkovi pomůžete najít poztrácené pentličky, Popelce zase s tříděním semínek. A s…",
-          "organizerUrl": "https://www.slunakov.cz",
-          "detailCheckedAt": "2026-12-10T02:07:36+01:00",
-          "endTime": "15:30",
-          "addedAt": "2026-12-10T02:07:36+01:00"
-        },
-        {
-          "id": "olomouc-tourism-3559089cf909f0196f",
-          "sourceId": "olomouc-tourism",
-          "title": "Asterix a Obelix: Království Núbie",
-          "date": "2026-12-12",
-          "time": "15:00",
-          "city": "Olomouc",
-          "venue": "Telegraph Olomouc",
-          "country": "CZ",
-          "scope": "cz",
-          "type": "Kino",
-          "topics": [],
-          "url": "https://tourism.olomouc.eu/akce/asterix-a-obelix-kralovstvi-nubie/",
-          "description": "Nezkrotní Galové se po nešťastné náhodě promění v bezbranné děti poté, co se do jejich kouzelného lektvaru přimíchá vzácný elixír mládí. Zatímco se vesnice…",
-          "organizerUrl": "https://telegraph.cz/tecko-asterix-obelix-kralovstvi-nubie",
-          "detailCheckedAt": "2026-12-07T10:15:58+01:00",
-          "endTime": "16:40",
-          "addedAt": "2026-11-28T00:30:44+01:00"
-        },
-        {
           "id": "olomouc-tourism-7984ac1f9e316ec51d",
           "sourceId": "olomouc-tourism",
           "title": "Adventní charitativní koncert skupiny MC BAND",
@@ -6138,158 +5760,6 @@
           "endDate": "2026-12-17",
           "organizerUrl": "https://olomouc.casd.cz/akce/adventni-charitativni-koncert-skupiny-mc-band-2026/",
           "detailCheckedAt": "2026-12-06T09:24:43+01:00",
-          "addedAt": "2026-11-28T00:30:44+01:00"
-        },
-        {
-          "id": "olomouc-tourism-c730525cb5fdd7edfb",
-          "sourceId": "olomouc-tourism",
-          "title": "Benefiční koncert Trio Bohemo",
-          "date": "2026-12-12",
-          "time": "17:00",
-          "city": "Olomouc",
-          "venue": "Arcibiskupský palác Olomouc",
-          "country": "CZ",
-          "scope": "cz",
-          "type": "Hudba",
-          "topics": [],
-          "url": "https://tourism.olomouc.eu/akce/beneficni-koncert-trio-bohemo/",
-          "description": "Letošní, již pátý benefiční koncert bude věnován podpoře olomouckého Spolku Berlička. Spolek pomáhá rodinám, které procházejí jedním z nejtěžších životních období – vážnou nemocí…",
-          "organizerUrl": "https://www.triobohemo.com/cs/event-details/benefit-concert-in-olomouc-cz-2",
-          "detailCheckedAt": "2026-12-10T02:07:36+01:00",
-          "endTime": "19:00",
-          "addedAt": "2026-12-02T23:16:28+01:00"
-        },
-        {
-          "id": "olomouc-tourism-da32a62f18846b7b86",
-          "sourceId": "olomouc-tourism",
-          "title": "Milovaný",
-          "date": "2026-12-12",
-          "time": "17:00",
-          "city": "Olomouc",
-          "venue": "Minikino Čekárna",
-          "country": "CZ",
-          "scope": "cz",
-          "type": "Kino",
-          "topics": [],
-          "url": "https://tourism.olomouc.eu/akce/milovany-2/",
-          "description": "Charismatický režisér Esteban (Javier Bardem) je legendou, kterou proslavil úspěch jeho filmů, ale i démonická pověst plná pracovních a milostných výstřelků. Po letech se…",
-          "organizerUrl": "https://cekarnaolomouc.cz/produkt/milovany/",
-          "detailCheckedAt": "2026-12-07T10:15:58+01:00",
-          "endTime": "19:00",
-          "addedAt": "2026-11-28T00:30:44+01:00"
-        },
-        {
-          "id": "olomouc-tourism-e7c41037c846f37637",
-          "sourceId": "olomouc-tourism",
-          "title": "Symfonie ve službách Markrabství moravského",
-          "date": "2026-12-12",
-          "time": "18:00",
-          "city": "Olomouc",
-          "venue": "Arcidiecézní muzeum Olomouc",
-          "country": "CZ",
-          "scope": "cz",
-          "type": "Ostatní",
-          "topics": [],
-          "url": "https://tourism.olomouc.eu/akce/symfonie-ve-sluzbach-markrabstvi-moravskeho/",
-          "description": "Účinkuje Musica Figuralis pod vedením Marka Čermáka. Výtěžek bude použitý pro denní stacionář Pamatováček, který koncert pořádá.",
-          "organizerUrl": "https://muo.cz/program/symfonie-ve-sluzbach-markrabstvi-moravskeho/",
-          "detailCheckedAt": "2026-12-06T09:24:43+01:00",
-          "endTime": "20:00",
-          "addedAt": "2026-11-28T00:30:44+01:00"
-        },
-        {
-          "id": "olomouc-tourism-19f0f2ac053c88ac85",
-          "sourceId": "olomouc-tourism",
-          "title": "UA KINO: Dovženko: První pohled / Довженко. Легенда українського кіно",
-          "date": "2026-12-12",
-          "time": "18:00",
-          "city": "Olomouc",
-          "venue": "Telegraph Olomouc",
-          "country": "CZ",
-          "scope": "cz",
-          "type": "Kino",
-          "topics": [],
-          "url": "https://tourism.olomouc.eu/akce/ua-kino-dovzenko-prvni-pohled-%d0%b4%d0%be%d0%b2%d0%b6%d0%b5%d0%bd%d0%ba%d0%be-%d0%bb%d0%b5%d0%b3%d0%b5%d0%bd%d0%b4%d0%b0-%d1%83%d0%ba%d1%80%d0%b0%d1%97%d0%bd%d1%81%d1%8c%d0%ba%d0%be%d0%b3%d0%be/",
-          "description": "Oděsa, 1926. Město žije jazzem, milostnými aférami a vášní pro film. Mladý Oleksandr Dovženko vstupuje do světa kinematografie s touhou tvořit jinak, po svém.…",
-          "organizerUrl": "https://telegraph.cz/ua-kino-dovzenko-prvni-pohled-dovzhenko-legenda-ukrainskogo-kino",
-          "detailCheckedAt": "2026-12-07T10:15:58+01:00",
-          "endTime": "20:00",
-          "addedAt": "2026-11-28T00:30:44+01:00"
-        },
-        {
-          "id": "olomouc-tourism-9ce99f471d93d1440b",
-          "sourceId": "olomouc-tourism",
-          "title": "Oživlá historie Vily Primavesi - divadelní prohlídka",
-          "date": "2026-12-12",
-          "time": "19:00",
-          "city": "Olomouc",
-          "venue": "Vila Primavesi, Univerzitní 7, Olomouc",
-          "country": "CZ",
-          "scope": "cz",
-          "type": "Divadlo",
-          "topics": [],
-          "url": "https://tourism.olomouc.eu/akce/ozivla-historie-vily-primavesi-divadelni-prohlidka-2/",
-          "description": "Divadelní prohlídka plná humoru, emocí a secesní atmosféry Přijďte se setkat s Gustavem Klimtem, Antonem Hanakem, Josefem Hoffmannem a rodinou Primavesi přímo v jejich…",
-          "organizerUrl": "https://www.vilaprimavesi.cz/ozivla-historie-vily-primavesi/",
-          "detailCheckedAt": "2026-12-07T10:15:58+01:00",
-          "endTime": "21:00",
-          "addedAt": "2026-11-28T00:30:44+01:00"
-        },
-        {
-          "id": "olomouc-tourism-5b9eecda9540d9bdaa",
-          "sourceId": "olomouc-tourism",
-          "title": "Bruslení veřejnosti",
-          "date": "2026-12-12",
-          "time": "19:30",
-          "city": "Olomouc",
-          "venue": "Zimní stadion Olomouc",
-          "country": "CZ",
-          "scope": "cz",
-          "type": "Sport",
-          "topics": [],
-          "url": "https://tourism.olomouc.eu/akce/brusleni-verejnosti-360/",
-          "description": "",
-          "organizerUrl": "https://brusleni.olomouc.eu",
-          "detailCheckedAt": "2026-12-09T13:11:56+01:00",
-          "endTime": "20:30",
-          "addedAt": "2026-12-09T13:11:56+01:00"
-        },
-        {
-          "id": "olomouc-tourism-5c9e068a4d61813db9",
-          "sourceId": "olomouc-tourism",
-          "title": "Smokie |UK|",
-          "date": "2026-12-12",
-          "time": "19:30",
-          "city": "Olomouc",
-          "venue": "Výstaviště Flora Olomouc - pavilon A",
-          "country": "CZ",
-          "scope": "cz",
-          "type": "Výstavy",
-          "topics": [],
-          "url": "https://tourism.olomouc.eu/akce/smokie-uk/",
-          "description": "Po skvělém návratu na česká pódia v červnu 2025, kdy agentura Brnokoncert uspořádala vyprodané koncerty v Praze, Brně a Ostravě, se britská skupina Smokie…",
-          "organizerUrl": "https://akce.flora-ol.cz/smokie-uk",
-          "detailCheckedAt": "2026-12-06T09:24:43+01:00",
-          "endTime": "23:00",
-          "addedAt": "2026-11-28T00:30:44+01:00"
-        },
-        {
-          "id": "olomouc-tourism-d98de8e8ec01a830bd",
-          "sourceId": "olomouc-tourism",
-          "title": "Odyssea",
-          "date": "2026-12-12",
-          "time": "20:00",
-          "city": "Olomouc",
-          "venue": "Minikino Čekárna",
-          "country": "CZ",
-          "scope": "cz",
-          "type": "Kino",
-          "topics": [],
-          "url": "https://tourism.olomouc.eu/akce/odyssea/",
-          "description": "Odysseus (Matt Damon) byl král řeckého ostrova Ithaka, který dle legend a básníka Homéra vymyslel slavného Trójského koně, jenž výraznou měrou pomohl obelstít obránce…",
-          "organizerUrl": "https://cekarnaolomouc.cz/produkt/odyssea/",
-          "detailCheckedAt": "2026-12-07T10:15:58+01:00",
-          "endTime": "22:00",
           "addedAt": "2026-11-28T00:30:44+01:00"
         },
         {
@@ -7493,9 +6963,9 @@
           "topics": [],
           "url": "https://tourism.olomouc.eu/akce/narozeninovy-filmovy-kviz-v-cekarne/",
           "description": "Přijďte s námi oslavit 1. narozeniny! Součástí slavnostního programu bude také oblíbený filmový kvíz – tentokrát přímo o našem minikině Čekárna. Dařit se v…",
-          "endTime": "19:00",
           "organizerUrl": "https://cekarnaolomouc.cz/produkt/narozeninovy-filmovy-kviz-v-cekarne/",
           "detailCheckedAt": "2026-12-12T16:14:09+01:00",
+          "endTime": "19:00",
           "addedAt": "2026-12-12T16:14:09+01:00"
         },
         {
@@ -9519,9 +8989,9 @@
           "topics": [],
           "url": "https://tourism.olomouc.eu/akce/gusta-ve-filmu-diskuse-s-tvurci/",
           "description": "Když Gusta začínal, lezení nebylo moderním sportem. Neexistovaly lezecké stěny, sedáky ani specializované lezečky. Přesto už tehdy mělo svou historii, pevnou etiku a především…",
-          "endTime": "18:40",
           "organizerUrl": "https://telegraph.cz/kino-gusta-ve-filmu-diskuse-s-tvurci",
           "detailCheckedAt": "2026-12-12T16:14:09+01:00",
+          "endTime": "18:40",
           "addedAt": "2026-12-12T16:14:09+01:00"
         },
         {
@@ -9974,14 +9444,32 @@
           "topics": [],
           "url": "https://tourism.olomouc.eu/akce/digitalni-odysea-3-casti-unor-2027/",
           "description": "V rámci vzdělávacího programu Digitální odysea nabízíme seniorům příležitost seznámit se s moderními technologiemi a osvojit si dovednosti pro práci s chytrými zařízeními. Tento…",
-          "endTime": "15:30",
           "organizerUrl": "https://kmol.cz/akce/digitalni-odysea-3-casti-unor-2027/",
           "detailCheckedAt": "2026-12-12T16:14:09+01:00",
+          "endTime": "15:30",
           "addedAt": "2026-12-12T16:14:09+01:00"
+        },
+        {
+          "id": "olomouc-tourism-4316cf040e7ce66ca4",
+          "sourceId": "olomouc-tourism",
+          "title": "Love Beats - Love songs a hudební valentýnský večer",
+          "date": "2027-02-10",
+          "time": "19:00",
+          "city": "Olomouc",
+          "venue": "Červený kostel",
+          "country": "CZ",
+          "scope": "cz",
+          "type": "Hudba",
+          "topics": [],
+          "url": "https://tourism.olomouc.eu/akce/love-beats-love-songs-a-hudebni-valentynsky-vecer/",
+          "description": "Love Beats: Love songs – Valentýnský večer plný českých a světových hitů Oslavte svátek zamilovaných hudebním zážitkem v jednom z nejkrásnějších koncertních prostorů v…",
+          "endTime": "21:00",
+          "detailCheckedAt": "2026-12-13T02:02:57+01:00",
+          "addedAt": "2026-12-13T02:02:57+01:00"
         }
       ],
-      "lastSuccess": "2026-12-12T16:14:09+01:00",
-      "lastAttempt": "2026-12-12T16:14:09+01:00",
+      "lastSuccess": "2026-12-13T02:02:57+01:00",
+      "lastAttempt": "2026-12-13T02:02:57+01:00",
       "error": false
     }
   }
