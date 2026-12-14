@@ -45,7 +45,8 @@
     "mešita": "Nabídka obrovského sponzorského daru od zahraničního investora obci výměnou za povolení postavení mešity vyvolá v malé jihomoravské vesnici…",
     "česká a moravská mše vánoční": "Láskyplně přezdívaná Rybovka vznikla v roce 1796 a jejím autorem je český skladatel Jakub Jan Ryba, který ke…",
     "déšť": "Kdo je hlavní hrdina hry Déšť ? Spisovatel. Spisovatel, který už sedmnáct let nic nenapsal. To číslo není…",
-    "matka": "Je možné vyrovnat se s tím, že jeden lidský život je jen kapka v moři velkého příběhu lidstva?…"
+    "matka": "Je možné vyrovnat se s tím, že jeden lidský život je jen kapka v moři velkého příběhu lidstva?…",
+    "brněnské pověsti": "Humorné pojetí pověstí o Brně a jeho legendách s čertovským vypravěčem. Inscenace pro školáky a jejich rodiče, pro…"
   },
   "events": [
     {
@@ -967,7 +968,7 @@
       "category": "Balet",
       "url": "https://www.ndbrno.cz/program/louskacek-12/",
       "cancelled": false,
-      "ticket": "4223623",
+      "ticket": "",
       "show": "louskáček",
       "missing": false
     },
@@ -1126,9 +1127,45 @@
       "ticket": "",
       "show": "louskáček",
       "missing": false
+    },
+    {
+      "id": "df7daf35094fc92689af",
+      "date": "2026-12-27",
+      "time": "15:00",
+      "title": "Brněnské pověsti",
+      "venue": "divadlo Reduta",
+      "category": "Činohra",
+      "url": "https://www.ndbrno.cz/program/brnenske-povesti-2/",
+      "cancelled": false,
+      "ticket": "4635411",
+      "show": "brněnské pověsti",
+      "missing": false
+    },
+    {
+      "id": "172bef23391ec7ae9d78",
+      "date": "2026-12-27",
+      "time": "19:00",
+      "title": "Hana",
+      "venue": "Mahenovo divadlo",
+      "category": "Činohra",
+      "url": "https://www.ndbrno.cz/program/hana-5/",
+      "cancelled": false,
+      "ticket": "4635408",
+      "show": "hana",
+      "missing": false
     }
   ],
   "feed": [
+    {
+      "kind": "new",
+      "event": "df7daf35094fc92689af",
+      "at": "2026-12-14T02:04:24+01:00"
+    },
+    {
+      "kind": "new",
+      "event": "172bef23391ec7ae9d78",
+      "at": "2026-12-14T02:04:24+01:00"
+    },
     {
       "kind": "new",
       "event": "29b8b423a3f4568acea6",
@@ -1558,9 +1595,9 @@
       "at": "2026-11-27T19:04:02+01:00"
     }
   ],
-  "lastSuccess": "2026-12-13T15:00:04+01:00",
-  "lastAttempt": "2026-12-13T15:00:04+01:00",
+  "lastSuccess": "2026-12-14T02:04:24+01:00",
+  "lastAttempt": "2026-12-14T02:04:24+01:00",
   "error": false,
-  "fromDate": "2026-12-13",
-  "throughDate": "2026-12-26"
+  "fromDate": "2026-12-14",
+  "throughDate": "2026-12-27"
 }
