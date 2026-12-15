@@ -46,7 +46,8 @@
     "česká a moravská mše vánoční": "Láskyplně přezdívaná Rybovka vznikla v roce 1796 a jejím autorem je český skladatel Jakub Jan Ryba, který ke…",
     "déšť": "Kdo je hlavní hrdina hry Déšť ? Spisovatel. Spisovatel, který už sedmnáct let nic nenapsal. To číslo není…",
     "matka": "Je možné vyrovnat se s tím, že jeden lidský život je jen kapka v moři velkého příběhu lidstva?…",
-    "brněnské pověsti": "Humorné pojetí pověstí o Brně a jeho legendách s čertovským vypravěčem. Inscenace pro školáky a jejich rodiče, pro…"
+    "brněnské pověsti": "Humorné pojetí pověstí o Brně a jeho legendách s čertovským vypravěčem. Inscenace pro školáky a jejich rodiče, pro…",
+    "zářivá verbež": "Možná jste už o tom slyšeli: Evropou prochází přízrak nedostupného bydlení. Do svých spárů uchvátil i naše město,…"
   },
   "events": [
     {
@@ -1046,7 +1047,7 @@
       "category": "Koncerty",
       "url": "https://www.ndbrno.cz/program/dasha/",
       "cancelled": false,
-      "ticket": "",
+      "ticket": "4255925",
       "show": "dasha s kapelou a vokalisté",
       "missing": false
     },
@@ -1072,7 +1073,7 @@
       "category": "Balet",
       "url": "https://www.ndbrno.cz/program/louskacek-14/",
       "cancelled": false,
-      "ticket": "",
+      "ticket": "4223625",
       "show": "louskáček",
       "missing": false
     },
@@ -1111,7 +1112,7 @@
       "category": "Balet",
       "url": "https://www.ndbrno.cz/program/louskacek-17/",
       "cancelled": false,
-      "ticket": "",
+      "ticket": "4223628",
       "show": "louskáček",
       "missing": false
     },
@@ -1124,7 +1125,7 @@
       "category": "Balet",
       "url": "https://www.ndbrno.cz/program/louskacek-16/",
       "cancelled": false,
-      "ticket": "",
+      "ticket": "4223629",
       "show": "louskáček",
       "missing": false
     },
@@ -1153,9 +1154,63 @@
       "ticket": "4635408",
       "show": "hana",
       "missing": false
+    },
+    {
+      "id": "50d66a8d45de88fce452",
+      "date": "2026-12-28",
+      "time": "18:00",
+      "title": "Louskáček",
+      "venue": "Janáčkovo divadlo",
+      "category": "Balet",
+      "url": "https://www.ndbrno.cz/program/louskacek-15/",
+      "cancelled": false,
+      "ticket": "",
+      "show": "louskáček",
+      "missing": false
+    },
+    {
+      "id": "fdc8f12527bb48c7885d",
+      "date": "2026-12-28",
+      "time": "19:00",
+      "title": "Sen čarovné noci",
+      "venue": "Mahenovo divadlo",
+      "category": "Činohra",
+      "url": "https://www.ndbrno.cz/program/sen-carovne-noci-3/",
+      "cancelled": false,
+      "ticket": "4635710",
+      "show": "sen čarovné noci",
+      "missing": false
+    },
+    {
+      "id": "6e65eb245a891e03ee8b",
+      "date": "2026-12-28",
+      "time": "19:00",
+      "title": "Zářivá verbež",
+      "venue": "divadlo Reduta",
+      "category": "Činohra",
+      "url": "https://www.ndbrno.cz/program/zariva-verbez-3/",
+      "cancelled": false,
+      "ticket": "4635714",
+      "show": "zářivá verbež",
+      "missing": false
     }
   ],
   "feed": [
+    {
+      "kind": "new",
+      "event": "50d66a8d45de88fce452",
+      "at": "2026-12-15T20:55:58+01:00"
+    },
+    {
+      "kind": "new",
+      "event": "fdc8f12527bb48c7885d",
+      "at": "2026-12-15T20:55:58+01:00"
+    },
+    {
+      "kind": "new",
+      "event": "6e65eb245a891e03ee8b",
+      "at": "2026-12-15T20:55:58+01:00"
+    },
     {
       "kind": "new",
       "event": "df7daf35094fc92689af",
@@ -1595,9 +1650,9 @@
       "at": "2026-11-27T19:04:02+01:00"
     }
   ],
-  "lastSuccess": "2026-12-14T16:04:13+01:00",
-  "lastAttempt": "2026-12-14T16:04:13+01:00",
+  "lastSuccess": "2026-12-15T20:55:58+01:00",
+  "lastAttempt": "2026-12-15T20:55:58+01:00",
   "error": false,
-  "fromDate": "2026-12-14",
-  "throughDate": "2026-12-27"
+  "fromDate": "2026-12-15",
+  "throughDate": "2026-12-28"
 }
