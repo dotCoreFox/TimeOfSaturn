@@ -47,7 +47,9 @@
     "déšť": "Kdo je hlavní hrdina hry Déšť ? Spisovatel. Spisovatel, který už sedmnáct let nic nenapsal. To číslo není…",
     "matka": "Je možné vyrovnat se s tím, že jeden lidský život je jen kapka v moři velkého příběhu lidstva?…",
     "brněnské pověsti": "Humorné pojetí pověstí o Brně a jeho legendách s čertovským vypravěčem. Inscenace pro školáky a jejich rodiče, pro…",
-    "zářivá verbež": "Možná jste už o tom slyšeli: Evropou prochází přízrak nedostupného bydlení. Do svých spárů uchvátil i naše město,…"
+    "zářivá verbež": "Možná jste už o tom slyšeli: Evropou prochází přízrak nedostupného bydlení. Do svých spárů uchvátil i naše město,…",
+    "aida": "Dva národy spolu vedou válku, ale uprostřed bitevního pole se odehrává mnohem komornější drama, které může mít nečekané…",
+    "changes": "Marek a Nina jsou dlouholetí manželé. Ráno se spolu nasnídají, pak odejdou do práce, večer se zase potkají…"
   },
   "events": [
     {
@@ -1047,7 +1049,7 @@
       "category": "Koncerty",
       "url": "https://www.ndbrno.cz/program/dasha/",
       "cancelled": false,
-      "ticket": "4255925",
+      "ticket": "",
       "show": "dasha s kapelou a vokalisté",
       "missing": false
     },
@@ -1073,7 +1075,7 @@
       "category": "Balet",
       "url": "https://www.ndbrno.cz/program/louskacek-14/",
       "cancelled": false,
-      "ticket": "4223625",
+      "ticket": "",
       "show": "louskáček",
       "missing": false
     },
@@ -1193,9 +1195,63 @@
       "ticket": "4635714",
       "show": "zářivá verbež",
       "missing": false
+    },
+    {
+      "id": "8f3fcba12bb1ecd5f28b",
+      "date": "2026-12-29",
+      "time": "19:00",
+      "title": "Aida",
+      "venue": "Janáčkovo divadlo",
+      "category": "Opera",
+      "url": "https://www.ndbrno.cz/program/aida-5/",
+      "cancelled": false,
+      "ticket": "4223634",
+      "show": "aida",
+      "missing": false
+    },
+    {
+      "id": "8e6a4ad55cc6119d8336",
+      "date": "2026-12-29",
+      "time": "19:00",
+      "title": "Lhář",
+      "venue": "Mahenovo divadlo",
+      "category": "Činohra",
+      "url": "https://www.ndbrno.cz/program/lhar-6/",
+      "cancelled": false,
+      "ticket": "4635422",
+      "show": "lhář",
+      "missing": false
+    },
+    {
+      "id": "7815b2b2adcc190020dd",
+      "date": "2026-12-29",
+      "time": "19:00",
+      "title": "changes",
+      "venue": "divadlo Reduta",
+      "category": "Činohra",
+      "url": "https://www.ndbrno.cz/program/changes-2/",
+      "cancelled": false,
+      "ticket": "4635424",
+      "show": "changes",
+      "missing": false
     }
   ],
   "feed": [
+    {
+      "kind": "new",
+      "event": "8f3fcba12bb1ecd5f28b",
+      "at": "2026-12-16T12:59:21+01:00"
+    },
+    {
+      "kind": "new",
+      "event": "8e6a4ad55cc6119d8336",
+      "at": "2026-12-16T12:59:21+01:00"
+    },
+    {
+      "kind": "new",
+      "event": "7815b2b2adcc190020dd",
+      "at": "2026-12-16T12:59:21+01:00"
+    },
     {
       "kind": "new",
       "event": "50d66a8d45de88fce452",
@@ -1650,9 +1706,9 @@
       "at": "2026-11-27T19:04:02+01:00"
     }
   ],
-  "lastSuccess": "2026-12-15T20:55:58+01:00",
-  "lastAttempt": "2026-12-15T20:55:58+01:00",
+  "lastSuccess": "2026-12-16T12:59:21+01:00",
+  "lastAttempt": "2026-12-16T12:59:21+01:00",
   "error": false,
-  "fromDate": "2026-12-15",
-  "throughDate": "2026-12-28"
+  "fromDate": "2026-12-16",
+  "throughDate": "2026-12-29"
 }
