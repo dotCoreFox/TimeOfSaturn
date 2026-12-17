@@ -49,7 +49,10 @@
     "brněnské pověsti": "Humorné pojetí pověstí o Brně a jeho legendách s čertovským vypravěčem. Inscenace pro školáky a jejich rodiče, pro…",
     "zářivá verbež": "Možná jste už o tom slyšeli: Evropou prochází přízrak nedostupného bydlení. Do svých spárů uchvátil i naše město,…",
     "aida": "Dva národy spolu vedou válku, ale uprostřed bitevního pole se odehrává mnohem komornější drama, které může mít nečekané…",
-    "changes": "Marek a Nina jsou dlouholetí manželé. Ráno se spolu nasnídají, pak odejdou do práce, večer se zase potkají…"
+    "changes": "Marek a Nina jsou dlouholetí manželé. Ráno se spolu nasnídají, pak odejdou do práce, večer se zase potkají…",
+    "fellnerův helmer a helmerův fellner": "Svést 208 žen za rok (o přestupném 209) dá práci. Kdy přesně měla dvojice architektů Mahenova divadla pro…",
+    "improvozovna": "Příští zastávka…Improvozovna! Adrenalin, vzrušení i průtrž mračen v obličeji vás čekají v našem improvizačním seriálu. Mnoha jevišti ostřílení…",
+    "johann strauss gala": "Vydejte se s námi expresem směr Paříž, Vídeň a ještě kousek dál. Připomeneme si otce operetního žánru Jacquesa…"
   },
   "events": [
     {
@@ -880,7 +883,7 @@
       "category": "Balet",
       "url": "https://www.ndbrno.cz/program/louskacek-11/",
       "cancelled": false,
-      "ticket": "",
+      "ticket": "4223620",
       "show": "louskáček",
       "missing": false
     },
@@ -1036,7 +1039,7 @@
       "category": "Opera",
       "url": "https://www.ndbrno.cz/program/ceska-mse/",
       "cancelled": false,
-      "ticket": "4223624",
+      "ticket": "",
       "show": "česká a moravská mše vánoční",
       "missing": false
     },
@@ -1114,7 +1117,7 @@
       "category": "Balet",
       "url": "https://www.ndbrno.cz/program/louskacek-17/",
       "cancelled": false,
-      "ticket": "4223628",
+      "ticket": "",
       "show": "louskáček",
       "missing": false
     },
@@ -1127,7 +1130,7 @@
       "category": "Balet",
       "url": "https://www.ndbrno.cz/program/louskacek-16/",
       "cancelled": false,
-      "ticket": "4223629",
+      "ticket": "",
       "show": "louskáček",
       "missing": false
     },
@@ -1234,9 +1237,63 @@
       "ticket": "4635424",
       "show": "changes",
       "missing": false
+    },
+    {
+      "id": "1b456d4d06f48c790e1b",
+      "date": "2026-12-30",
+      "time": "19:00",
+      "title": "Fellnerův Helmer a Helmerův Fellner",
+      "venue": "Mahenovo divadlo",
+      "category": "Činohra",
+      "url": "https://www.ndbrno.cz/program/fellner-3/",
+      "cancelled": false,
+      "ticket": "4635432",
+      "show": "fellnerův helmer a helmerův fellner",
+      "missing": false
+    },
+    {
+      "id": "dd9cff3726ee8fff5150",
+      "date": "2026-12-30",
+      "time": "19:00",
+      "title": "Improvozovna",
+      "venue": "divadlo Reduta",
+      "category": "Činohra",
+      "url": "https://www.ndbrno.cz/program/improvozovna-3/",
+      "cancelled": false,
+      "ticket": "4635436",
+      "show": "improvozovna",
+      "missing": false
+    },
+    {
+      "id": "e7074e59f653eafa172d",
+      "date": "2026-12-30",
+      "time": "19:00",
+      "title": "Johann Strauss Gala",
+      "venue": "Janáčkovo divadlo",
+      "category": "Opera",
+      "url": "https://www.ndbrno.cz/program/johann-strauss-gala/",
+      "cancelled": false,
+      "ticket": "4223636",
+      "show": "johann strauss gala",
+      "missing": false
     }
   ],
   "feed": [
+    {
+      "kind": "new",
+      "event": "1b456d4d06f48c790e1b",
+      "at": "2026-12-17T02:08:01+01:00"
+    },
+    {
+      "kind": "new",
+      "event": "dd9cff3726ee8fff5150",
+      "at": "2026-12-17T02:08:01+01:00"
+    },
+    {
+      "kind": "new",
+      "event": "e7074e59f653eafa172d",
+      "at": "2026-12-17T02:08:01+01:00"
+    },
     {
       "kind": "new",
       "event": "8f3fcba12bb1ecd5f28b",
@@ -1706,9 +1763,9 @@
       "at": "2026-11-27T19:04:02+01:00"
     }
   ],
-  "lastSuccess": "2026-12-16T12:59:21+01:00",
-  "lastAttempt": "2026-12-16T12:59:21+01:00",
+  "lastSuccess": "2026-12-17T02:08:01+01:00",
+  "lastAttempt": "2026-12-17T02:08:01+01:00",
   "error": false,
-  "fromDate": "2026-12-16",
-  "throughDate": "2026-12-29"
+  "fromDate": "2026-12-17",
+  "throughDate": "2026-12-30"
 }
