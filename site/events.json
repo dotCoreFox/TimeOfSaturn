@@ -52,7 +52,8 @@
     "changes": "Marek a Nina jsou dlouholetí manželé. Ráno se spolu nasnídají, pak odejdou do práce, večer se zase potkají…",
     "fellnerův helmer a helmerův fellner": "Svést 208 žen za rok (o přestupném 209) dá práci. Kdy přesně měla dvojice architektů Mahenova divadla pro…",
     "improvozovna": "Příští zastávka…Improvozovna! Adrenalin, vzrušení i průtrž mračen v obličeji vás čekají v našem improvizačním seriálu. Mnoha jevišti ostřílení…",
-    "johann strauss gala": "Vydejte se s námi expresem směr Paříž, Vídeň a ještě kousek dál. Připomeneme si otce operetního žánru Jacquesa…"
+    "johann strauss gala": "Vydejte se s námi expresem směr Paříž, Vídeň a ještě kousek dál. Připomeneme si otce operetního žánru Jacquesa…",
+    "netopýr": "Gabriel Eisenstein si má jít odsedět týdenní trest do vězení za znevážení soudu. Doma předstírá, že odchází do…"
   },
   "events": [
     {
@@ -883,7 +884,7 @@
       "category": "Balet",
       "url": "https://www.ndbrno.cz/program/louskacek-11/",
       "cancelled": false,
-      "ticket": "4223620",
+      "ticket": "",
       "show": "louskáček",
       "missing": false
     },
@@ -974,7 +975,7 @@
       "category": "Balet",
       "url": "https://www.ndbrno.cz/program/louskacek-12/",
       "cancelled": false,
-      "ticket": "4223623",
+      "ticket": "",
       "show": "louskáček",
       "missing": false
     },
@@ -1276,9 +1277,45 @@
       "ticket": "4223636",
       "show": "johann strauss gala",
       "missing": false
+    },
+    {
+      "id": "22a03fdf5da3b5717fd9",
+      "date": "2026-12-31",
+      "time": "17:00",
+      "title": "Netopýr",
+      "venue": "Janáčkovo divadlo",
+      "category": "Opera",
+      "url": "https://www.ndbrno.cz/program/netopyr-7/",
+      "cancelled": false,
+      "ticket": "4223644",
+      "show": "netopýr",
+      "missing": false
+    },
+    {
+      "id": "67e71ec1931b664252f9",
+      "date": "2026-12-31",
+      "time": "17:00",
+      "title": "Sluha dvou pánů",
+      "venue": "Mahenovo divadlo",
+      "category": "Činohra",
+      "url": "https://www.ndbrno.cz/program/sluha/",
+      "cancelled": false,
+      "ticket": "",
+      "show": "sluha dvou pánů",
+      "missing": false
     }
   ],
   "feed": [
+    {
+      "kind": "new",
+      "event": "22a03fdf5da3b5717fd9",
+      "at": "2026-12-18T07:03:21+01:00"
+    },
+    {
+      "kind": "new",
+      "event": "67e71ec1931b664252f9",
+      "at": "2026-12-18T07:03:21+01:00"
+    },
     {
       "kind": "new",
       "event": "1b456d4d06f48c790e1b",
@@ -1763,9 +1800,9 @@
       "at": "2026-11-27T19:04:02+01:00"
     }
   ],
-  "lastSuccess": "2026-12-17T07:47:51+01:00",
-  "lastAttempt": "2026-12-17T07:47:51+01:00",
+  "lastSuccess": "2026-12-18T07:03:21+01:00",
+  "lastAttempt": "2026-12-18T07:03:21+01:00",
   "error": false,
-  "fromDate": "2026-12-17",
-  "throughDate": "2026-12-30"
+  "fromDate": "2026-12-18",
+  "throughDate": "2026-12-31"
 }
