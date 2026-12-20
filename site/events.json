@@ -1303,9 +1303,63 @@
       "ticket": "",
       "show": "sluha dvou pánů",
       "missing": false
+    },
+    {
+      "id": "2b049183626b995d8342",
+      "date": "2027-01-02",
+      "time": "18:00",
+      "title": "Louskáček",
+      "venue": "Janáčkovo divadlo",
+      "category": "Balet",
+      "url": "https://www.ndbrno.cz/program/louskacek-18/",
+      "cancelled": false,
+      "ticket": "",
+      "show": "louskáček",
+      "missing": false
+    },
+    {
+      "id": "dc935931768c4ab46ec5",
+      "date": "2027-01-02",
+      "time": "19:00",
+      "title": "R/Evoluce",
+      "venue": "divadlo Reduta",
+      "category": "Činohra",
+      "url": "https://www.ndbrno.cz/program/revoluce/",
+      "cancelled": false,
+      "ticket": "4701734",
+      "show": "r/evoluce",
+      "missing": false
+    },
+    {
+      "id": "f6af4a73ab471e155549",
+      "date": "2027-01-02",
+      "time": "19:00",
+      "title": "Sluha dvou pánů",
+      "venue": "Mahenovo divadlo",
+      "category": "Činohra",
+      "url": "https://www.ndbrno.cz/program/sluha-dvou-panu-7/",
+      "cancelled": false,
+      "ticket": "4701727",
+      "show": "sluha dvou pánů",
+      "missing": false
     }
   ],
   "feed": [
+    {
+      "kind": "new",
+      "event": "2b049183626b995d8342",
+      "at": "2026-12-20T02:04:33+01:00"
+    },
+    {
+      "kind": "new",
+      "event": "dc935931768c4ab46ec5",
+      "at": "2026-12-20T02:04:33+01:00"
+    },
+    {
+      "kind": "new",
+      "event": "f6af4a73ab471e155549",
+      "at": "2026-12-20T02:04:33+01:00"
+    },
     {
       "kind": "new",
       "event": "22a03fdf5da3b5717fd9",
@@ -1800,9 +1854,9 @@
       "at": "2026-11-27T19:04:02+01:00"
     }
   ],
-  "lastSuccess": "2026-12-19T06:50:53+01:00",
-  "lastAttempt": "2026-12-19T06:50:53+01:00",
+  "lastSuccess": "2026-12-20T02:04:33+01:00",
+  "lastAttempt": "2026-12-20T02:04:33+01:00",
   "error": false,
-  "fromDate": "2026-12-19",
-  "throughDate": "2027-01-01"
+  "fromDate": "2026-12-20",
+  "throughDate": "2027-01-02"
 }
