@@ -2597,8 +2597,8 @@
           "addedAt": "2026-12-21T02:11:01+01:00"
         }
       ],
-      "lastSuccess": "2026-12-21T02:11:01+01:00",
-      "lastAttempt": "2026-12-21T02:11:01+01:00",
+      "lastSuccess": "2026-12-21T02:16:04+01:00",
+      "lastAttempt": "2026-12-21T02:16:04+01:00",
       "error": false
     },
     "jic": {
@@ -2694,8 +2694,8 @@
           "addedAt": "2026-12-21T02:11:01+01:00"
         }
       ],
-      "lastSuccess": "2026-12-21T02:11:01+01:00",
-      "lastAttempt": "2026-12-21T02:11:01+01:00",
+      "lastSuccess": "2026-12-21T02:16:04+01:00",
+      "lastAttempt": "2026-12-21T02:16:04+01:00",
       "error": false
     },
     "kumst": {
@@ -2755,8 +2755,8 @@
           "addedAt": "2026-12-01T17:52:53+01:00"
         }
       ],
-      "lastSuccess": "2026-12-21T02:11:01+01:00",
-      "lastAttempt": "2026-12-21T02:11:01+01:00",
+      "lastSuccess": "2026-12-21T02:16:04+01:00",
+      "lastAttempt": "2026-12-21T02:16:04+01:00",
       "error": false
     },
     "nicom": {
@@ -2882,8 +2882,8 @@
           "addedAt": "2026-12-04T02:37:38+01:00"
         }
       ],
-      "lastSuccess": "2026-12-21T02:11:01+01:00",
-      "lastAttempt": "2026-12-21T02:11:01+01:00",
+      "lastSuccess": "2026-12-21T02:16:04+01:00",
+      "lastAttempt": "2026-12-21T02:16:04+01:00",
       "error": false
     },
     "sono": {
@@ -3757,14 +3757,14 @@
           "addedAt": "2026-12-15T20:56:10+01:00"
         }
       ],
-      "lastSuccess": "2026-12-21T02:11:01+01:00",
-      "lastAttempt": "2026-12-21T02:11:01+01:00",
+      "lastSuccess": "2026-12-21T02:16:04+01:00",
+      "lastAttempt": "2026-12-21T02:16:04+01:00",
       "error": false
     },
     "light-move": {
       "events": [],
-      "lastSuccess": "2026-12-21T02:11:01+01:00",
-      "lastAttempt": "2026-12-21T02:11:01+01:00",
+      "lastSuccess": "2026-12-21T02:16:04+01:00",
+      "lastAttempt": "2026-12-21T02:16:04+01:00",
       "error": false
     },
     "torchlight": {
@@ -3788,8 +3788,8 @@
           "addedAt": "2026-11-27T22:31:59+01:00"
         }
       ],
-      "lastSuccess": "2026-12-21T02:11:01+01:00",
-      "lastAttempt": "2026-12-21T02:11:01+01:00",
+      "lastSuccess": "2026-12-21T02:16:04+01:00",
+      "lastAttempt": "2026-12-21T02:16:04+01:00",
       "error": false
     },
     "up-helly-aa": {
@@ -3813,8 +3813,8 @@
           "addedAt": "2026-11-27T22:31:59+01:00"
         }
       ],
-      "lastSuccess": "2026-12-21T02:11:01+01:00",
-      "lastAttempt": "2026-12-21T02:11:01+01:00",
+      "lastSuccess": "2026-12-21T02:16:04+01:00",
+      "lastAttempt": "2026-12-21T02:16:04+01:00",
       "error": false
     },
     "amsterdam-light": {
@@ -3839,8 +3839,8 @@
           "addedAt": "2026-11-27T22:31:59+01:00"
         }
       ],
-      "lastSuccess": "2026-12-21T02:11:01+01:00",
-      "lastAttempt": "2026-12-21T02:11:01+01:00",
+      "lastSuccess": "2026-12-21T02:16:04+01:00",
+      "lastAttempt": "2026-12-21T02:16:04+01:00",
       "error": false
     },
     "fablab": {
@@ -4124,7 +4124,7 @@
         }
       ],
       "lastSuccess": "2026-12-20T02:04:41+01:00",
-      "lastAttempt": "2026-12-21T02:11:01+01:00",
+      "lastAttempt": "2026-12-21T02:16:04+01:00",
       "error": true
     },
     "gopas": {
@@ -4190,14 +4190,14 @@
           "addedAt": "2026-11-27T23:12:20+01:00"
         }
       ],
-      "lastSuccess": "2026-12-21T02:11:01+01:00",
-      "lastAttempt": "2026-12-21T02:11:01+01:00",
+      "lastSuccess": "2026-12-21T02:16:04+01:00",
+      "lastAttempt": "2026-12-21T02:16:04+01:00",
       "error": false
     },
     "wianki": {
       "events": [],
-      "lastSuccess": "2026-12-21T02:11:01+01:00",
-      "lastAttempt": "2026-12-21T02:11:01+01:00",
+      "lastSuccess": "2026-12-21T02:16:04+01:00",
+      "lastAttempt": "2026-12-21T02:16:04+01:00",
       "error": false
     },
     "pisklata": {
@@ -4222,8 +4222,8 @@
           "addedAt": "2026-12-08T12:30:27+01:00"
         }
       ],
-      "lastSuccess": "2026-12-21T02:11:01+01:00",
-      "lastAttempt": "2026-12-21T02:11:01+01:00",
+      "lastSuccess": "2026-12-21T02:16:04+01:00",
+      "lastAttempt": "2026-12-21T02:16:04+01:00",
       "error": false
     },
     "bad-reputation": {
@@ -4644,8 +4644,8 @@
           "addedAt": "2026-11-27T23:12:20+01:00"
         }
       ],
-      "lastSuccess": "2026-12-21T02:11:01+01:00",
-      "lastAttempt": "2026-12-21T02:11:01+01:00",
+      "lastSuccess": "2026-12-21T02:16:04+01:00",
+      "lastAttempt": "2026-12-21T02:16:04+01:00",
       "error": false
     },
     "predator": {
@@ -4741,8 +4741,8 @@
           "addedAt": "2026-11-27T23:12:20+01:00"
         }
       ],
-      "lastSuccess": "2026-12-21T02:11:01+01:00",
-      "lastAttempt": "2026-12-21T02:11:01+01:00",
+      "lastSuccess": "2026-12-21T02:16:04+01:00",
+      "lastAttempt": "2026-12-21T02:16:04+01:00",
       "error": false
     },
     "spartan-cz": {
@@ -4802,8 +4802,8 @@
           "addedAt": "2026-12-15T20:56:10+01:00"
         }
       ],
-      "lastSuccess": "2026-12-21T02:11:01+01:00",
-      "lastAttempt": "2026-12-21T02:11:01+01:00",
+      "lastSuccess": "2026-12-21T02:16:04+01:00",
+      "lastAttempt": "2026-12-21T02:16:04+01:00",
       "error": false
     },
     "spartan-sk": {
@@ -4901,8 +4901,8 @@
           "addedAt": "2026-11-27T23:12:23+01:00"
         }
       ],
-      "lastSuccess": "2026-12-21T02:11:01+01:00",
-      "lastAttempt": "2026-12-21T02:11:01+01:00",
+      "lastSuccess": "2026-12-21T02:16:04+01:00",
+      "lastAttempt": "2026-12-21T02:16:04+01:00",
       "error": false
     },
     "naucmese": {
@@ -5250,8 +5250,8 @@
           "addedAt": "2026-12-21T02:11:01+01:00"
         }
       ],
-      "lastSuccess": "2026-12-21T02:11:01+01:00",
-      "lastAttempt": "2026-12-21T02:11:01+01:00",
+      "lastSuccess": "2026-12-21T02:16:04+01:00",
+      "lastAttempt": "2026-12-21T02:16:04+01:00",
       "error": false
     },
     "olomouc-tourism": {
@@ -8717,7 +8717,7 @@
           "url": "https://tourism.olomouc.eu/akce/velikost-hudebnich-napadu-rukopis-genia-2/",
           "description": "Sergej Rachmaninov Koncert pro klavír a orchestr č. 2 c moll op. 18",
           "organizerUrl": "https://www.mfo.cz/program/velikost-hudebnich-napadu-rukopis-genia/",
-          "detailCheckedAt": "2026-12-14T02:04:31+01:00",
+          "detailCheckedAt": "2026-12-21T02:16:04+01:00",
           "endTime": "21:00",
           "addedAt": "2026-12-07T02:03:59+01:00"
         },
@@ -8868,7 +8868,7 @@
           "url": "https://tourism.olomouc.eu/akce/klasika-na-dosah/",
           "description": "Lowell Liebermann Koncert pro flétnu a orchestr č. 1 op. 39",
           "organizerUrl": "https://www.mfo.cz/program/klasika-na-dosah-2/",
-          "detailCheckedAt": "2026-12-14T02:04:31+01:00",
+          "detailCheckedAt": "2026-12-21T02:16:04+01:00",
           "endTime": "21:00",
           "addedAt": "2026-12-14T02:04:31+01:00"
         },
@@ -9170,9 +9170,9 @@
           "topics": [],
           "url": "https://tourism.olomouc.eu/akce/ruze-ve-meste-mezinarodni-odborna-konference-na-vystavisti-flora-olomouc/",
           "description": "Akce Výstaviště Flora Olomouc Růže ve městě",
-          "endTime": "16:00",
           "organizerUrl": "https://akce.flora-ol.cz/ruze-ve-meste-mezinarodni-odborna-konference-na-vystavisti-flora-olomouc",
           "detailCheckedAt": "2026-12-21T02:11:01+01:00",
+          "endTime": "16:00",
           "addedAt": "2026-12-21T02:11:01+01:00"
         },
         {
@@ -9189,9 +9189,9 @@
           "topics": [],
           "url": "https://tourism.olomouc.eu/akce/komorni-vecer-s-vaclavem-hudeckem/",
           "description": "Václav Hudeček Vít Mužík (MFO) Radek Mattuš (MFO) Zsolt Hamar Komorní soubor MFO",
-          "endTime": "21:00",
           "organizerUrl": "https://www.mfo.cz/program/komorni-vecer-s-vaclavem-hudeckem/",
           "detailCheckedAt": "2026-12-21T02:11:01+01:00",
+          "endTime": "21:00",
           "addedAt": "2026-12-21T02:11:01+01:00"
         },
         {
@@ -9208,14 +9208,14 @@
           "topics": [],
           "url": "https://tourism.olomouc.eu/akce/u-kocici-baziny-15/",
           "description": "V Kočičí bažině se tragédie potkává s groteskou, magie s realitou a smích s mrazením v zádech. Zkrátka taková irská pohádka pro dospělé –…",
-          "endTime": "21:00",
           "organizerUrl": "https://divadlotramtarie.cz/inscenace/u-kocici-baziny/",
           "detailCheckedAt": "2026-12-21T02:11:01+01:00",
+          "endTime": "21:00",
           "addedAt": "2026-12-21T02:11:01+01:00"
         }
       ],
-      "lastSuccess": "2026-12-21T02:11:01+01:00",
-      "lastAttempt": "2026-12-21T02:11:01+01:00",
+      "lastSuccess": "2026-12-21T02:16:04+01:00",
+      "lastAttempt": "2026-12-21T02:16:04+01:00",
       "error": false
     }
   }
