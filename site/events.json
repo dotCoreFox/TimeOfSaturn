@@ -1342,9 +1342,63 @@
       "ticket": "4701727",
       "show": "sluha dvou pánů",
       "missing": false
+    },
+    {
+      "id": "87b559072ca55d40bd39",
+      "date": "2027-01-03",
+      "time": "14:00",
+      "title": "Louskáček",
+      "venue": "Janáčkovo divadlo",
+      "category": "Balet",
+      "url": "https://www.ndbrno.cz/program/louskacek-20/",
+      "cancelled": false,
+      "ticket": "",
+      "show": "louskáček",
+      "missing": false
+    },
+    {
+      "id": "24fa77e7d66ab06158c8",
+      "date": "2027-01-03",
+      "time": "17:00",
+      "title": "Hamlet",
+      "venue": "Mahenovo divadlo",
+      "category": "Činohra",
+      "url": "https://www.ndbrno.cz/program/hamlet/",
+      "cancelled": false,
+      "ticket": "4707027",
+      "show": "hamlet",
+      "missing": false
+    },
+    {
+      "id": "263ef937c2a4e14391ca",
+      "date": "2027-01-03",
+      "time": "18:00",
+      "title": "Louskáček",
+      "venue": "Janáčkovo divadlo",
+      "category": "Balet",
+      "url": "https://www.ndbrno.cz/program/louskacek-19/",
+      "cancelled": false,
+      "ticket": "",
+      "show": "louskáček",
+      "missing": false
     }
   ],
   "feed": [
+    {
+      "kind": "new",
+      "event": "24fa77e7d66ab06158c8",
+      "at": "2026-12-21T02:10:54+01:00"
+    },
+    {
+      "kind": "new",
+      "event": "87b559072ca55d40bd39",
+      "at": "2026-12-21T02:10:54+01:00"
+    },
+    {
+      "kind": "new",
+      "event": "263ef937c2a4e14391ca",
+      "at": "2026-12-21T02:10:54+01:00"
+    },
     {
       "kind": "new",
       "event": "2b049183626b995d8342",
@@ -1854,9 +1908,9 @@
       "at": "2026-11-27T19:04:02+01:00"
     }
   ],
-  "lastSuccess": "2026-12-20T06:48:14+01:00",
-  "lastAttempt": "2026-12-20T06:48:14+01:00",
+  "lastSuccess": "2026-12-21T02:10:54+01:00",
+  "lastAttempt": "2026-12-21T02:10:54+01:00",
   "error": false,
-  "fromDate": "2026-12-20",
-  "throughDate": "2027-01-02"
+  "fromDate": "2026-12-21",
+  "throughDate": "2027-01-03"
 }
