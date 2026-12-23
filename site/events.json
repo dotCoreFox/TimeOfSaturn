@@ -53,7 +53,9 @@
     "fellnerův helmer a helmerův fellner": "Svést 208 žen za rok (o přestupném 209) dá práci. Kdy přesně měla dvojice architektů Mahenova divadla pro…",
     "improvozovna": "Příští zastávka…Improvozovna! Adrenalin, vzrušení i průtrž mračen v obličeji vás čekají v našem improvizačním seriálu. Mnoha jevišti ostřílení…",
     "johann strauss gala": "Vydejte se s námi expresem směr Paříž, Vídeň a ještě kousek dál. Připomeneme si otce operetního žánru Jacquesa…",
-    "netopýr": "Gabriel Eisenstein si má jít odsedět týdenní trest do vězení za znevážení soudu. Doma předstírá, že odchází do…"
+    "netopýr": "Gabriel Eisenstein si má jít odsedět týdenní trest do vězení za znevážení soudu. Doma předstírá, že odchází do…",
+    "krok za oponu: lazebník sevillský": "Pořad určený všem zvídavým lidem, malým i velkým, kteří se chtějí přiučit něčemu novému ze světa operního divadla.",
+    "lazebník sevillský": "Kdo by neznal Figara, holiče, co vám nejen obstará krásný účes, ale ochotně pomůže i v případě milostných…"
   },
   "events": [
     {
@@ -1170,7 +1172,7 @@
       "category": "Balet",
       "url": "https://www.ndbrno.cz/program/louskacek-15/",
       "cancelled": false,
-      "ticket": "4223630",
+      "ticket": "",
       "show": "louskáček",
       "missing": false
     },
@@ -1313,7 +1315,7 @@
       "category": "Balet",
       "url": "https://www.ndbrno.cz/program/louskacek-18/",
       "cancelled": false,
-      "ticket": "4224920",
+      "ticket": "",
       "show": "louskáček",
       "missing": false
     },
@@ -1378,12 +1380,48 @@
       "category": "Balet",
       "url": "https://www.ndbrno.cz/program/louskacek-19/",
       "cancelled": false,
-      "ticket": "",
+      "ticket": "4224922",
       "show": "louskáček",
+      "missing": false
+    },
+    {
+      "id": "75daf03f7ee5dac30ff8",
+      "date": "2027-01-05",
+      "time": "11:00",
+      "title": "Krok za oponu: Lazebník sevillský",
+      "venue": "Janáčkovo divadlo",
+      "category": "Opera",
+      "url": "https://www.ndbrno.cz/program/krok/",
+      "cancelled": false,
+      "ticket": "",
+      "show": "krok za oponu: lazebník sevillský",
+      "missing": false
+    },
+    {
+      "id": "d4d4fe15b470bf578442",
+      "date": "2027-01-05",
+      "time": "19:00",
+      "title": "Lazebník sevillský",
+      "venue": "Mahenovo divadlo",
+      "category": "Opera",
+      "url": "https://www.ndbrno.cz/program/lazebnik-sevillsky/",
+      "cancelled": false,
+      "ticket": "4201442",
+      "show": "lazebník sevillský",
       "missing": false
     }
   ],
   "feed": [
+    {
+      "kind": "new",
+      "event": "75daf03f7ee5dac30ff8",
+      "at": "2026-12-23T07:47:20+01:00"
+    },
+    {
+      "kind": "new",
+      "event": "d4d4fe15b470bf578442",
+      "at": "2026-12-23T07:47:20+01:00"
+    },
     {
       "kind": "new",
       "event": "24fa77e7d66ab06158c8",
@@ -1908,9 +1946,9 @@
       "at": "2026-11-27T19:04:02+01:00"
     }
   ],
-  "lastSuccess": "2026-12-22T08:12:02+01:00",
-  "lastAttempt": "2026-12-22T08:12:02+01:00",
+  "lastSuccess": "2026-12-23T07:47:20+01:00",
+  "lastAttempt": "2026-12-23T07:47:20+01:00",
   "error": false,
-  "fromDate": "2026-12-22",
-  "throughDate": "2027-01-04"
+  "fromDate": "2026-12-23",
+  "throughDate": "2027-01-05"
 }
