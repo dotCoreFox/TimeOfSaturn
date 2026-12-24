@@ -2435,7 +2435,7 @@
         }
       ],
       "lastSuccess": "2026-12-22T08:12:13+01:00",
-      "lastAttempt": "2026-12-23T07:48:18+01:00",
+      "lastAttempt": "2026-12-24T02:10:00+01:00",
       "error": true
     },
     "jic": {
@@ -2549,8 +2549,8 @@
           "addedAt": "2026-12-21T02:11:01+01:00"
         }
       ],
-      "lastSuccess": "2026-12-23T07:48:18+01:00",
-      "lastAttempt": "2026-12-23T07:48:18+01:00",
+      "lastSuccess": "2026-12-24T02:10:00+01:00",
+      "lastAttempt": "2026-12-24T02:10:00+01:00",
       "error": false
     },
     "kumst": {
@@ -2610,8 +2610,8 @@
           "addedAt": "2026-12-01T17:52:53+01:00"
         }
       ],
-      "lastSuccess": "2026-12-23T07:48:18+01:00",
-      "lastAttempt": "2026-12-23T07:48:18+01:00",
+      "lastSuccess": "2026-12-24T02:10:00+01:00",
+      "lastAttempt": "2026-12-24T02:10:00+01:00",
       "error": false
     },
     "nicom": {
@@ -2737,8 +2737,8 @@
           "addedAt": "2026-12-04T02:37:38+01:00"
         }
       ],
-      "lastSuccess": "2026-12-23T07:48:18+01:00",
-      "lastAttempt": "2026-12-23T07:48:18+01:00",
+      "lastSuccess": "2026-12-24T02:10:00+01:00",
+      "lastAttempt": "2026-12-24T02:10:00+01:00",
       "error": false
     },
     "sono": {
@@ -3230,7 +3230,7 @@
           "sourceId": "sono",
           "title": "KAMELOT",
           "date": "2027-03-20",
-          "time": "",
+          "time": "19:00",
           "city": "Brno",
           "venue": "Sono Centrum",
           "country": "CZ",
@@ -3238,7 +3238,7 @@
           "type": "Hudba",
           "topics": [],
           "url": "https://www.sono.cz/event/kamelot/",
-          "description": "",
+          "description": "KAMELOT přijíždí představit svoji desku „Dark Asylum“ v březnu 2027 do BRNA!",
           "addedAt": "2026-11-27T22:36:15+01:00"
         },
         {
@@ -3580,14 +3580,14 @@
           "addedAt": "2026-12-15T20:56:10+01:00"
         }
       ],
-      "lastSuccess": "2026-12-23T07:48:18+01:00",
-      "lastAttempt": "2026-12-23T07:48:18+01:00",
+      "lastSuccess": "2026-12-24T02:10:00+01:00",
+      "lastAttempt": "2026-12-24T02:10:00+01:00",
       "error": false
     },
     "light-move": {
       "events": [],
-      "lastSuccess": "2026-12-23T07:48:18+01:00",
-      "lastAttempt": "2026-12-23T07:48:18+01:00",
+      "lastSuccess": "2026-12-24T02:10:00+01:00",
+      "lastAttempt": "2026-12-24T02:10:00+01:00",
       "error": false
     },
     "torchlight": {
@@ -3611,8 +3611,8 @@
           "addedAt": "2026-11-27T22:31:59+01:00"
         }
       ],
-      "lastSuccess": "2026-12-23T07:48:18+01:00",
-      "lastAttempt": "2026-12-23T07:48:18+01:00",
+      "lastSuccess": "2026-12-24T02:10:00+01:00",
+      "lastAttempt": "2026-12-24T02:10:00+01:00",
       "error": false
     },
     "up-helly-aa": {
@@ -3636,8 +3636,8 @@
           "addedAt": "2026-11-27T22:31:59+01:00"
         }
       ],
-      "lastSuccess": "2026-12-23T07:48:18+01:00",
-      "lastAttempt": "2026-12-23T07:48:18+01:00",
+      "lastSuccess": "2026-12-24T02:10:00+01:00",
+      "lastAttempt": "2026-12-24T02:10:00+01:00",
       "error": false
     },
     "amsterdam-light": {
@@ -3662,8 +3662,8 @@
           "addedAt": "2026-11-27T22:31:59+01:00"
         }
       ],
-      "lastSuccess": "2026-12-23T07:48:18+01:00",
-      "lastAttempt": "2026-12-23T07:48:18+01:00",
+      "lastSuccess": "2026-12-24T02:10:00+01:00",
+      "lastAttempt": "2026-12-24T02:10:00+01:00",
       "error": false
     },
     "fablab": {
@@ -3946,8 +3946,8 @@
           "addedAt": "2026-12-13T02:02:57+01:00"
         }
       ],
-      "lastSuccess": "2026-12-23T07:48:18+01:00",
-      "lastAttempt": "2026-12-23T07:48:18+01:00",
+      "lastSuccess": "2026-12-24T02:10:00+01:00",
+      "lastAttempt": "2026-12-24T02:10:00+01:00",
       "error": false
     },
     "gopas": {
@@ -4013,14 +4013,14 @@
           "addedAt": "2026-11-27T23:12:20+01:00"
         }
       ],
-      "lastSuccess": "2026-12-23T07:48:18+01:00",
-      "lastAttempt": "2026-12-23T07:48:18+01:00",
+      "lastSuccess": "2026-12-24T02:10:00+01:00",
+      "lastAttempt": "2026-12-24T02:10:00+01:00",
       "error": false
     },
     "wianki": {
       "events": [],
-      "lastSuccess": "2026-12-23T07:48:18+01:00",
-      "lastAttempt": "2026-12-23T07:48:18+01:00",
+      "lastSuccess": "2026-12-24T02:10:00+01:00",
+      "lastAttempt": "2026-12-24T02:10:00+01:00",
       "error": false
     },
     "pisklata": {
@@ -4045,8 +4045,8 @@
           "addedAt": "2026-12-08T12:30:27+01:00"
         }
       ],
-      "lastSuccess": "2026-12-23T07:48:18+01:00",
-      "lastAttempt": "2026-12-23T07:48:18+01:00",
+      "lastSuccess": "2026-12-24T02:10:00+01:00",
+      "lastAttempt": "2026-12-24T02:10:00+01:00",
       "error": false
     },
     "bad-reputation": {
@@ -4595,8 +4595,8 @@
           "addedAt": "2026-11-27T23:12:20+01:00"
         }
       ],
-      "lastSuccess": "2026-12-23T07:48:18+01:00",
-      "lastAttempt": "2026-12-23T07:48:18+01:00",
+      "lastSuccess": "2026-12-24T02:10:00+01:00",
+      "lastAttempt": "2026-12-24T02:10:00+01:00",
       "error": false
     },
     "predator": {
@@ -4692,8 +4692,8 @@
           "addedAt": "2026-11-27T23:12:20+01:00"
         }
       ],
-      "lastSuccess": "2026-12-23T07:48:18+01:00",
-      "lastAttempt": "2026-12-23T07:48:18+01:00",
+      "lastSuccess": "2026-12-24T02:10:00+01:00",
+      "lastAttempt": "2026-12-24T02:10:00+01:00",
       "error": false
     },
     "spartan-cz": {
@@ -4753,8 +4753,8 @@
           "addedAt": "2026-12-15T20:56:10+01:00"
         }
       ],
-      "lastSuccess": "2026-12-23T07:48:18+01:00",
-      "lastAttempt": "2026-12-23T07:48:18+01:00",
+      "lastSuccess": "2026-12-24T02:10:00+01:00",
+      "lastAttempt": "2026-12-24T02:10:00+01:00",
       "error": false
     },
     "spartan-sk": {
@@ -4852,8 +4852,8 @@
           "addedAt": "2026-11-27T23:12:23+01:00"
         }
       ],
-      "lastSuccess": "2026-12-23T07:48:18+01:00",
-      "lastAttempt": "2026-12-23T07:48:18+01:00",
+      "lastSuccess": "2026-12-24T02:10:00+01:00",
+      "lastAttempt": "2026-12-24T02:10:00+01:00",
       "error": false
     },
     "naucmese": {
@@ -5258,8 +5258,8 @@
           "addedAt": "2026-12-23T07:48:18+01:00"
         }
       ],
-      "lastSuccess": "2026-12-23T07:48:18+01:00",
-      "lastAttempt": "2026-12-23T07:48:18+01:00",
+      "lastSuccess": "2026-12-24T02:10:00+01:00",
+      "lastAttempt": "2026-12-24T02:10:00+01:00",
       "error": false
     },
     "olomouc-tourism": {
@@ -5645,25 +5645,6 @@
           "addedAt": "2026-11-28T00:30:44+01:00"
         },
         {
-          "id": "olomouc-tourism-0f58a4a001486efae4",
-          "sourceId": "olomouc-tourism",
-          "title": "Olomoucké Vánoce",
-          "date": "2026-11-22",
-          "time": "16:00",
-          "city": "Olomouc",
-          "venue": "Horní a Dolní náměstí",
-          "country": "CZ",
-          "scope": "cz",
-          "type": "Ostatní",
-          "topics": [],
-          "url": "https://tourism.olomouc.eu/akce/olomoucke-vanoce-6/",
-          "description": "Tradiční vánoční trhy, doprovodný kulturní program, veřejné bruslení, vyhlídkové kolo.",
-          "endDate": "2026-12-23",
-          "organizerUrl": "https://vanocnitrhy.eu",
-          "detailCheckedAt": "2026-12-21T02:11:01+01:00",
-          "addedAt": "2026-11-28T00:30:44+01:00"
-        },
-        {
           "id": "olomouc-tourism-9414705b3d1de73435",
           "sourceId": "olomouc-tourism",
           "title": "Propaganda. Divadlo moci v raném novověku",
@@ -5679,25 +5660,6 @@
           "description": "Výstava představuje fascinující svět raně novověké propagandy, kdy se Evropa 16.–18. století proměňovala pod tlakem náboženských konfliktů, vzestupu států a nových mocenských…",
           "endDate": "2027-02-14",
           "organizerUrl": "https://muo.cz/vystavy/propaganda-divadlo-moci-v-ranem-novoveku/",
-          "detailCheckedAt": "2026-12-21T02:11:01+01:00",
-          "addedAt": "2026-11-28T00:30:44+01:00"
-        },
-        {
-          "id": "olomouc-tourism-3e44c6d28101744f2c",
-          "sourceId": "olomouc-tourism",
-          "title": "Adventní plavby na Ololodi",
-          "date": "2026-11-26",
-          "time": "14:00",
-          "city": "Olomouc",
-          "venue": "Olomoucká náplavka",
-          "country": "CZ",
-          "scope": "cz",
-          "type": "Ostatní",
-          "topics": [],
-          "url": "https://tourism.olomouc.eu/akce/adventni-plavby-na-ololodi/",
-          "description": "Užijte si sváteční Olomouc z hladiny Moravy!",
-          "endDate": "2026-12-23",
-          "organizerUrl": "https://www.plavbyolomouc.cz",
           "detailCheckedAt": "2026-12-21T02:11:01+01:00",
           "addedAt": "2026-11-28T00:30:44+01:00"
         },
@@ -5910,25 +5872,6 @@
           "addedAt": "2026-12-01T17:52:53+01:00"
         },
         {
-          "id": "olomouc-tourism-41a2242621e18ccfc4",
-          "sourceId": "olomouc-tourism",
-          "title": "Bruslení veřejnosti",
-          "date": "2026-12-23",
-          "time": "18:00",
-          "city": "Olomouc",
-          "venue": "Zimní stadion Olomouc",
-          "country": "CZ",
-          "scope": "cz",
-          "type": "Sport",
-          "topics": [],
-          "url": "https://tourism.olomouc.eu/akce/brusleni-verejnosti-365/",
-          "description": "",
-          "organizerUrl": "https://brusleni.olomouc.eu",
-          "detailCheckedAt": "2026-12-19T06:51:01+01:00",
-          "endTime": "19:00",
-          "addedAt": "2026-12-19T06:51:01+01:00"
-        },
-        {
           "id": "olomouc-tourism-e34d677006009d6ac5",
           "sourceId": "olomouc-tourism",
           "title": "Vánoční dárek pro návštěvníky",
@@ -5965,6 +5908,25 @@
           "detailCheckedAt": "2026-12-23T07:48:18+01:00",
           "endTime": "12:00",
           "addedAt": "2026-11-28T00:30:44+01:00"
+        },
+        {
+          "id": "olomouc-tourism-768e7f6d82dceacd5f",
+          "sourceId": "olomouc-tourism",
+          "title": "Půlnoční pod širým nebem",
+          "date": "2026-12-24",
+          "time": "22:00",
+          "city": "Olomouc",
+          "venue": "Horní náměstí",
+          "country": "CZ",
+          "scope": "cz",
+          "type": "Ostatní",
+          "topics": [],
+          "url": "https://tourism.olomouc.eu/akce/pulnocni-pod-sirym-nebem/",
+          "description": "",
+          "endTime": "23:00",
+          "organizerUrl": "https://www.vanocnitrhy.eu/",
+          "detailCheckedAt": "2026-12-24T02:10:00+01:00",
+          "addedAt": "2026-12-24T02:10:00+01:00"
         },
         {
           "id": "olomouc-tourism-e5f05db5575c086769",
@@ -6669,6 +6631,25 @@
           "addedAt": "2026-11-28T00:30:44+01:00"
         },
         {
+          "id": "olomouc-tourism-047637dac885dd666e",
+          "sourceId": "olomouc-tourism",
+          "title": "Poslední kapsář v New Yorku",
+          "date": "2027-01-06",
+          "time": "20:00",
+          "city": "Olomouc",
+          "venue": "Minikino Čekárna",
+          "country": "CZ",
+          "scope": "cz",
+          "type": "Kino",
+          "topics": [],
+          "url": "https://tourism.olomouc.eu/akce/posledni-kapsar-v-new-yorku-2/",
+          "description": "Harry Lehman (John Turturro) je kapsář ze staré školy, který své řemeslo ovládá s mistrovskou precizností. Jenže New York se změnil a s ním…",
+          "endTime": "22:00",
+          "organizerUrl": "https://cekarnaolomouc.cz/produkt/posledni-kapsar-v-new-yorku/",
+          "detailCheckedAt": "2026-12-24T02:10:00+01:00",
+          "addedAt": "2026-12-24T02:10:00+01:00"
+        },
+        {
           "id": "olomouc-tourism-edf58abdfb34412d84",
           "sourceId": "olomouc-tourism",
           "title": "Odpoledne s pletením",
@@ -6686,6 +6667,25 @@
           "detailCheckedAt": "2026-12-16T12:59:36+01:00",
           "endTime": "19:00",
           "addedAt": "2026-12-16T12:59:36+01:00"
+        },
+        {
+          "id": "olomouc-tourism-72e73cb3627a776178",
+          "sourceId": "olomouc-tourism",
+          "title": "Harold and Maude",
+          "date": "2027-01-07",
+          "time": "19:00",
+          "city": "Olomouc",
+          "venue": "Minikino Čekárna",
+          "country": "CZ",
+          "scope": "cz",
+          "type": "Kino",
+          "topics": [],
+          "url": "https://tourism.olomouc.eu/akce/harold-and-maude/",
+          "description": "Dvacetiletý mladík, který si ostentativně hoví ve zmaru a sebedestrukci a osmdesátiletá Maude plná životního elánu – setkání této excentrické dvojce poslouží jako výchozí…",
+          "endTime": "21:00",
+          "organizerUrl": "https://cekarnaolomouc.cz/produkt/harold-and-maude/",
+          "detailCheckedAt": "2026-12-24T02:10:00+01:00",
+          "addedAt": "2026-12-24T02:10:00+01:00"
         },
         {
           "id": "olomouc-tourism-35a8af4647b14dc0b4",
@@ -6726,6 +6726,25 @@
           "addedAt": "2026-12-16T12:59:36+01:00"
         },
         {
+          "id": "olomouc-tourism-9db6ba7ec0d0f5d39d",
+          "sourceId": "olomouc-tourism",
+          "title": "Cizinec",
+          "date": "2027-01-08",
+          "time": "17:00",
+          "city": "Olomouc",
+          "venue": "Minikino Čekárna",
+          "country": "CZ",
+          "scope": "cz",
+          "type": "Kino",
+          "topics": [],
+          "url": "https://tourism.olomouc.eu/akce/cizinec-5/",
+          "description": "Nic mě nepoutá ke společnosti, jejíž základní pravidla neuznávám. Na pohřbu své maminky neplakal, hned druhý den šel do kina. Pár dní poté Meursault…",
+          "endTime": "19:00",
+          "organizerUrl": "https://cekarnaolomouc.cz/produkt/cizinec-3/",
+          "detailCheckedAt": "2026-12-24T02:10:00+01:00",
+          "addedAt": "2026-12-24T02:10:00+01:00"
+        },
+        {
           "id": "olomouc-tourism-99ccae6c9623e0f8ac",
           "sourceId": "olomouc-tourism",
           "title": "Koncert Free Fallin",
@@ -6764,6 +6783,44 @@
           "addedAt": "2026-11-28T00:30:44+01:00"
         },
         {
+          "id": "olomouc-tourism-fdd32ae9f4c0880e33",
+          "sourceId": "olomouc-tourism",
+          "title": "Club Kid",
+          "date": "2027-01-08",
+          "time": "20:00",
+          "city": "Olomouc",
+          "venue": "Minikino Čekárna",
+          "country": "CZ",
+          "scope": "cz",
+          "type": "Kino",
+          "topics": [],
+          "url": "https://tourism.olomouc.eu/akce/club-kid-2/",
+          "description": "Newyorská queer party scéna nikdy nespí. Její bývalý král Peter se ovšem jednoho dne probudí do reality, na kterou ho rozhodně nikdo nepřipravil: zjistí,…",
+          "endTime": "22:00",
+          "organizerUrl": "https://cekarnaolomouc.cz/produkt/club-kid/",
+          "detailCheckedAt": "2026-12-24T02:10:00+01:00",
+          "addedAt": "2026-12-24T02:10:00+01:00"
+        },
+        {
+          "id": "olomouc-tourism-f2344398bbebf50d2c",
+          "sourceId": "olomouc-tourism",
+          "title": "Club Kid",
+          "date": "2027-01-08",
+          "time": "20:00",
+          "city": "Olomouc",
+          "venue": "Minikino Čekárna",
+          "country": "CZ",
+          "scope": "cz",
+          "type": "Kino",
+          "topics": [],
+          "url": "https://tourism.olomouc.eu/akce/club-kid-3/",
+          "description": "Newyorská queer party scéna nikdy nespí. Její bývalý král Peter se ovšem jednoho dne probudí do reality, na kterou ho rozhodně nikdo nepřipravil: zjistí,…",
+          "endTime": "22:00",
+          "organizerUrl": "https://cekarnaolomouc.cz/produkt/club-kid/",
+          "detailCheckedAt": "2026-12-24T02:10:00+01:00",
+          "addedAt": "2026-12-24T02:10:00+01:00"
+        },
+        {
           "id": "olomouc-tourism-7774ec5d2e51b3fd76",
           "sourceId": "olomouc-tourism",
           "title": "Máma a táta jsou boží",
@@ -6781,6 +6838,25 @@
           "detailCheckedAt": "2026-12-17T07:47:57+01:00",
           "endTime": "17:00",
           "addedAt": "2026-12-10T02:07:36+01:00"
+        },
+        {
+          "id": "olomouc-tourism-c0b0aba7c1ce3ed1e7",
+          "sourceId": "olomouc-tourism",
+          "title": "Andělské vejce",
+          "date": "2027-01-09",
+          "time": "17:00",
+          "city": "Olomouc",
+          "venue": "Minikino Čekárna",
+          "country": "CZ",
+          "scope": "cz",
+          "type": "Kino",
+          "topics": [],
+          "url": "https://tourism.olomouc.eu/akce/andelske-vejce-5/",
+          "description": "V zatopeném městě se mladá dívka stará o velké vejce, které pečlivě drží v náručí. Věří, že je to vejce anděla. Z podivného vozu…",
+          "endTime": "19:00",
+          "organizerUrl": "https://cekarnaolomouc.cz/produkt/andelske-vejce-4/",
+          "detailCheckedAt": "2026-12-24T02:10:00+01:00",
+          "addedAt": "2026-12-24T02:10:00+01:00"
         },
         {
           "id": "olomouc-tourism-cb787ec604232f70c0",
@@ -6840,6 +6916,25 @@
           "addedAt": "2026-11-28T00:30:44+01:00"
         },
         {
+          "id": "olomouc-tourism-7b9e3ed7710f8620b7",
+          "sourceId": "olomouc-tourism",
+          "title": "Electric Kiss",
+          "date": "2027-01-09",
+          "time": "20:00",
+          "city": "Olomouc",
+          "venue": "Minikino Čekárna",
+          "country": "CZ",
+          "scope": "cz",
+          "type": "Kino",
+          "topics": [],
+          "url": "https://tourism.olomouc.eu/akce/electric-kiss/",
+          "description": "Paříž, rok 1928. Mladý úspěšný malíř Antoine Balestro po smrti své ženy propadá naprosté beznaději a ztrácí schopnost tvořit nové obrazy. Tím přivádí k…",
+          "endTime": "22:00",
+          "organizerUrl": "https://cekarnaolomouc.cz/produkt/electric-kiss/",
+          "detailCheckedAt": "2026-12-24T02:10:00+01:00",
+          "addedAt": "2026-12-24T02:10:00+01:00"
+        },
+        {
           "id": "olomouc-tourism-a9e7568a42488c534f",
           "sourceId": "olomouc-tourism",
           "title": "Workshop argentinského tanga pro začátečníky",
@@ -6856,6 +6951,25 @@
           "detailCheckedAt": "2026-12-22T08:12:13+01:00",
           "endTime": "18:00",
           "addedAt": "2026-11-28T00:30:44+01:00"
+        },
+        {
+          "id": "olomouc-tourism-ff9134d9dd8cb07e2c",
+          "sourceId": "olomouc-tourism",
+          "title": "Dívka v oblacích",
+          "date": "2027-01-10",
+          "time": "15:00",
+          "city": "Olomouc",
+          "venue": "Minikino Čekárna",
+          "country": "CZ",
+          "scope": "cz",
+          "type": "Kino",
+          "topics": [],
+          "url": "https://tourism.olomouc.eu/akce/divka-v-oblacich-2/",
+          "description": "Luna je desetiletá dívka, která žije v Paříži se svým strýcem Jasonem a morčetem Airbagem. Miluje knižní ságu Strážci Země. Její autor Octavius bydlí…",
+          "endTime": "17:00",
+          "organizerUrl": "https://cekarnaolomouc.cz/produkt/divka-v-oblacich-2/",
+          "detailCheckedAt": "2026-12-24T02:10:00+01:00",
+          "addedAt": "2026-12-24T02:10:00+01:00"
         },
         {
           "id": "olomouc-tourism-ced8e69b5878a2fd4b",
@@ -6894,6 +7008,25 @@
           "detailCheckedAt": "2026-12-16T12:59:36+01:00",
           "endTime": "17:00",
           "addedAt": "2026-12-16T12:59:36+01:00"
+        },
+        {
+          "id": "olomouc-tourism-4fab77095b5ed46ebb",
+          "sourceId": "olomouc-tourism",
+          "title": "Kdyby se holubi proměnili ve zlato",
+          "date": "2027-01-10",
+          "time": "17:00",
+          "city": "Olomouc",
+          "venue": "Minikino Čekárna",
+          "country": "CZ",
+          "scope": "cz",
+          "type": "Kino",
+          "topics": [],
+          "url": "https://tourism.olomouc.eu/akce/kdyby-se-holubi-promenili-ve-zlato-8/",
+          "description": "Pět let zaznamenávala mladá režisérka Pepa Lubojacki emotivní příběhy vlastní rodiny. Proč závislost připravila jejího milovaného bratra a dva bratrance o vztahy, pocit bezpečí,…",
+          "endTime": "19:00",
+          "organizerUrl": "https://cekarnaolomouc.cz/produkt/kdyby-se-holubi-promenili-ve-zlato-6/",
+          "detailCheckedAt": "2026-12-24T02:10:00+01:00",
+          "addedAt": "2026-12-24T02:10:00+01:00"
         },
         {
           "id": "olomouc-tourism-9ce82e52ebfda11875",
@@ -7181,6 +7314,25 @@
           "addedAt": "2026-12-01T17:52:53+01:00"
         },
         {
+          "id": "olomouc-tourism-3f724ee66ac0b68243",
+          "sourceId": "olomouc-tourism",
+          "title": "Beckham (Studio DVA divadlo)",
+          "date": "2027-01-13",
+          "time": "20:00",
+          "city": "Olomouc",
+          "venue": "Minikino Čekárna",
+          "country": "CZ",
+          "scope": "cz",
+          "type": "Kino",
+          "topics": [],
+          "url": "https://tourism.olomouc.eu/akce/beckham-studio-dva-divadlo/",
+          "description": "Co se vlastně stalo mezi fotbalovou hvězdou Davidem Beckhamem a jeho sekretářkou Rebekou Loos na podzim roku 2004? Byl to jen nevinný flirt? Možná.…",
+          "endTime": "22:00",
+          "organizerUrl": "https://cekarnaolomouc.cz/produkt/beckham-studio-dva-divadlo/",
+          "detailCheckedAt": "2026-12-24T02:10:00+01:00",
+          "addedAt": "2026-12-24T02:10:00+01:00"
+        },
+        {
           "id": "olomouc-tourism-c8ad21b7902240955f",
           "sourceId": "olomouc-tourism",
           "title": "Komentovaná prohlídka: Posvátné umění v době komerce",
@@ -7219,6 +7371,25 @@
           "addedAt": "2026-12-16T12:59:36+01:00"
         },
         {
+          "id": "olomouc-tourism-e306e93c8025cf30e6",
+          "sourceId": "olomouc-tourism",
+          "title": "Valerie a týden divů",
+          "date": "2027-01-14",
+          "time": "19:00",
+          "city": "Olomouc",
+          "venue": "Minikino Čekárna",
+          "country": "CZ",
+          "scope": "cz",
+          "type": "Kino",
+          "topics": [],
+          "url": "https://tourism.olomouc.eu/akce/valerie-a-tyden-divu/",
+          "description": "Třináctiletá Valerie žije se svou přísnou babičkou ve starém domě. Napůl dětskýma a napůl už dospělýma očima pozoruje svět kolem sebe, setkává se s…",
+          "endTime": "21:00",
+          "organizerUrl": "https://cekarnaolomouc.cz/produkt/valerie-a-tyden-divu/",
+          "detailCheckedAt": "2026-12-24T02:10:00+01:00",
+          "addedAt": "2026-12-24T02:10:00+01:00"
+        },
+        {
           "id": "olomouc-tourism-30a5c6061d47aa760a",
           "sourceId": "olomouc-tourism",
           "title": "Policejní fyzické testy nanečisto",
@@ -7254,6 +7425,25 @@
           "detailCheckedAt": "2026-12-22T08:12:13+01:00",
           "endTime": "17:00",
           "addedAt": "2026-12-22T08:12:13+01:00"
+        },
+        {
+          "id": "olomouc-tourism-d5538de5da1825d793",
+          "sourceId": "olomouc-tourism",
+          "title": "Hořké svátky",
+          "date": "2027-01-15",
+          "time": "17:00",
+          "city": "Olomouc",
+          "venue": "Minikino Čekárna",
+          "country": "CZ",
+          "scope": "cz",
+          "type": "Kino",
+          "topics": [],
+          "url": "https://tourism.olomouc.eu/akce/horke-svatky-3/",
+          "description": "Okouzlující Elsa přijíždí v roce 2004 na slunné Lanzarote, aby utekla před životní krizí a hledala nový začátek. To je příběh, který píše stárnoucí…",
+          "endTime": "19:00",
+          "organizerUrl": "https://cekarnaolomouc.cz/produkt/horke-svatky-2/",
+          "detailCheckedAt": "2026-12-24T02:10:00+01:00",
+          "addedAt": "2026-12-24T02:10:00+01:00"
         },
         {
           "id": "olomouc-tourism-87cc2350d8407aea13",
@@ -7294,6 +7484,25 @@
           "addedAt": "2026-12-01T17:52:53+01:00"
         },
         {
+          "id": "olomouc-tourism-1cd773636ed71fca79",
+          "sourceId": "olomouc-tourism",
+          "title": "Vlci",
+          "date": "2027-01-15",
+          "time": "20:00",
+          "city": "Olomouc",
+          "venue": "Minikino Čekárna",
+          "country": "CZ",
+          "scope": "cz",
+          "type": "Kino",
+          "topics": [],
+          "url": "https://tourism.olomouc.eu/akce/vlci/",
+          "description": "Třiadvacetiletá Luana nachází únik ze svého monotónního života ve spolupráci s atmosférickou blackmetalovou kapelou svého bratrance a vydává se s nimi na turné. Život…",
+          "endTime": "22:00",
+          "organizerUrl": "https://cekarnaolomouc.cz/produkt/vlci/",
+          "detailCheckedAt": "2026-12-24T02:10:00+01:00",
+          "addedAt": "2026-12-24T02:10:00+01:00"
+        },
+        {
           "id": "olomouc-tourism-d5952d5e63e054d6af",
           "sourceId": "olomouc-tourism",
           "title": "O pračlovíčkovi",
@@ -7311,6 +7520,25 @@
           "detailCheckedAt": "2026-12-18T07:03:29+01:00",
           "endTime": "12:00",
           "addedAt": "2026-12-01T17:52:53+01:00"
+        },
+        {
+          "id": "olomouc-tourism-9384f5734e23cc0b67",
+          "sourceId": "olomouc-tourism",
+          "title": "Milovník, ne bojovník",
+          "date": "2027-01-16",
+          "time": "17:00",
+          "city": "Olomouc",
+          "venue": "Minikino Čekárna",
+          "country": "CZ",
+          "scope": "cz",
+          "type": "Kino",
+          "topics": [],
+          "url": "https://tourism.olomouc.eu/akce/milovnik-ne-bojovnik-2/",
+          "description": "Andrej má tajný plán. Nedělat blbosti, nikam nechodit, trávit čas s babičkou a hlavně – nelézt v opilosti na vysoké stromy, ze kterých pak…",
+          "endTime": "19:00",
+          "organizerUrl": "https://cekarnaolomouc.cz/produkt/milovnik-ne-bojovnik-2/",
+          "detailCheckedAt": "2026-12-24T02:10:00+01:00",
+          "addedAt": "2026-12-24T02:10:00+01:00"
         },
         {
           "id": "olomouc-tourism-132779b40e6ef69b09",
@@ -7351,6 +7579,25 @@
           "addedAt": "2026-12-01T17:52:53+01:00"
         },
         {
+          "id": "olomouc-tourism-2a2ba67e899894f155",
+          "sourceId": "olomouc-tourism",
+          "title": "Artificial",
+          "date": "2027-01-16",
+          "time": "20:00",
+          "city": "Olomouc",
+          "venue": "Minikino Čekárna",
+          "country": "CZ",
+          "scope": "cz",
+          "type": "Kino",
+          "topics": [],
+          "url": "https://tourism.olomouc.eu/akce/artificial/",
+          "description": "Chtějí změnit svět. Ideálně celý. A nejlépe podle sebe. Film Artificial nahlíží do zákulisí vzniku společnosti OpenAI a technologického závodu, v němž se pod…",
+          "endTime": "22:00",
+          "organizerUrl": "https://cekarnaolomouc.cz/produkt/artificial/",
+          "detailCheckedAt": "2026-12-24T02:10:00+01:00",
+          "addedAt": "2026-12-24T02:10:00+01:00"
+        },
+        {
           "id": "olomouc-tourism-82b176940f30d501f9",
           "sourceId": "olomouc-tourism",
           "title": "O popleteném kouzelníkovi",
@@ -7387,6 +7634,44 @@
           "detailCheckedAt": "2026-12-19T06:51:01+01:00",
           "endTime": "16:00",
           "addedAt": "2026-12-04T02:37:38+01:00"
+        },
+        {
+          "id": "olomouc-tourism-d52930414767aff80e",
+          "sourceId": "olomouc-tourism",
+          "title": "Špalíček",
+          "date": "2027-01-17",
+          "time": "15:00",
+          "city": "Olomouc",
+          "venue": "Minikino Čekárna",
+          "country": "CZ",
+          "scope": "cz",
+          "type": "Kino",
+          "topics": [],
+          "url": "https://tourism.olomouc.eu/akce/spalicek/",
+          "description": "První celovečerní loutkový film režiséra a animátora Jiřího Trnky, který se prosadil i jako malíř, grafik, ilustrátor, sochař a spisovatel. Snímek vytvořený pracnou ruční…",
+          "endTime": "17:00",
+          "organizerUrl": "https://cekarnaolomouc.cz/produkt/spalicek/",
+          "detailCheckedAt": "2026-12-24T02:10:00+01:00",
+          "addedAt": "2026-12-24T02:10:00+01:00"
+        },
+        {
+          "id": "olomouc-tourism-1f90b53fea74a40d2d",
+          "sourceId": "olomouc-tourism",
+          "title": "Wirbel",
+          "date": "2027-01-17",
+          "time": "17:00",
+          "city": "Olomouc",
+          "venue": "Minikino Čekárna",
+          "country": "CZ",
+          "scope": "cz",
+          "type": "Kino",
+          "topics": [],
+          "url": "https://tourism.olomouc.eu/akce/wirbel-4/",
+          "description": "Mezi poli ve zvlněné krajině Českého středohoří stojí rozpadající se dům. Jeho novým a jediným obyvatelem je Martin (David Švehlík), který odešel z města,…",
+          "endTime": "19:00",
+          "organizerUrl": "https://cekarnaolomouc.cz/produkt/wirbel-3/",
+          "detailCheckedAt": "2026-12-24T02:10:00+01:00",
+          "addedAt": "2026-12-24T02:10:00+01:00"
         },
         {
           "id": "olomouc-tourism-5a30382a7c379d6503",
@@ -7787,6 +8072,25 @@
           "addedAt": "2026-12-10T02:07:36+01:00"
         },
         {
+          "id": "olomouc-tourism-2bc910e7f8d4e2acec",
+          "sourceId": "olomouc-tourism",
+          "title": "Kdyby se holubi proměnili ve zlato",
+          "date": "2027-01-20",
+          "time": "20:00",
+          "city": "Olomouc",
+          "venue": "Minikino Čekárna",
+          "country": "CZ",
+          "scope": "cz",
+          "type": "Kino",
+          "topics": [],
+          "url": "https://tourism.olomouc.eu/akce/kdyby-se-holubi-promenili-ve-zlato-9/",
+          "description": "Pět let zaznamenávala mladá režisérka Pepa Lubojacki emotivní příběhy vlastní rodiny. Proč závislost připravila jejího milovaného bratra a dva bratrance o vztahy, pocit bezpečí,…",
+          "endTime": "22:00",
+          "organizerUrl": "https://cekarnaolomouc.cz/produkt/kdyby-se-holubi-promenili-ve-zlato-7/",
+          "detailCheckedAt": "2026-12-24T02:10:00+01:00",
+          "addedAt": "2026-12-24T02:10:00+01:00"
+        },
+        {
           "id": "olomouc-tourism-425ffb1ce9f9266657",
           "sourceId": "olomouc-tourism",
           "title": "3D tisk",
@@ -7901,6 +8205,25 @@
           "addedAt": "2026-12-02T23:16:28+01:00"
         },
         {
+          "id": "olomouc-tourism-256caabd447b251636",
+          "sourceId": "olomouc-tourism",
+          "title": "Domovina",
+          "date": "2027-01-21",
+          "time": "19:00",
+          "city": "Olomouc",
+          "venue": "Minikino Čekárna",
+          "country": "CZ",
+          "scope": "cz",
+          "type": "Kino",
+          "topics": [],
+          "url": "https://tourism.olomouc.eu/akce/domovina-2/",
+          "description": "Rok 1949, Německo je v troskách a Evropu protíná nová hranice. Z amerického exilu se vrací slavný spisovatel Thomas Mann (Hanns Zischler). Po svém…",
+          "endTime": "21:00",
+          "organizerUrl": "https://cekarnaolomouc.cz/produkt/domovina/",
+          "detailCheckedAt": "2026-12-24T02:10:00+01:00",
+          "addedAt": "2026-12-24T02:10:00+01:00"
+        },
+        {
           "id": "olomouc-tourism-3d1c1af5c1d3b6dd71",
           "sourceId": "olomouc-tourism",
           "title": "Komorní večer se Zbyňkem Müllerem",
@@ -7958,6 +8281,25 @@
           "addedAt": "2026-12-16T12:59:36+01:00"
         },
         {
+          "id": "olomouc-tourism-80cd28bcc2703732a0",
+          "sourceId": "olomouc-tourism",
+          "title": "Club Kid",
+          "date": "2027-01-22",
+          "time": "17:00",
+          "city": "Olomouc",
+          "venue": "Minikino Čekárna",
+          "country": "CZ",
+          "scope": "cz",
+          "type": "Kino",
+          "topics": [],
+          "url": "https://tourism.olomouc.eu/akce/club-kid-4/",
+          "description": "Newyorská queer party scéna nikdy nespí. Její bývalý král Peter se ovšem jednoho dne probudí do reality, na kterou ho rozhodně nikdo nepřipravil: zjistí,…",
+          "endTime": "19:00",
+          "organizerUrl": "https://cekarnaolomouc.cz/produkt/club-kid-2/",
+          "detailCheckedAt": "2026-12-24T02:10:00+01:00",
+          "addedAt": "2026-12-24T02:10:00+01:00"
+        },
+        {
           "id": "olomouc-tourism-3bbd2106730e7b3dbc",
           "sourceId": "olomouc-tourism",
           "title": "BLAHObytí",
@@ -7994,6 +8336,25 @@
           "detailCheckedAt": "2026-12-18T07:03:29+01:00",
           "endTime": "21:00",
           "addedAt": "2026-11-28T00:30:44+01:00"
+        },
+        {
+          "id": "olomouc-tourism-575f6d958e3f8756c6",
+          "sourceId": "olomouc-tourism",
+          "title": "Fjord",
+          "date": "2027-01-22",
+          "time": "20:00",
+          "city": "Olomouc",
+          "venue": "Minikino Čekárna",
+          "country": "CZ",
+          "scope": "cz",
+          "type": "Kino",
+          "topics": [],
+          "url": "https://tourism.olomouc.eu/akce/fjord-5/",
+          "description": "Mladá rumunsko-norská rodina Gheorgiových (Renate Reinsve a Sebastian Stan) se usadí v odlehlé vesnici u norských fjordů, kde hledá nový začátek. Vřelé přijetí ze…",
+          "endTime": "22:00",
+          "organizerUrl": "https://cekarnaolomouc.cz/produkt/fjord-4/",
+          "detailCheckedAt": "2026-12-24T02:10:00+01:00",
+          "addedAt": "2026-12-24T02:10:00+01:00"
         },
         {
           "id": "olomouc-tourism-afe89ebf7d651df1d4",
@@ -8071,6 +8432,25 @@
           "addedAt": "2026-12-10T02:07:36+01:00"
         },
         {
+          "id": "olomouc-tourism-6cc1060e249010fa13",
+          "sourceId": "olomouc-tourism",
+          "title": "Poslední kapsář v New Yorku",
+          "date": "2027-01-23",
+          "time": "17:00",
+          "city": "Olomouc",
+          "venue": "Minikino Čekárna",
+          "country": "CZ",
+          "scope": "cz",
+          "type": "Kino",
+          "topics": [],
+          "url": "https://tourism.olomouc.eu/akce/posledni-kapsar-v-new-yorku-3/",
+          "description": "Harry Lehman (John Turturro) je kapsář ze staré školy, který své řemeslo ovládá s mistrovskou precizností. Jenže New York se změnil a s ním…",
+          "endTime": "19:00",
+          "organizerUrl": "https://cekarnaolomouc.cz/produkt/posledni-kapsar-v-new-yorku-2/",
+          "detailCheckedAt": "2026-12-24T02:10:00+01:00",
+          "addedAt": "2026-12-24T02:10:00+01:00"
+        },
+        {
           "id": "olomouc-tourism-4f588d78c31d176eee",
           "sourceId": "olomouc-tourism",
           "title": "MUO gALA 90: OPEN ART PLES",
@@ -8107,6 +8487,25 @@
           "detailCheckedAt": "2026-12-18T07:03:29+01:00",
           "endTime": "21:00",
           "addedAt": "2026-11-28T00:30:44+01:00"
+        },
+        {
+          "id": "olomouc-tourism-a010166fc2bbf4309a",
+          "sourceId": "olomouc-tourism",
+          "title": "Napořád",
+          "date": "2027-01-23",
+          "time": "20:00",
+          "city": "Olomouc",
+          "venue": "Minikino Čekárna",
+          "country": "CZ",
+          "scope": "cz",
+          "type": "Kino",
+          "topics": [],
+          "url": "https://tourism.olomouc.eu/akce/naporad-3/",
+          "description": "Smutek je zvláštní droga. Dostává se pod kůži, přežívá v srdečních komorách, deformuje realitu. Jak se vyrovnat s náhlou smrtí mladé dívky a otázkami,…",
+          "endTime": "22:00",
+          "organizerUrl": "https://cekarnaolomouc.cz/produkt/naporad-2/",
+          "detailCheckedAt": "2026-12-24T02:10:00+01:00",
+          "addedAt": "2026-12-24T02:10:00+01:00"
         },
         {
           "id": "olomouc-tourism-d52a41c816c2919070",
@@ -8146,6 +8545,25 @@
           "addedAt": "2026-12-04T02:37:38+01:00"
         },
         {
+          "id": "olomouc-tourism-ba206fc2e5e62c9f5b",
+          "sourceId": "olomouc-tourism",
+          "title": "Máma medvědice",
+          "date": "2027-01-24",
+          "time": "15:00",
+          "city": "Olomouc",
+          "venue": "Minikino Čekárna",
+          "country": "CZ",
+          "scope": "cz",
+          "type": "Kino",
+          "topics": [],
+          "url": "https://tourism.olomouc.eu/akce/mama-medvedice/",
+          "description": "Norský filmař Asgeir Helgestad se rok co rok vrací do Arktidy sledovat život lední medvědice Frost, která přivádí na svět sedm mláďat, stará se…",
+          "endTime": "17:00",
+          "organizerUrl": "https://cekarnaolomouc.cz/produkt/mama-medvedice/",
+          "detailCheckedAt": "2026-12-24T02:10:00+01:00",
+          "addedAt": "2026-12-24T02:10:00+01:00"
+        },
+        {
           "id": "olomouc-tourism-bc728079443039c62c",
           "sourceId": "olomouc-tourism",
           "title": "Tři oříšky",
@@ -8181,6 +8599,25 @@
           "detailCheckedAt": "2026-12-19T06:51:01+01:00",
           "endTime": "19:00",
           "addedAt": "2026-12-19T06:51:01+01:00"
+        },
+        {
+          "id": "olomouc-tourism-9cc1a6ca4a0a681bcc",
+          "sourceId": "olomouc-tourism",
+          "title": "Veřejný prostor Františka Skály",
+          "date": "2027-01-24",
+          "time": "17:00",
+          "city": "Olomouc",
+          "venue": "Minikino Čekárna",
+          "country": "CZ",
+          "scope": "cz",
+          "type": "Kino",
+          "topics": [],
+          "url": "https://tourism.olomouc.eu/akce/verejny-prostor-frantiska-skaly-5/",
+          "description": "Na hravé cestě veřejným prostorem s jedním z nejvšestrannějších českých umělců Františkem Skálou je možné vidět svět jinak. S humorem, vážností i sebeironií nechává…",
+          "endTime": "19:00",
+          "organizerUrl": "https://cekarnaolomouc.cz/produkt/verejny-prostor-frantiska-skaly-3/",
+          "detailCheckedAt": "2026-12-24T02:10:00+01:00",
+          "addedAt": "2026-12-24T02:10:00+01:00"
         },
         {
           "id": "olomouc-tourism-4515a4503092acba40",
@@ -8448,6 +8885,25 @@
           "addedAt": "2026-11-29T02:03:27+01:00"
         },
         {
+          "id": "olomouc-tourism-631465704d153c01be",
+          "sourceId": "olomouc-tourism",
+          "title": "Milovaný",
+          "date": "2027-01-27",
+          "time": "20:00",
+          "city": "Olomouc",
+          "venue": "Minikino Čekárna",
+          "country": "CZ",
+          "scope": "cz",
+          "type": "Kino",
+          "topics": [],
+          "url": "https://tourism.olomouc.eu/akce/milovany-3/",
+          "description": "Charismatický režisér Esteban (Javier Bardem) je legendou, kterou proslavil úspěch jeho filmů, ale i démonická pověst plná pracovních a milostných výstřelků. Po letech se…",
+          "endTime": "22:00",
+          "organizerUrl": "https://cekarnaolomouc.cz/produkt/milovany-2/",
+          "detailCheckedAt": "2026-12-24T02:10:00+01:00",
+          "addedAt": "2026-12-24T02:10:00+01:00"
+        },
+        {
           "id": "olomouc-tourism-3cdfac2a016268ceaf",
           "sourceId": "olomouc-tourism",
           "title": "Komentovaná prohlídka: Propaganda",
@@ -8499,10 +8955,29 @@
           "topics": [],
           "url": "https://tourism.olomouc.eu/akce/kytarovy-koncert-v-cervenem-kostele/",
           "description": "Přijďte si užít výjimečnou atmosféru a poslechnout si, jak zní klasická kytara v jedinečné akustice Červeného kostela.",
-          "endTime": "20:00",
           "organizerUrl": "https://www.vkol.cz/udalosti-a-akce/kytarovy-koncert-v-cervenem-kostele",
           "detailCheckedAt": "2026-12-23T07:48:18+01:00",
+          "endTime": "20:00",
           "addedAt": "2026-12-23T07:48:18+01:00"
+        },
+        {
+          "id": "olomouc-tourism-bf03994bfd7f456121",
+          "sourceId": "olomouc-tourism",
+          "title": "Jaroslav Seifert v rytmu bezčasí",
+          "date": "2027-01-28",
+          "time": "19:00",
+          "city": "Olomouc",
+          "venue": "Minikino Čekárna",
+          "country": "CZ",
+          "scope": "cz",
+          "type": "Kino",
+          "topics": [],
+          "url": "https://tourism.olomouc.eu/akce/jaroslav-seifert-v-rytmu-bezcasi/",
+          "description": "Jediný Čech oceněný Nobelovou cenou za literaturu veřejnost a kritiku nefascinoval „jen“ svými verši. Díky svým společenským a politickým postojům se stal morální ikonou…",
+          "endTime": "21:00",
+          "organizerUrl": "https://cekarnaolomouc.cz/produkt/jaroslav-seifert-v-rytmu-bezcasi/",
+          "detailCheckedAt": "2026-12-24T02:10:00+01:00",
+          "addedAt": "2026-12-24T02:10:00+01:00"
         },
         {
           "id": "olomouc-tourism-91f1a9180eacef4fe4",
@@ -8580,6 +9055,25 @@
           "addedAt": "2026-12-22T08:12:13+01:00"
         },
         {
+          "id": "olomouc-tourism-5319296206344cdf83",
+          "sourceId": "olomouc-tourism",
+          "title": "Léčivé účinky sebeklamu",
+          "date": "2027-01-29",
+          "time": "17:00",
+          "city": "Olomouc",
+          "venue": "Minikino Čekárna",
+          "country": "CZ",
+          "scope": "cz",
+          "type": "Kino",
+          "topics": [],
+          "url": "https://tourism.olomouc.eu/akce/lecive-ucinky-sebeklamu-2/",
+          "description": "Láska je příčinou i důvodem, proč slavný spisovatel Abel Znorko, nositel mnoha cen za literaturu, žije daleko od lidí a civilizace. Aby lásce unikl,…",
+          "endTime": "19:00",
+          "organizerUrl": "https://cekarnaolomouc.cz/produkt/lecive-ucinky-sebeklamu-2/",
+          "detailCheckedAt": "2026-12-24T02:10:00+01:00",
+          "addedAt": "2026-12-24T02:10:00+01:00"
+        },
+        {
           "id": "olomouc-tourism-5d60633906845994d5",
           "sourceId": "olomouc-tourism",
           "title": "Propadleek",
@@ -8618,6 +9112,44 @@
           "addedAt": "2026-12-01T17:52:53+01:00"
         },
         {
+          "id": "olomouc-tourism-1337ddcad95f62d276",
+          "sourceId": "olomouc-tourism",
+          "title": "Cizinec",
+          "date": "2027-01-29",
+          "time": "20:00",
+          "city": "Olomouc",
+          "venue": "Minikino Čekárna",
+          "country": "CZ",
+          "scope": "cz",
+          "type": "Kino",
+          "topics": [],
+          "url": "https://tourism.olomouc.eu/akce/cizinec-6/",
+          "description": "Nic mě nepoutá ke společnosti, jejíž základní pravidla neuznávám. Na pohřbu své maminky neplakal, hned druhý den šel do kina. Pár dní poté Meursault…",
+          "endTime": "22:00",
+          "organizerUrl": "https://cekarnaolomouc.cz/produkt/cizinec-kopirovat/",
+          "detailCheckedAt": "2026-12-24T02:10:00+01:00",
+          "addedAt": "2026-12-24T02:10:00+01:00"
+        },
+        {
+          "id": "olomouc-tourism-0c5142f4664fcfc4b7",
+          "sourceId": "olomouc-tourism",
+          "title": "Cizinec",
+          "date": "2027-01-29",
+          "time": "20:00",
+          "city": "Olomouc",
+          "venue": "Minikino Čekárna",
+          "country": "CZ",
+          "scope": "cz",
+          "type": "Kino",
+          "topics": [],
+          "url": "https://tourism.olomouc.eu/akce/cizinec-7/",
+          "description": "Nic mě nepoutá ke společnosti, jejíž základní pravidla neuznávám. Na pohřbu své maminky neplakal, hned druhý den šel do kina. Pár dní poté Meursault…",
+          "endTime": "22:00",
+          "organizerUrl": "https://cekarnaolomouc.cz/produkt/cizinec-kopirovat/",
+          "detailCheckedAt": "2026-12-24T02:10:00+01:00",
+          "addedAt": "2026-12-24T02:10:00+01:00"
+        },
+        {
           "id": "olomouc-tourism-6c73565eeb94257767",
           "sourceId": "olomouc-tourism",
           "title": "Terezka a kouzelné autíčko",
@@ -8635,6 +9167,25 @@
           "detailCheckedAt": "2026-12-19T06:51:01+01:00",
           "endTime": "12:00",
           "addedAt": "2026-12-02T23:16:28+01:00"
+        },
+        {
+          "id": "olomouc-tourism-710d62e5474041ee7e",
+          "sourceId": "olomouc-tourism",
+          "title": "Árru",
+          "date": "2027-01-30",
+          "time": "17:00",
+          "city": "Olomouc",
+          "venue": "Minikino Čekárna",
+          "country": "CZ",
+          "scope": "cz",
+          "type": "Kino",
+          "topics": [],
+          "url": "https://tourism.olomouc.eu/akce/arru/",
+          "description": "V úchvatné krajině severního Norska, v srdci Sápmi, žije Maia, sámská pastevkyně sobů a svobodná matka. Bojuje za ochranu půdy svých předků a tradičního…",
+          "endTime": "19:00",
+          "organizerUrl": "https://cekarnaolomouc.cz/produkt/arru/",
+          "detailCheckedAt": "2026-12-24T02:10:00+01:00",
+          "addedAt": "2026-12-24T02:10:00+01:00"
         },
         {
           "id": "olomouc-tourism-c914daf6c57f74f888",
@@ -8656,6 +9207,25 @@
           "addedAt": "2026-12-02T23:16:28+01:00"
         },
         {
+          "id": "olomouc-tourism-5c45701258b68dd7ca",
+          "sourceId": "olomouc-tourism",
+          "title": "Nosferatu",
+          "date": "2027-01-30",
+          "time": "20:00",
+          "city": "Olomouc",
+          "venue": "Minikino Čekárna",
+          "country": "CZ",
+          "scope": "cz",
+          "type": "Kino",
+          "topics": [],
+          "url": "https://tourism.olomouc.eu/akce/nosferatu-5/",
+          "description": "Příběh Nosferatu, legendárního hororu filmu z rané éry kinematografie, vychází z Drákuly spisovatele Brama Stokera, když oproti předloze změnil jen pár detailů. Více než…",
+          "endTime": "22:00",
+          "organizerUrl": "https://cekarnaolomouc.cz/produkt/nosferatu/",
+          "detailCheckedAt": "2026-12-24T02:10:00+01:00",
+          "addedAt": "2026-12-24T02:10:00+01:00"
+        },
+        {
           "id": "olomouc-tourism-8b7dbceed5db9138f6",
           "sourceId": "olomouc-tourism",
           "title": "Beránci a čert z rokle",
@@ -8673,6 +9243,44 @@
           "detailCheckedAt": "2026-12-19T06:51:01+01:00",
           "endTime": "16:00",
           "addedAt": "2026-12-04T02:37:38+01:00"
+        },
+        {
+          "id": "olomouc-tourism-bd283afde093604312",
+          "sourceId": "olomouc-tourism",
+          "title": "Marcel, ulita s botami",
+          "date": "2027-01-31",
+          "time": "15:00",
+          "city": "Olomouc",
+          "venue": "Minikino Čekárna",
+          "country": "CZ",
+          "scope": "cz",
+          "type": "Kino",
+          "topics": [],
+          "url": "https://tourism.olomouc.eu/akce/marcel-ulita-s-botami/",
+          "description": "Maličký Marcel je drobná mušle. Žije sám se svojí babičkou ve velkém domě. Přistěhuje se k nim však amatérský dokumentarista Dean a začne o…",
+          "endTime": "17:00",
+          "organizerUrl": "https://cekarnaolomouc.cz/produkt/marcel-ulita-s-botami/",
+          "detailCheckedAt": "2026-12-24T02:10:00+01:00",
+          "addedAt": "2026-12-24T02:10:00+01:00"
+        },
+        {
+          "id": "olomouc-tourism-1998dd8d10495f456f",
+          "sourceId": "olomouc-tourism",
+          "title": "Maria Montessori",
+          "date": "2027-01-31",
+          "time": "17:00",
+          "city": "Olomouc",
+          "venue": "Minikino Čekárna",
+          "country": "CZ",
+          "scope": "cz",
+          "type": "Kino",
+          "topics": [],
+          "url": "https://tourism.olomouc.eu/akce/maria-montessori-5/",
+          "description": "1900, Paříž. Lili d´Alengy je obdivovanou kurtizánou, miláčkem pařížské smetánky. Každý muž touží po její pozornosti. Má ale tajemství, které by mohlo její postavení…",
+          "endTime": "19:00",
+          "organizerUrl": "https://cekarnaolomouc.cz/produkt/maria-montessori/",
+          "detailCheckedAt": "2026-12-24T02:10:00+01:00",
+          "addedAt": "2026-12-24T02:10:00+01:00"
         },
         {
           "id": "olomouc-tourism-38d68d488f561e830e",
@@ -8840,9 +9448,9 @@
           "topics": [],
           "url": "https://tourism.olomouc.eu/akce/viva-opera-eva-pieronova/",
           "description": "Operní a operetní skvosty v Olomouci Po roce se koncertní projekt VIVA OPERA! vrací do Olomouce – tentokrát s novým a ještě pestřejším repertoárem!…",
-          "endTime": "18:15",
           "organizerUrl": "https://evapieronova.sk/koncert-olomouc/",
           "detailCheckedAt": "2026-12-23T07:48:18+01:00",
+          "endTime": "18:15",
           "addedAt": "2026-12-23T07:48:18+01:00"
         },
         {
@@ -9541,9 +10149,9 @@
           "topics": [],
           "url": "https://tourism.olomouc.eu/akce/horory-z-manzelskych-loznic-55/",
           "description": "Čtyři humorné příběhy o manželských párech, do jejichž upadajícího intimního života přijde nečekaná záležitost – nová sexuální libůstka, nebo chcete-li, úchylka.",
-          "endTime": "21:00",
           "organizerUrl": "https://divadlotramtarie.cz/inscenace/horory-z-manzelskych-loznic/",
           "detailCheckedAt": "2026-12-23T07:48:18+01:00",
+          "endTime": "21:00",
           "addedAt": "2026-12-23T07:48:18+01:00"
         },
         {
@@ -9560,14 +10168,49 @@
           "topics": [],
           "url": "https://tourism.olomouc.eu/akce/ples-mezi-kvety-2027/",
           "description": "Jeden z nejoblíbenějších plesů olomoucké plesové sezony.",
-          "endTime": "23:59",
           "organizerUrl": "https://akce.flora-ol.cz/ples-mezi-kvety-2027",
           "detailCheckedAt": "2026-12-23T07:48:18+01:00",
+          "endTime": "23:59",
           "addedAt": "2026-12-23T07:48:18+01:00"
+        },
+        {
+          "id": "olomouc-tourism-87c71ac79989fd9249",
+          "sourceId": "olomouc-tourism",
+          "title": "Terezka a kouzelné autíčko",
+          "date": "2027-02-21",
+          "time": "10:00",
+          "city": "Olomouc",
+          "venue": "Divadlo Tramtarie",
+          "country": "CZ",
+          "scope": "cz",
+          "type": "Divadlo",
+          "topics": [],
+          "url": "https://tourism.olomouc.eu/akce/terezka-a-kouzelne-auticko-15/",
+          "description": "Terezce s Emou se stane ta nejlepší věc na světě. Najdou totiž kouzelné žluté autíčko, které se umí zvětšovat i samo jezdit…",
+          "endTime": "12:00",
+          "organizerUrl": "https://divadlotramtarie.cz/program/",
+          "detailCheckedAt": "2026-12-24T02:10:00+01:00",
+          "addedAt": "2026-12-24T02:10:00+01:00"
+        },
+        {
+          "id": "olomouc-tourism-4b60b340830ee3eb87",
+          "sourceId": "olomouc-tourism",
+          "title": "Vše o mužích",
+          "date": "2027-02-21",
+          "time": "17:00",
+          "city": "Olomouc",
+          "venue": "",
+          "country": "CZ",
+          "scope": "cz",
+          "type": "Divadlo",
+          "topics": [],
+          "url": "https://tourism.olomouc.eu/akce/vse-o-muzich-16/",
+          "description": "",
+          "addedAt": "2026-12-24T02:10:00+01:00"
         }
       ],
-      "lastSuccess": "2026-12-23T07:48:18+01:00",
-      "lastAttempt": "2026-12-23T07:48:18+01:00",
+      "lastSuccess": "2026-12-24T02:10:00+01:00",
+      "lastAttempt": "2026-12-24T02:10:00+01:00",
       "error": false
     }
   }

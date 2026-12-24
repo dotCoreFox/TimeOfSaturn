@@ -55,7 +55,8 @@
     "johann strauss gala": "Vydejte se s námi expresem směr Paříž, Vídeň a ještě kousek dál. Připomeneme si otce operetního žánru Jacquesa…",
     "netopýr": "Gabriel Eisenstein si má jít odsedět týdenní trest do vězení za znevážení soudu. Doma předstírá, že odchází do…",
     "krok za oponu: lazebník sevillský": "Pořad určený všem zvídavým lidem, malým i velkým, kteří se chtějí přiučit něčemu novému ze světa operního divadla.",
-    "lazebník sevillský": "Kdo by neznal Figara, holiče, co vám nejen obstará krásný účes, ale ochotně pomůže i v případě milostných…"
+    "lazebník sevillský": "Kdo by neznal Figara, holiče, co vám nejen obstará krásný účes, ale ochotně pomůže i v případě milostných…",
+    "kouzelný svět opery - program pro mateřské školy": "Děti se během hravého workshopu seznámí s pojmy opera a divadlo i s některými divadelními profesemi a vyzkoušejí…"
   },
   "events": [
     {
@@ -1302,7 +1303,7 @@
       "category": "Činohra",
       "url": "https://www.ndbrno.cz/program/sluha/",
       "cancelled": false,
-      "ticket": "",
+      "ticket": "4410419",
       "show": "sluha dvou pánů",
       "missing": false
     },
@@ -1315,7 +1316,7 @@
       "category": "Balet",
       "url": "https://www.ndbrno.cz/program/louskacek-18/",
       "cancelled": false,
-      "ticket": "",
+      "ticket": "4224920",
       "show": "louskáček",
       "missing": false
     },
@@ -1354,7 +1355,7 @@
       "category": "Balet",
       "url": "https://www.ndbrno.cz/program/louskacek-20/",
       "cancelled": false,
-      "ticket": "",
+      "ticket": "4224921",
       "show": "louskáček",
       "missing": false
     },
@@ -1409,9 +1410,45 @@
       "ticket": "4201442",
       "show": "lazebník sevillský",
       "missing": false
+    },
+    {
+      "id": "6d85d6253346a166eca8",
+      "date": "2027-01-06",
+      "time": "09:00",
+      "title": "Kouzelný svět opery - program pro mateřské školy",
+      "venue": "Janáčkovo divadlo",
+      "category": "Opera",
+      "url": "https://www.ndbrno.cz/program/kouzelny-svet-opery/",
+      "cancelled": false,
+      "ticket": "",
+      "show": "kouzelný svět opery - program pro mateřské školy",
+      "missing": false
+    },
+    {
+      "id": "e8b0c7a2ac690252d92c",
+      "date": "2027-01-06",
+      "time": "19:00",
+      "title": "Divoká kachna",
+      "venue": "Mahenovo divadlo",
+      "category": "Činohra",
+      "url": "https://www.ndbrno.cz/program/divoka-kachna-3/",
+      "cancelled": false,
+      "ticket": "4707041",
+      "show": "divoká kachna",
+      "missing": false
     }
   ],
   "feed": [
+    {
+      "kind": "new",
+      "event": "e8b0c7a2ac690252d92c",
+      "at": "2026-12-24T02:09:02+01:00"
+    },
+    {
+      "kind": "new",
+      "event": "6d85d6253346a166eca8",
+      "at": "2026-12-24T02:09:02+01:00"
+    },
     {
       "kind": "new",
       "event": "75daf03f7ee5dac30ff8",
@@ -1946,9 +1983,9 @@
       "at": "2026-11-27T19:04:02+01:00"
     }
   ],
-  "lastSuccess": "2026-12-23T07:47:20+01:00",
-  "lastAttempt": "2026-12-23T07:47:20+01:00",
+  "lastSuccess": "2026-12-24T02:09:02+01:00",
+  "lastAttempt": "2026-12-24T02:09:02+01:00",
   "error": false,
-  "fromDate": "2026-12-23",
-  "throughDate": "2027-01-05"
+  "fromDate": "2026-12-24",
+  "throughDate": "2027-01-06"
 }
