@@ -5205,6 +5205,97 @@
       "admission": "Vstupenky v online předprodeji. Raut je dostupný jen s příslušnou vstupenkou.",
       "detailText": "Program zahrnuje také sklepní diskotéku s DJ Jarim Kurimem, tematické sklepení s Váhou mrtvých a fotokoutek.",
       "addedAt": "2026-12-21T02:15:26+01:00"
+    },
+    {
+      "id": "folklor-cesko-noc-na-ostrove-kultury-2027-02-05",
+      "sourceId": "folklor-cesko",
+      "title": "Noc na Ostrově kultury 2027",
+      "date": "2027-02-05",
+      "time": "16:00",
+      "city": "České Budějovice",
+      "venue": "Kulturní čtvrť v centru, festivalové centrum před KD Slavie",
+      "country": "CZ",
+      "scope": "cz",
+      "type": "Světlo a folklor",
+      "topics": [
+        "svetlo",
+        "vystavy",
+        "debaty"
+      ],
+      "description": "Dvanáct kulturních institucí otevírá večerní program. V Galerii Rabenštejnská se návštěvníci zapojí do světelné instalace, v Domě umění se otevře výstava a na Malé scéně DK Metropol proběhne rozhovor s Petrem Schelem.",
+      "url": "https://www.ostrovkultury.eu/",
+      "price": "Zdarma",
+      "admission": "Na vybrané části programu je nutná rezervace. Festival pokračuje do 02:00.",
+      "addedAt": "2026-12-24T02:08:39+01:00"
+    },
+    {
+      "id": "zeme-keltu-carobeltine-2027-05-01",
+      "sourceId": "zeme-keltu",
+      "title": "ČaroBeltine 2027",
+      "date": "2027-05-01",
+      "time": "10:00",
+      "city": "Nasavrky",
+      "venue": "Keltský skanzen Země Keltů",
+      "country": "CZ",
+      "scope": "cz",
+      "type": "Pohanství a rituály",
+      "topics": [
+        "ritualy",
+        "hudba"
+      ],
+      "description": "V keltském skanzenu zahrají Skřivan, Druga a italská skupina Uttern. Součástí oslavy je průvod s loučemi a zájemci si mohou zvlášť rezervovat svatební obřad na zkoušku.",
+      "url": "https://www.smsticket.cz/vstupenky/80859-carobeltine-2027-zeme-keltu-nasavrky-skrivan-uttern-druga",
+      "price": "550 Kč základní celodenní, 400 Kč pouze večerní koncert",
+      "admission": "Celodenní vstupenka zahrnuje denní program v oppidu. Pro večerní koncert je v prodeji i samostatná vstupenka. Na průvod lze koupit louč od pořadatele. Vlastní louče se nesmějí vnášet.",
+      "detailText": "Svatební obřad na zkoušku stojí 500 Kč za dvojici. Děti do 5 let včetně mají vstup zdarma.",
+      "addedAt": "2026-12-24T02:08:39+01:00"
+    },
+    {
+      "id": "folklor-polsko-festival-numinosum-2027-06-17",
+      "sourceId": "folklor-polsko",
+      "title": "Festival Numinosum",
+      "date": "2027-06-17",
+      "time": "",
+      "city": "Liw",
+      "venue": "Zamek w Liwie",
+      "country": "PL",
+      "scope": "near",
+      "type": "Světlo a folklor",
+      "topics": [
+        "hudba",
+        "kurzy",
+        "prakticke"
+      ],
+      "description": "Čtyřdenní festival bal folku propojí koncerty, taneční dílny a společný zpěv. Edice k Noci Kupaly zve také k tanci v řece a hledání květu kapradí.",
+      "url": "https://festival.numinosum.pl/",
+      "endDate": "2027-06-20",
+      "price": "Předprodej 299 PLN, varianta s tábořištěm 359 PLN",
+      "admission": "Celofestivalová vstupenka je v předprodeji pořadatele a zahrnuje koncerty, dílny i doprovodné akce.",
+      "addedAt": "2026-12-24T02:08:39+01:00"
+    },
+    {
+      "id": "zeme-keltu-sabat-fest-2027-08-20",
+      "sourceId": "zeme-keltu",
+      "title": "Sabat Fest 2027",
+      "date": "2027-08-20",
+      "time": "10:00",
+      "city": "Nasavrky",
+      "venue": "Keltský skanzen Země Keltů",
+      "country": "CZ",
+      "scope": "cz",
+      "type": "Pohanství a rituály",
+      "topics": [
+        "ritualy",
+        "hudba",
+        "prakticke"
+      ],
+      "description": "Dva dny v keltském hradišti nabídnou koncerty českých i zahraničních kapel, ohňové show a večerní čarodějné tance se sabatovým obřadem na pódiu i v prostoru pod ním.",
+      "url": "https://www.smsticket.cz/vstupenky/79523-sabat-fest-2027-zeme-keltu-nasavrky",
+      "endDate": "2027-08-21",
+      "price": "1 290 Kč celý festival, 790 Kč pátek, 990 Kč sobota",
+      "admission": "V předprodeji jsou jednodenní i dvoudenní vstupenky. Děti do 10 let včetně mají vstup zdarma, mládež 11–17 let a držitelé ZTP a ZTP/P mají slevu.",
+      "detailText": "Pořadatel chystá přednášky, dílny, jarmark po oba dny a komentované prohlídky hradiště v ceně vstupenky.",
+      "addedAt": "2026-12-24T02:08:39+01:00"
     }
   ],
   "failures": [
