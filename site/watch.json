@@ -2607,8 +2607,8 @@
           "addedAt": "2026-12-24T02:15:07+01:00"
         }
       ],
-      "lastSuccess": "2026-12-24T02:15:07+01:00",
-      "lastAttempt": "2026-12-24T02:15:07+01:00",
+      "lastSuccess": "2026-12-24T07:55:33+01:00",
+      "lastAttempt": "2026-12-24T07:55:33+01:00",
       "error": false
     },
     "jic": {
@@ -2722,8 +2722,8 @@
           "addedAt": "2026-12-21T02:11:01+01:00"
         }
       ],
-      "lastSuccess": "2026-12-24T02:15:07+01:00",
-      "lastAttempt": "2026-12-24T02:15:07+01:00",
+      "lastSuccess": "2026-12-24T07:55:33+01:00",
+      "lastAttempt": "2026-12-24T07:55:33+01:00",
       "error": false
     },
     "kumst": {
@@ -2783,8 +2783,8 @@
           "addedAt": "2026-12-01T17:52:53+01:00"
         }
       ],
-      "lastSuccess": "2026-12-24T02:15:07+01:00",
-      "lastAttempt": "2026-12-24T02:15:07+01:00",
+      "lastSuccess": "2026-12-24T07:55:33+01:00",
+      "lastAttempt": "2026-12-24T07:55:33+01:00",
       "error": false
     },
     "nicom": {
@@ -2910,8 +2910,8 @@
           "addedAt": "2026-12-04T02:37:38+01:00"
         }
       ],
-      "lastSuccess": "2026-12-24T02:15:07+01:00",
-      "lastAttempt": "2026-12-24T02:15:07+01:00",
+      "lastSuccess": "2026-12-24T07:55:33+01:00",
+      "lastAttempt": "2026-12-24T07:55:33+01:00",
       "error": false
     },
     "sono": {
@@ -3753,14 +3753,14 @@
           "addedAt": "2026-12-15T20:56:10+01:00"
         }
       ],
-      "lastSuccess": "2026-12-24T02:15:07+01:00",
-      "lastAttempt": "2026-12-24T02:15:07+01:00",
+      "lastSuccess": "2026-12-24T07:55:33+01:00",
+      "lastAttempt": "2026-12-24T07:55:33+01:00",
       "error": false
     },
     "light-move": {
       "events": [],
-      "lastSuccess": "2026-12-24T02:15:07+01:00",
-      "lastAttempt": "2026-12-24T02:15:07+01:00",
+      "lastSuccess": "2026-12-24T07:55:33+01:00",
+      "lastAttempt": "2026-12-24T07:55:33+01:00",
       "error": false
     },
     "torchlight": {
@@ -3784,8 +3784,8 @@
           "addedAt": "2026-11-27T22:31:59+01:00"
         }
       ],
-      "lastSuccess": "2026-12-24T02:15:07+01:00",
-      "lastAttempt": "2026-12-24T02:15:07+01:00",
+      "lastSuccess": "2026-12-24T07:55:33+01:00",
+      "lastAttempt": "2026-12-24T07:55:33+01:00",
       "error": false
     },
     "up-helly-aa": {
@@ -3809,8 +3809,8 @@
           "addedAt": "2026-11-27T22:31:59+01:00"
         }
       ],
-      "lastSuccess": "2026-12-24T02:15:07+01:00",
-      "lastAttempt": "2026-12-24T02:15:07+01:00",
+      "lastSuccess": "2026-12-24T07:55:33+01:00",
+      "lastAttempt": "2026-12-24T07:55:33+01:00",
       "error": false
     },
     "amsterdam-light": {
@@ -3835,8 +3835,8 @@
           "addedAt": "2026-11-27T22:31:59+01:00"
         }
       ],
-      "lastSuccess": "2026-12-24T02:15:07+01:00",
-      "lastAttempt": "2026-12-24T02:15:07+01:00",
+      "lastSuccess": "2026-12-24T07:55:33+01:00",
+      "lastAttempt": "2026-12-24T07:55:33+01:00",
       "error": false
     },
     "fablab": {
@@ -4119,8 +4119,8 @@
           "addedAt": "2026-12-13T02:02:57+01:00"
         }
       ],
-      "lastSuccess": "2026-12-24T02:15:07+01:00",
-      "lastAttempt": "2026-12-24T02:15:07+01:00",
+      "lastSuccess": "2026-12-24T07:55:33+01:00",
+      "lastAttempt": "2026-12-24T07:55:33+01:00",
       "error": false
     },
     "gopas": {
@@ -4186,14 +4186,14 @@
           "addedAt": "2026-11-27T23:12:20+01:00"
         }
       ],
-      "lastSuccess": "2026-12-24T02:15:07+01:00",
-      "lastAttempt": "2026-12-24T02:15:07+01:00",
+      "lastSuccess": "2026-12-24T07:55:33+01:00",
+      "lastAttempt": "2026-12-24T07:55:33+01:00",
       "error": false
     },
     "wianki": {
       "events": [],
-      "lastSuccess": "2026-12-24T02:15:07+01:00",
-      "lastAttempt": "2026-12-24T02:15:07+01:00",
+      "lastSuccess": "2026-12-24T07:55:33+01:00",
+      "lastAttempt": "2026-12-24T07:55:33+01:00",
       "error": false
     },
     "pisklata": {
@@ -4218,8 +4218,8 @@
           "addedAt": "2026-12-08T12:30:27+01:00"
         }
       ],
-      "lastSuccess": "2026-12-24T02:15:07+01:00",
-      "lastAttempt": "2026-12-24T02:15:07+01:00",
+      "lastSuccess": "2026-12-24T07:55:33+01:00",
+      "lastAttempt": "2026-12-24T07:55:33+01:00",
       "error": false
     },
     "bad-reputation": {
@@ -4768,8 +4768,8 @@
           "addedAt": "2026-11-27T23:12:20+01:00"
         }
       ],
-      "lastSuccess": "2026-12-24T02:15:07+01:00",
-      "lastAttempt": "2026-12-24T02:15:07+01:00",
+      "lastSuccess": "2026-12-24T07:55:33+01:00",
+      "lastAttempt": "2026-12-24T07:55:33+01:00",
       "error": false
     },
     "predator": {
@@ -4865,8 +4865,8 @@
           "addedAt": "2026-11-27T23:12:20+01:00"
         }
       ],
-      "lastSuccess": "2026-12-24T02:15:07+01:00",
-      "lastAttempt": "2026-12-24T02:15:07+01:00",
+      "lastSuccess": "2026-12-24T07:55:33+01:00",
+      "lastAttempt": "2026-12-24T07:55:33+01:00",
       "error": false
     },
     "spartan-cz": {
@@ -4926,8 +4926,8 @@
           "addedAt": "2026-12-15T20:56:10+01:00"
         }
       ],
-      "lastSuccess": "2026-12-24T02:15:07+01:00",
-      "lastAttempt": "2026-12-24T02:15:07+01:00",
+      "lastSuccess": "2026-12-24T07:55:33+01:00",
+      "lastAttempt": "2026-12-24T07:55:33+01:00",
       "error": false
     },
     "spartan-sk": {
@@ -5025,8 +5025,8 @@
           "addedAt": "2026-11-27T23:12:23+01:00"
         }
       ],
-      "lastSuccess": "2026-12-24T02:15:07+01:00",
-      "lastAttempt": "2026-12-24T02:15:07+01:00",
+      "lastSuccess": "2026-12-24T07:55:33+01:00",
+      "lastAttempt": "2026-12-24T07:55:33+01:00",
       "error": false
     },
     "naucmese": {
@@ -5431,8 +5431,8 @@
           "addedAt": "2026-12-23T07:48:18+01:00"
         }
       ],
-      "lastSuccess": "2026-12-24T02:15:07+01:00",
-      "lastAttempt": "2026-12-24T02:15:07+01:00",
+      "lastSuccess": "2026-12-24T07:55:33+01:00",
+      "lastAttempt": "2026-12-24T07:55:33+01:00",
       "error": false
     },
     "olomouc-tourism": {
@@ -6400,7 +6400,7 @@
           "url": "https://tourism.olomouc.eu/akce/budapest-1957-3/",
           "description": "Rok po brutálně potlačeném povstání proti komunistickému režimu se svět mladého židovského chlapce Andora obrací vzhůru nohama. Zatímco se ubité Maďarsko připravuje na okázalé…",
           "organizerUrl": "https://cekarnaolomouc.cz/produkt/budapest-1957-2/",
-          "detailCheckedAt": "2026-12-17T07:47:57+01:00",
+          "detailCheckedAt": "2026-12-24T07:55:33+01:00",
           "endTime": "22:00",
           "addedAt": "2026-12-01T17:52:53+01:00"
         },
@@ -6457,7 +6457,7 @@
           "url": "https://tourism.olomouc.eu/akce/melancholia-2/",
           "description": "Druhý díl „trilogie deprese“ o dvou sestrách (Kirsten Dunst a Charlotte Gainsbourg), z nichž ta mladší se právě vdává na starobylém venkovském sídle. Sváteční…",
           "organizerUrl": "https://cekarnaolomouc.cz/produkt/melancholia-2/",
-          "detailCheckedAt": "2026-12-17T07:47:57+01:00",
+          "detailCheckedAt": "2026-12-24T07:55:33+01:00",
           "endTime": "22:00",
           "addedAt": "2026-12-01T17:52:53+01:00"
         },
@@ -6647,7 +6647,7 @@
           "url": "https://tourism.olomouc.eu/akce/vyvoleny-2/",
           "description": "Gregorius, vyvržený. Jako dítěte se ho rodiče museli zříct, protože byl plodem hříšné lásky bratra a sestry, a jako jinoch žil nepochopen v rybářské…",
           "organizerUrl": "https://telegraph.cz/kino-vyvoleny",
-          "detailCheckedAt": "2026-12-17T07:47:57+01:00",
+          "detailCheckedAt": "2026-12-24T07:55:33+01:00",
           "endTime": "18:40",
           "addedAt": "2026-12-10T02:07:36+01:00"
         },
@@ -6666,7 +6666,7 @@
           "url": "https://tourism.olomouc.eu/akce/posledni-kapsar-v-new-yorku/",
           "description": "Harry Lehman se živí jako kapsář už od osmdesátých let. Jenže New York se změnil. Peněženky plné bankovek nahradily platební karty, lidé koukají do…",
           "organizerUrl": "https://telegraph.cz/kino-posledni-kapsar-v-new-yorku",
-          "detailCheckedAt": "2026-12-17T07:47:57+01:00",
+          "detailCheckedAt": "2026-12-24T07:55:33+01:00",
           "endTime": "22:00",
           "addedAt": "2026-12-10T02:07:36+01:00"
         },
@@ -6875,7 +6875,7 @@
           "url": "https://tourism.olomouc.eu/akce/osklivec-21/",
           "description": "Příběh muže, který se jednoho dne v práci dozví, že není dostatečně pohledný na to, aby mohl prezentovat nejnovější výrobek…",
           "organizerUrl": "https://divadlotramtarie.cz/inscenace/osklivec/",
-          "detailCheckedAt": "2026-12-17T07:47:57+01:00",
+          "detailCheckedAt": "2026-12-24T07:55:33+01:00",
           "endTime": "21:00",
           "addedAt": "2026-11-28T00:30:44+01:00"
         },
@@ -6951,7 +6951,7 @@
           "url": "https://tourism.olomouc.eu/akce/pani-bovaryova-24/",
           "description": "Divadelní adaptace slavného románu Gustava Flauberta. Strhující. Fascinující. Tragický – a ve své době skandální – příběh Emy Bovaryové.",
           "organizerUrl": "https://divadlotramtarie.cz/inscenace/pani-bovaryova/",
-          "detailCheckedAt": "2026-12-17T07:47:57+01:00",
+          "detailCheckedAt": "2026-12-24T07:55:33+01:00",
           "endTime": "21:00",
           "addedAt": "2026-11-28T00:30:44+01:00"
         },
@@ -7008,7 +7008,7 @@
           "url": "https://tourism.olomouc.eu/akce/mama-a-tata-jsou-bozi/",
           "description": "Rodina Novotných žije docela obyčejný život. Máma zvládá práci i domácnost, táta by měl nejradši klid a děti Simona s Petrem řeší školu, kamarády…",
           "organizerUrl": "https://telegraph.cz/tecko-mama-tata-jsou-bozi",
-          "detailCheckedAt": "2026-12-17T07:47:57+01:00",
+          "detailCheckedAt": "2026-12-24T07:55:33+01:00",
           "endTime": "17:00",
           "addedAt": "2026-12-10T02:07:36+01:00"
         },
@@ -7084,7 +7084,7 @@
           "url": "https://tourism.olomouc.eu/akce/carodejky-z-lipniku-11/",
           "description": "Tři kamarádky si jednoho večera u vína vysní dokonalého muže. Hned druhý den přijede do Lipníku záhadný cizinec, který jako by splňoval všechna jejich…",
           "organizerUrl": "https://divadlotramtarie.cz/inscenace/carodejky-z-lipniku/",
-          "detailCheckedAt": "2026-12-17T07:47:57+01:00",
+          "detailCheckedAt": "2026-12-24T07:55:33+01:00",
           "endTime": "21:00",
           "addedAt": "2026-11-28T00:30:44+01:00"
         },
@@ -7159,7 +7159,7 @@
           "url": "https://tourism.olomouc.eu/akce/pejsek-a-kocicka-o-vanocich-4/",
           "description": "Vzpomínka za loňskými Vánocemi pro ty, kdo nestihli pohádku o Vánocích. Podíváme se, jak oblíbení hrdinové pejsek a kočička pekli cukroví, potkali Mikuláše s…",
           "organizerUrl": "https://kasparkovarise.webnode.cz",
-          "detailCheckedAt": "2026-12-17T07:47:57+01:00",
+          "detailCheckedAt": "2026-12-24T07:55:33+01:00",
           "endTime": "16:00",
           "addedAt": "2026-11-28T00:30:44+01:00"
         },
@@ -7178,7 +7178,7 @@
           "url": "https://tourism.olomouc.eu/akce/ufftenzivot-tata-uz-nemuze/",
           "description": "POHÁDKA PRO DĚTI OD 4 LET A JEJICH RODIČE",
           "organizerUrl": "https://muo.cz/program/ufftenzivot-tata-uz-nemuze/",
-          "detailCheckedAt": "2026-12-16T12:59:36+01:00",
+          "detailCheckedAt": "2026-12-24T07:55:33+01:00",
           "endTime": "17:00",
           "addedAt": "2026-12-16T12:59:36+01:00"
         },
@@ -7216,7 +7216,7 @@
           "url": "https://tourism.olomouc.eu/akce/carodejky-z-lipniku-12/",
           "description": "Tři kamarádky si jednoho večera u vína vysní dokonalého muže. Hned druhý den přijede do Lipníku záhadný cizinec, který jako by splňoval všechna jejich…",
           "organizerUrl": "https://divadlotramtarie.cz/inscenace/carodejky-z-lipniku/",
-          "detailCheckedAt": "2026-12-17T07:47:57+01:00",
+          "detailCheckedAt": "2026-12-24T07:55:33+01:00",
           "endTime": "21:00",
           "addedAt": "2026-11-28T00:30:44+01:00"
         },
@@ -7235,7 +7235,7 @@
           "url": "https://tourism.olomouc.eu/akce/club-kid/",
           "description": "Život Petera (Jordan Firstman), chaotického newyorského promotéra undergroundových večírků, se točí výhradně kolem drog, sexu a nespoutaného nočního života. Společně se svou…",
           "organizerUrl": "https://telegraph.cz/kino-club-kid",
-          "detailCheckedAt": "2026-12-17T07:47:57+01:00",
+          "detailCheckedAt": "2026-12-24T07:55:33+01:00",
           "endTime": "18:40",
           "addedAt": "2026-12-10T02:07:36+01:00"
         },
@@ -7254,7 +7254,7 @@
           "url": "https://tourism.olomouc.eu/akce/matky-na-tripu-55/",
           "description": "Tři kamarádky jsou unaveny z koloběhu mateřských povinností, a tak se rozhodnou zanechat své muže osudu a vyrazit na týdenní turistický výlet.",
           "organizerUrl": "https://divadlotramtarie.cz/inscenace/matky-na-tripu/",
-          "detailCheckedAt": "2026-12-17T07:47:57+01:00",
+          "detailCheckedAt": "2026-12-24T07:55:33+01:00",
           "endTime": "21:00",
           "addedAt": "2026-12-01T17:52:53+01:00"
         },
@@ -7273,7 +7273,7 @@
           "url": "https://tourism.olomouc.eu/akce/anishort-nejlepsi-kratke-animaky-12th-edition/",
           "description": "Nová edice, nový výběr filmů. Rozmanité žánry, témata i techniky. Krátké animované snímky oceněné na mezinárodních festivalech. Výběr 16 nejlepších z 10 zemí! Mezinárodní…",
           "organizerUrl": "https://telegraph.cz/kino-anishort-nejlepsi-kratke-animaky-12th-edition",
-          "detailCheckedAt": "2026-12-17T07:47:57+01:00",
+          "detailCheckedAt": "2026-12-24T07:55:33+01:00",
           "endTime": "21:40",
           "addedAt": "2026-12-10T02:07:36+01:00"
         },
@@ -7349,7 +7349,7 @@
           "url": "https://tourism.olomouc.eu/akce/bacha-holub-5/",
           "description": "Co mají společného holubi a lidé? Třeba to, že si občas navzájem překážejí.",
           "organizerUrl": "https://divadlo.nacucky.cz/bacha-holub",
-          "detailCheckedAt": "2026-12-17T07:47:57+01:00",
+          "detailCheckedAt": "2026-12-24T07:55:33+01:00",
           "endTime": "20:30",
           "addedAt": "2026-12-02T23:16:28+01:00"
         },
@@ -7917,7 +7917,7 @@
           "url": "https://tourism.olomouc.eu/akce/kino-scandi-christiania/",
           "description": "Jeden z nejikoničtějších sociálních experimentů v Dánsku začal roku 1971, kdy se stovky mladých lidí nastěhovaly do opuštěné vojenské základny v Kodani a vytvořily…",
           "organizerUrl": "https://telegraph.cz/kino-scandi-christiania",
-          "detailCheckedAt": "2026-12-17T07:47:57+01:00",
+          "detailCheckedAt": "2026-12-24T07:55:33+01:00",
           "endTime": "18:40",
           "addedAt": "2026-12-10T02:07:36+01:00"
         },
@@ -7936,7 +7936,7 @@
           "url": "https://tourism.olomouc.eu/akce/kino-scandi-dance-club/",
           "description": "Johannes, nekonvenční student psychologie, ztrácí iluze o psychiatrické klinice, kde se zdá, že diagnózy a léky jsou důležitější než samotní lidé. Společně s charismatickou…",
           "organizerUrl": "https://telegraph.cz/kino-scandi-dance-club",
-          "detailCheckedAt": "2026-12-17T07:47:57+01:00",
+          "detailCheckedAt": "2026-12-24T07:55:33+01:00",
           "endTime": "22:00",
           "addedAt": "2026-12-10T02:07:36+01:00"
         },
@@ -8012,7 +8012,7 @@
           "url": "https://tourism.olomouc.eu/akce/kino-scandi-boj-za-gronsko/",
           "description": "Jedinečný pohled do bouřlivé debaty o nezávislosti, jazyce a identitě, která probíhá v současném Grónsku. Mělo by se stát samostatným státem, nebo naopak posílit…",
           "organizerUrl": "https://telegraph.cz/kino-scandi-boj-za-gronsko",
-          "detailCheckedAt": "2026-12-17T07:47:57+01:00",
+          "detailCheckedAt": "2026-12-24T07:55:33+01:00",
           "endTime": "18:40",
           "addedAt": "2026-12-10T02:07:36+01:00"
         },
@@ -8050,7 +8050,7 @@
           "url": "https://tourism.olomouc.eu/akce/picasso-rebel-v-parizi/",
           "description": "Dokumentární | Itálie | 2023 | 92 min. | režie: Simona Risi",
           "organizerUrl": "https://muo.cz/program/picasso-rebel-v-parizi/",
-          "detailCheckedAt": "2026-12-16T12:59:36+01:00",
+          "detailCheckedAt": "2026-12-24T07:55:33+01:00",
           "endTime": "19:30",
           "addedAt": "2026-12-16T12:59:36+01:00"
         },
@@ -8107,7 +8107,7 @@
           "url": "https://tourism.olomouc.eu/akce/kino-scandi-krehka-laska/",
           "description": "Ve svých pětadvaceti letech si Emilý užívá nekonvenční život v Reykjavíku. Je bisexuální, nezávislá a nerada se nechává svazovat závazky a pracuje v obchodě…",
           "organizerUrl": "https://telegraph.cz/kino-scandi-krehka-laska",
-          "detailCheckedAt": "2026-12-17T07:47:57+01:00",
+          "detailCheckedAt": "2026-12-24T07:55:33+01:00",
           "endTime": "21:30",
           "addedAt": "2026-12-10T02:07:36+01:00"
         },
@@ -8126,7 +8126,7 @@
           "url": "https://tourism.olomouc.eu/akce/cizinec-4/",
           "description": "Drama / krimi | Francie | 2025 | 120 min. | režie: François Ozon | hrají: Benjamin Voisin, Rebecca Marder, Pierre Lottin, Denis Lavant,…",
           "organizerUrl": "https://muo.cz/program/cizinec/",
-          "detailCheckedAt": "2026-12-16T12:59:36+01:00",
+          "detailCheckedAt": "2026-12-24T07:55:33+01:00",
           "endTime": "22:00",
           "addedAt": "2026-12-16T12:59:36+01:00"
         },
@@ -8164,7 +8164,7 @@
           "url": "https://tourism.olomouc.eu/akce/kino-scandi-arru/",
           "description": "Příběh sleduje sámskou chovatelku sobů Maiu, která v oblasti Sápmi svádí nelehký boj proti plánované těžbě mědi, jež bezprostředně ohrožuje její domov, přírodu i…",
           "organizerUrl": "https://telegraph.cz/kino-scandi-arru",
-          "detailCheckedAt": "2026-12-17T07:47:57+01:00",
+          "detailCheckedAt": "2026-12-24T07:55:33+01:00",
           "endTime": "18:40",
           "addedAt": "2026-12-10T02:07:36+01:00"
         },
@@ -8240,7 +8240,7 @@
           "url": "https://tourism.olomouc.eu/akce/kino-scandi-veverka/",
           "description": "Ve sterilní, přísně kontrolované budoucnosti, kde příroda i zvířata zmizely, se osamělý Pasi živí navrhováním umělých domácích mazlíčků, kteří nahradili nepředvídatelnost života…",
           "organizerUrl": "https://telegraph.cz/kino-scandi-veverka",
-          "detailCheckedAt": "2026-12-17T07:47:57+01:00",
+          "detailCheckedAt": "2026-12-24T07:55:33+01:00",
           "endTime": "21:30",
           "addedAt": "2026-12-10T02:07:36+01:00"
         },
@@ -8600,7 +8600,7 @@
           "url": "https://tourism.olomouc.eu/akce/tecko-kojot-vraci-uder/",
           "description": "Kojot Vilda už toho má dost! Po nekonečných pokusech dopadnout svého věčného soupeře Ptáka Uličníka už nechce přihlížet tomu, jak mu výrobky společnosti ACME…",
           "organizerUrl": "https://telegraph.cz/tecko-kojot-vraci-uder",
-          "detailCheckedAt": "2026-12-17T07:47:57+01:00",
+          "detailCheckedAt": "2026-12-24T07:55:33+01:00",
           "endTime": "16:40",
           "addedAt": "2026-12-10T02:07:36+01:00"
         },
@@ -9205,7 +9205,7 @@
           "url": "https://tourism.olomouc.eu/akce/olivy-vs-valouny-2/",
           "description": "První divadelní improvizace v roce 2027 bude patřit zápasu. A to zápasu mezi tradičními Olivami a jedinečnými Valouny z Valašského Meziříčí.",
           "organizerUrl": "https://muo.cz/program/olivy-vs-valouny/",
-          "detailCheckedAt": "2026-12-16T12:59:36+01:00",
+          "detailCheckedAt": "2026-12-24T07:55:33+01:00",
           "addedAt": "2026-12-16T12:59:36+01:00"
         },
         {
@@ -9660,7 +9660,7 @@
           "url": "https://tourism.olomouc.eu/akce/beranci-a-cert-z-rokle-4/",
           "description": "Co se stane, když beránci dostanou chuť na trávu na druhé straně rokle? Jak se tam dostanou? A co na to řekne čert, který…",
           "organizerUrl": "https://kasparkovarise.webnode.cz/",
-          "detailCheckedAt": "2026-12-17T07:47:57+01:00",
+          "detailCheckedAt": "2026-12-24T07:55:33+01:00",
           "endTime": "16:00",
           "addedAt": "2026-12-10T02:07:36+01:00"
         },
@@ -9906,7 +9906,7 @@
           "url": "https://tourism.olomouc.eu/akce/studio-sen-balda-9/",
           "description": "",
           "organizerUrl": "https://divadlo.nacucky.cz/studio-sen-bal-da",
-          "detailCheckedAt": "2026-12-16T12:59:36+01:00",
+          "detailCheckedAt": "2026-12-24T07:55:33+01:00",
           "endTime": "20:30",
           "addedAt": "2026-12-16T12:59:36+01:00"
         },
@@ -9963,7 +9963,7 @@
           "url": "https://tourism.olomouc.eu/akce/beranci-a-cert-z-rokle-5/",
           "description": "Co se stane, když beránci dostanou chuť na trávu na druhé straně rokle? Jak se tam dostanou? A co na to řekne čert, který…",
           "organizerUrl": "https://kasparkovarise.webnode.cz/",
-          "detailCheckedAt": "2026-12-17T02:08:11+01:00",
+          "detailCheckedAt": "2026-12-24T07:55:33+01:00",
           "endTime": "16:00",
           "addedAt": "2026-12-17T02:08:11+01:00"
         },
@@ -10379,14 +10379,14 @@
           "topics": [],
           "url": "https://tourism.olomouc.eu/akce/vse-o-muzich-16/",
           "description": "Tři herci, patnáct postav a jedna velká záhada jménem mužská duše. Komedie o tom, co muži dělají, říkají a cítí, když se zrovna nikdo…",
-          "endTime": "19:00",
           "organizerUrl": "https://divadlotramtarie.cz/inscenace/vse-o-muzich/",
           "detailCheckedAt": "2026-12-24T02:15:07+01:00",
+          "endTime": "19:00",
           "addedAt": "2026-12-24T02:10:00+01:00"
         }
       ],
-      "lastSuccess": "2026-12-24T02:15:07+01:00",
-      "lastAttempt": "2026-12-24T02:15:07+01:00",
+      "lastSuccess": "2026-12-24T07:55:33+01:00",
+      "lastAttempt": "2026-12-24T07:55:33+01:00",
       "error": false
     }
   }
