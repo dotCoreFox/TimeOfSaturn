@@ -56,7 +56,8 @@
     "netopýr": "Gabriel Eisenstein si má jít odsedět týdenní trest do vězení za znevážení soudu. Doma předstírá, že odchází do…",
     "krok za oponu: lazebník sevillský": "Pořad určený všem zvídavým lidem, malým i velkým, kteří se chtějí přiučit něčemu novému ze světa operního divadla.",
     "lazebník sevillský": "Kdo by neznal Figara, holiče, co vám nejen obstará krásný účes, ale ochotně pomůže i v případě milostných…",
-    "kouzelný svět opery - program pro mateřské školy": "Děti se během hravého workshopu seznámí s pojmy opera a divadlo i s některými divadelními profesemi a vyzkoušejí…"
+    "kouzelný svět opery - program pro mateřské školy": "Děti se během hravého workshopu seznámí s pojmy opera a divadlo i s některými divadelními profesemi a vyzkoušejí…",
+    "happy hour (všichni tady zemřeme!)": "Co chcete? Jste autentičtí? Máte kontrolu nad svým životem? Líbí se vám vaše tělo? Pracujete na sobě? A…"
   },
   "events": [
     {
@@ -1436,9 +1437,45 @@
       "ticket": "4707041",
       "show": "divoká kachna",
       "missing": false
+    },
+    {
+      "id": "4ae1e3e3fa987898cd51",
+      "date": "2027-01-07",
+      "time": "10:00",
+      "title": "Happy Hour (Všichni tady zemřeme!)",
+      "venue": "divadlo Reduta",
+      "category": "Činohra",
+      "url": "https://www.ndbrno.cz/program/happy-hour-5/",
+      "cancelled": false,
+      "ticket": "",
+      "show": "happy hour (všichni tady zemřeme!)",
+      "missing": false
+    },
+    {
+      "id": "787880696a05fd43e6fc",
+      "date": "2027-01-07",
+      "time": "19:00",
+      "title": "Pokoušení",
+      "venue": "Mahenovo divadlo",
+      "category": "Činohra",
+      "url": "https://www.ndbrno.cz/program/pokouseni-7/",
+      "cancelled": false,
+      "ticket": "4707051",
+      "show": "pokoušení",
+      "missing": false
     }
   ],
   "feed": [
+    {
+      "kind": "new",
+      "event": "4ae1e3e3fa987898cd51",
+      "at": "2026-12-25T08:14:50+01:00"
+    },
+    {
+      "kind": "new",
+      "event": "787880696a05fd43e6fc",
+      "at": "2026-12-25T08:14:50+01:00"
+    },
     {
       "kind": "new",
       "event": "e8b0c7a2ac690252d92c",
@@ -1983,9 +2020,9 @@
       "at": "2026-11-27T19:04:02+01:00"
     }
   ],
-  "lastSuccess": "2026-12-24T07:55:24+01:00",
-  "lastAttempt": "2026-12-24T07:55:24+01:00",
+  "lastSuccess": "2026-12-25T08:14:50+01:00",
+  "lastAttempt": "2026-12-25T08:14:50+01:00",
   "error": false,
-  "fromDate": "2026-12-24",
-  "throughDate": "2027-01-06"
+  "fromDate": "2026-12-25",
+  "throughDate": "2027-01-07"
 }
