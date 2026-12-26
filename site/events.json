@@ -57,7 +57,8 @@
     "krok za oponu: lazebník sevillský": "Pořad určený všem zvídavým lidem, malým i velkým, kteří se chtějí přiučit něčemu novému ze světa operního divadla.",
     "lazebník sevillský": "Kdo by neznal Figara, holiče, co vám nejen obstará krásný účes, ale ochotně pomůže i v případě milostných…",
     "kouzelný svět opery - program pro mateřské školy": "Děti se během hravého workshopu seznámí s pojmy opera a divadlo i s některými divadelními profesemi a vyzkoušejí…",
-    "happy hour (všichni tady zemřeme!)": "Co chcete? Jste autentičtí? Máte kontrolu nad svým životem? Líbí se vám vaše tělo? Pracujete na sobě? A…"
+    "happy hour (všichni tady zemřeme!)": "Co chcete? Jste autentičtí? Máte kontrolu nad svým životem? Líbí se vám vaše tělo? Pracujete na sobě? A…",
+    "štěpán rak & hosté": "V programu Rak a Rak zazní úryvky barokní hudby Ivana Jelínka pro sólovou kytaru, loutnová hudba dávných mistrů,…"
   },
   "events": [
     {
@@ -1148,7 +1149,7 @@
       "category": "Činohra",
       "url": "https://www.ndbrno.cz/program/brnenske-povesti-2/",
       "cancelled": false,
-      "ticket": "4635411",
+      "ticket": "",
       "show": "brněnské pověsti",
       "missing": false
     },
@@ -1356,7 +1357,7 @@
       "category": "Balet",
       "url": "https://www.ndbrno.cz/program/louskacek-20/",
       "cancelled": false,
-      "ticket": "4224921",
+      "ticket": "",
       "show": "louskáček",
       "missing": false
     },
@@ -1463,9 +1464,63 @@
       "ticket": "4707051",
       "show": "pokoušení",
       "missing": false
+    },
+    {
+      "id": "6b7933067e6446b4d7f6",
+      "date": "2027-01-08",
+      "time": "19:00",
+      "title": "Happy Hour (Všichni tady zemřeme!)",
+      "venue": "divadlo Reduta",
+      "category": "Činohra",
+      "url": "https://www.ndbrno.cz/program/happy-hour/",
+      "cancelled": false,
+      "ticket": "",
+      "show": "happy hour (všichni tady zemřeme!)",
+      "missing": false
+    },
+    {
+      "id": "3572a170fffe92742630",
+      "date": "2027-01-08",
+      "time": "19:00",
+      "title": "Prodaná nevěsta",
+      "venue": "Janáčkovo divadlo",
+      "category": "Opera",
+      "url": "https://www.ndbrno.cz/program/prodana-nevesta-3/",
+      "cancelled": false,
+      "ticket": "4224934",
+      "show": "prodaná nevěsta",
+      "missing": false
+    },
+    {
+      "id": "fdbb3c182747f88bda75",
+      "date": "2027-01-08",
+      "time": "19:00",
+      "title": "Štěpán Rak & hosté",
+      "venue": "Mahenovo divadlo",
+      "category": "Koncerty",
+      "url": "https://www.ndbrno.cz/program/stepan-rak/",
+      "cancelled": false,
+      "ticket": "4485237",
+      "show": "štěpán rak & hosté",
+      "missing": false
     }
   ],
   "feed": [
+    {
+      "kind": "new",
+      "event": "6b7933067e6446b4d7f6",
+      "at": "2026-12-26T07:54:02+01:00"
+    },
+    {
+      "kind": "new",
+      "event": "3572a170fffe92742630",
+      "at": "2026-12-26T07:54:02+01:00"
+    },
+    {
+      "kind": "new",
+      "event": "fdbb3c182747f88bda75",
+      "at": "2026-12-26T07:54:02+01:00"
+    },
     {
       "kind": "new",
       "event": "4ae1e3e3fa987898cd51",
@@ -2020,9 +2075,9 @@
       "at": "2026-11-27T19:04:02+01:00"
     }
   ],
-  "lastSuccess": "2026-12-25T08:14:50+01:00",
-  "lastAttempt": "2026-12-25T08:14:50+01:00",
+  "lastSuccess": "2026-12-26T07:54:02+01:00",
+  "lastAttempt": "2026-12-26T07:54:02+01:00",
   "error": false,
-  "fromDate": "2026-12-25",
-  "throughDate": "2027-01-07"
+  "fromDate": "2026-12-26",
+  "throughDate": "2027-01-08"
 }
