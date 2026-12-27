@@ -2717,8 +2717,8 @@
           "addedAt": "2026-12-27T02:03:01+01:00"
         }
       ],
-      "lastSuccess": "2026-12-27T02:03:01+01:00",
-      "lastAttempt": "2026-12-27T02:03:01+01:00",
+      "lastSuccess": "2026-12-27T07:45:39+01:00",
+      "lastAttempt": "2026-12-27T07:45:39+01:00",
       "error": false
     },
     "jic": {
@@ -2832,8 +2832,8 @@
           "addedAt": "2026-12-21T02:11:01+01:00"
         }
       ],
-      "lastSuccess": "2026-12-27T02:03:01+01:00",
-      "lastAttempt": "2026-12-27T02:03:01+01:00",
+      "lastSuccess": "2026-12-27T07:45:39+01:00",
+      "lastAttempt": "2026-12-27T07:45:39+01:00",
       "error": false
     },
     "kumst": {
@@ -2893,8 +2893,8 @@
           "addedAt": "2026-12-01T17:52:53+01:00"
         }
       ],
-      "lastSuccess": "2026-12-27T02:03:01+01:00",
-      "lastAttempt": "2026-12-27T02:03:01+01:00",
+      "lastSuccess": "2026-12-27T07:45:39+01:00",
+      "lastAttempt": "2026-12-27T07:45:39+01:00",
       "error": false
     },
     "nicom": {
@@ -3020,8 +3020,8 @@
           "addedAt": "2026-12-04T02:37:38+01:00"
         }
       ],
-      "lastSuccess": "2026-12-27T02:03:01+01:00",
-      "lastAttempt": "2026-12-27T02:03:01+01:00",
+      "lastSuccess": "2026-12-27T07:45:39+01:00",
+      "lastAttempt": "2026-12-27T07:45:39+01:00",
       "error": false
     },
     "sono": {
@@ -3863,14 +3863,14 @@
           "addedAt": "2026-12-15T20:56:10+01:00"
         }
       ],
-      "lastSuccess": "2026-12-27T02:03:01+01:00",
-      "lastAttempt": "2026-12-27T02:03:01+01:00",
+      "lastSuccess": "2026-12-27T07:45:39+01:00",
+      "lastAttempt": "2026-12-27T07:45:39+01:00",
       "error": false
     },
     "light-move": {
       "events": [],
-      "lastSuccess": "2026-12-27T02:03:01+01:00",
-      "lastAttempt": "2026-12-27T02:03:01+01:00",
+      "lastSuccess": "2026-12-27T07:45:39+01:00",
+      "lastAttempt": "2026-12-27T07:45:39+01:00",
       "error": false
     },
     "torchlight": {
@@ -3894,8 +3894,8 @@
           "addedAt": "2026-11-27T22:31:59+01:00"
         }
       ],
-      "lastSuccess": "2026-12-27T02:03:01+01:00",
-      "lastAttempt": "2026-12-27T02:03:01+01:00",
+      "lastSuccess": "2026-12-27T07:45:39+01:00",
+      "lastAttempt": "2026-12-27T07:45:39+01:00",
       "error": false
     },
     "up-helly-aa": {
@@ -3919,8 +3919,8 @@
           "addedAt": "2026-11-27T22:31:59+01:00"
         }
       ],
-      "lastSuccess": "2026-12-27T02:03:01+01:00",
-      "lastAttempt": "2026-12-27T02:03:01+01:00",
+      "lastSuccess": "2026-12-27T07:45:39+01:00",
+      "lastAttempt": "2026-12-27T07:45:39+01:00",
       "error": false
     },
     "amsterdam-light": {
@@ -3945,8 +3945,8 @@
           "addedAt": "2026-11-27T22:31:59+01:00"
         }
       ],
-      "lastSuccess": "2026-12-27T02:03:01+01:00",
-      "lastAttempt": "2026-12-27T02:03:01+01:00",
+      "lastSuccess": "2026-12-27T07:45:39+01:00",
+      "lastAttempt": "2026-12-27T07:45:39+01:00",
       "error": false
     },
     "fablab": {
@@ -4248,8 +4248,8 @@
           "addedAt": "2026-12-27T02:03:01+01:00"
         }
       ],
-      "lastSuccess": "2026-12-27T02:03:01+01:00",
-      "lastAttempt": "2026-12-27T02:03:01+01:00",
+      "lastSuccess": "2026-12-27T07:45:39+01:00",
+      "lastAttempt": "2026-12-27T07:45:39+01:00",
       "error": false
     },
     "gopas": {
@@ -4315,14 +4315,14 @@
           "addedAt": "2026-11-27T23:12:20+01:00"
         }
       ],
-      "lastSuccess": "2026-12-27T02:03:01+01:00",
-      "lastAttempt": "2026-12-27T02:03:01+01:00",
+      "lastSuccess": "2026-12-27T07:45:39+01:00",
+      "lastAttempt": "2026-12-27T07:45:39+01:00",
       "error": false
     },
     "wianki": {
       "events": [],
-      "lastSuccess": "2026-12-27T02:03:01+01:00",
-      "lastAttempt": "2026-12-27T02:03:01+01:00",
+      "lastSuccess": "2026-12-27T07:45:39+01:00",
+      "lastAttempt": "2026-12-27T07:45:39+01:00",
       "error": false
     },
     "pisklata": {
@@ -4347,8 +4347,8 @@
           "addedAt": "2026-12-08T12:30:27+01:00"
         }
       ],
-      "lastSuccess": "2026-12-27T02:03:01+01:00",
-      "lastAttempt": "2026-12-27T02:03:01+01:00",
+      "lastSuccess": "2026-12-27T07:45:39+01:00",
+      "lastAttempt": "2026-12-27T07:45:39+01:00",
       "error": false
     },
     "bad-reputation": {
@@ -4897,8 +4897,8 @@
           "addedAt": "2026-11-27T23:12:20+01:00"
         }
       ],
-      "lastSuccess": "2026-12-27T02:03:01+01:00",
-      "lastAttempt": "2026-12-27T02:03:01+01:00",
+      "lastSuccess": "2026-12-27T07:45:39+01:00",
+      "lastAttempt": "2026-12-27T07:45:39+01:00",
       "error": false
     },
     "predator": {
@@ -4994,8 +4994,8 @@
           "addedAt": "2026-11-27T23:12:20+01:00"
         }
       ],
-      "lastSuccess": "2026-12-27T02:03:01+01:00",
-      "lastAttempt": "2026-12-27T02:03:01+01:00",
+      "lastSuccess": "2026-12-27T07:45:39+01:00",
+      "lastAttempt": "2026-12-27T07:45:39+01:00",
       "error": false
     },
     "spartan-cz": {
@@ -5055,8 +5055,8 @@
           "addedAt": "2026-12-15T20:56:10+01:00"
         }
       ],
-      "lastSuccess": "2026-12-27T02:03:01+01:00",
-      "lastAttempt": "2026-12-27T02:03:01+01:00",
+      "lastSuccess": "2026-12-27T07:45:39+01:00",
+      "lastAttempt": "2026-12-27T07:45:39+01:00",
       "error": false
     },
     "spartan-sk": {
@@ -5154,8 +5154,8 @@
           "addedAt": "2026-11-27T23:12:23+01:00"
         }
       ],
-      "lastSuccess": "2026-12-27T02:03:01+01:00",
-      "lastAttempt": "2026-12-27T02:03:01+01:00",
+      "lastSuccess": "2026-12-27T07:45:39+01:00",
+      "lastAttempt": "2026-12-27T07:45:39+01:00",
       "error": false
     },
     "naucmese": {
@@ -5579,8 +5579,8 @@
           "addedAt": "2026-12-27T02:03:01+01:00"
         }
       ],
-      "lastSuccess": "2026-12-27T02:03:01+01:00",
-      "lastAttempt": "2026-12-27T02:03:01+01:00",
+      "lastSuccess": "2026-12-27T07:45:39+01:00",
+      "lastAttempt": "2026-12-27T07:45:39+01:00",
       "error": false
     },
     "olomouc-tourism": {
@@ -5601,7 +5601,7 @@
           "description": "Milí čtenáři, již tradičně se začátkem nového roku vznikla i nová knižní výzva. Neváhejte se zapojit a opět s námi sdílejte svoje knižní tipy.…",
           "endDate": "2026-12-31",
           "organizerUrl": "https://kmol.cz/29151-ctenarska-vyzva-2026/",
-          "detailCheckedAt": "2026-12-20T02:04:41+01:00",
+          "detailCheckedAt": "2026-12-27T07:45:39+01:00",
           "addedAt": "2026-11-28T00:30:44+01:00"
         },
         {
@@ -5620,7 +5620,7 @@
           "description": "Jak hra funguje? V knihovně se nacházejí knihy, které jsou na hřbetu označeny žlutozelenou samolepkou (perlorodky). Soutěžící nahlásí své jméno knihovnici, zvolí si přezdívku…",
           "endDate": "2027-01-30",
           "organizerUrl": "https://kmol.cz/29307-lovci-perel-2026-2027/",
-          "detailCheckedAt": "2026-12-20T02:04:41+01:00",
+          "detailCheckedAt": "2026-12-27T07:45:39+01:00",
           "addedAt": "2026-11-28T00:30:44+01:00"
         },
         {
@@ -5639,7 +5639,7 @@
           "description": "Jak vznikla města, písmo, obchod nebo náboženství? Jaké principy spojují civilizace napříč časem a kontinenty? Na tyto otázky hledá odpovědi výstava Pilíře civilizace.",
           "endDate": "2027-07-30",
           "organizerUrl": "https://www.vmo.cz/vystavy/252/pilire-civilizace",
-          "detailCheckedAt": "2026-12-20T02:04:41+01:00",
+          "detailCheckedAt": "2026-12-27T07:45:39+01:00",
           "addedAt": "2026-11-28T00:30:44+01:00"
         },
         {
@@ -5658,7 +5658,7 @@
           "description": "Soutěžní arch najdete v prostorách oddělení pro dospělé čtenáře nebo jako online formulář zde:",
           "endDate": "2026-12-31",
           "organizerUrl": "https://kmol.cz/akce/soutez-o-knihu-petry-klabouchove/",
-          "detailCheckedAt": "2026-12-20T02:04:41+01:00",
+          "detailCheckedAt": "2026-12-27T07:45:39+01:00",
           "addedAt": "2026-11-28T00:30:44+01:00"
         },
         {
@@ -5677,7 +5677,7 @@
           "description": "Výstava prací studentů střední školy grafiky a médií Olomouc.",
           "endDate": "2026-12-29",
           "organizerUrl": "https://kmol.cz/akce/vystava-studentu-sgmo/",
-          "detailCheckedAt": "2026-12-20T02:04:41+01:00",
+          "detailCheckedAt": "2026-12-27T07:45:39+01:00",
           "addedAt": "2026-11-28T00:30:44+01:00"
         },
         {
@@ -5696,7 +5696,7 @@
           "description": "Kolekce, vyznačující se výjimečným kurátorským citem a otevřeností, zahrnuje téměř sto autorů a autorek napříč generacemi a médii – od malby, kresby a sochy…",
           "endDate": "2027-02-07",
           "organizerUrl": "https://muo.cz/vystavy/soucasne-zavislosti/",
-          "detailCheckedAt": "2026-12-20T02:04:41+01:00",
+          "detailCheckedAt": "2026-12-27T07:45:39+01:00",
           "addedAt": "2026-11-28T00:30:44+01:00"
         },
         {
@@ -5715,7 +5715,7 @@
           "description": "Výstava a obsáhlá doprovodná publikace završí „volnou trilogii“, která postupně mapuje výtvarné dění na střední Moravě od roku 1945 až do současnosti. Naváže tak…",
           "endDate": "2027-03-14",
           "organizerUrl": "https://muo.cz/vystavy/kvarky-a-skvarky/",
-          "detailCheckedAt": "2026-12-20T02:04:41+01:00",
+          "detailCheckedAt": "2026-12-27T07:45:39+01:00",
           "addedAt": "2026-11-28T00:30:44+01:00"
         },
         {
@@ -5734,7 +5734,7 @@
           "description": "Výstava Paměť není archiv vznikla jako součást výzkumného a výstavního projektu Kvarky a škvarky: Olomoucká výtvarná scéna a příbuzné zóny 1990–2020+. Projekt doprovozený odbornou…",
           "endDate": "2027-03-21",
           "organizerUrl": "https://muo.cz/vystavy/kvarky-a-skvarky/",
-          "detailCheckedAt": "2026-12-20T02:04:41+01:00",
+          "detailCheckedAt": "2026-12-27T07:45:39+01:00",
           "addedAt": "2026-11-28T00:30:44+01:00"
         },
         {
@@ -5753,7 +5753,7 @@
           "description": "Výstava časově a tematicky navazuje na oceňovaný projekt z roku 2022, který byl zaměřený na české sakrální umění v letech 1948-1989. Připravovaná výstava a…",
           "endDate": "2027-03-14",
           "organizerUrl": "https://muo.cz/vystavy/posvatne-umeni-v-dobe-komerce/",
-          "detailCheckedAt": "2026-12-20T02:04:41+01:00",
+          "detailCheckedAt": "2026-12-27T07:45:39+01:00",
           "addedAt": "2026-11-28T00:30:44+01:00"
         },
         {
@@ -8351,7 +8351,7 @@
           "url": "https://tourism.olomouc.eu/akce/workshop-pro-cleny-tlg-clb-knizni-vazba/",
           "description": "Pro členy Telegraph Clubu přinášíme další pokračování našeho exkluzivního formátu – kreativních workshopů!",
           "organizerUrl": "https://telegraph.cz/workshop-pro-cleny-tlg-clb-knizni-vazba",
-          "detailCheckedAt": "2026-12-20T02:04:41+01:00",
+          "detailCheckedAt": "2026-12-27T07:45:39+01:00",
           "endTime": "19:00",
           "addedAt": "2026-12-05T09:40:01+01:00"
         },
@@ -8842,7 +8842,7 @@
           "url": "https://tourism.olomouc.eu/akce/gusta-ve-filmu-diskuse-s-tvurci/",
           "description": "Když Gusta začínal, lezení nebylo moderním sportem. Neexistovaly lezecké stěny, sedáky ani specializované lezečky. Přesto už tehdy mělo svou historii, pevnou etiku a především…",
           "organizerUrl": "https://telegraph.cz/kino-gusta-ve-filmu-diskuse-s-tvurci",
-          "detailCheckedAt": "2026-12-20T02:04:41+01:00",
+          "detailCheckedAt": "2026-12-27T07:45:39+01:00",
           "endTime": "18:40",
           "addedAt": "2026-12-12T16:14:09+01:00"
         },
@@ -8917,7 +8917,7 @@
           "url": "https://tourism.olomouc.eu/akce/hudebni-setkani-s-filharmonickou-archivarkou/",
           "description": "Zamysleli jste se někdy při koncertě nad tím, odkud se vzaly noty, ze kterých orchestr právě hraje? Než se dirigentská partitura a zejména orchestrální…",
           "organizerUrl": "https://www.mfo.cz/program/hudebni-setkani-s-filharmonickou-archivarkou/",
-          "detailCheckedAt": "2026-12-20T02:04:41+01:00",
+          "detailCheckedAt": "2026-12-27T07:45:39+01:00",
           "endTime": "12:30",
           "addedAt": "2026-11-28T00:30:44+01:00"
         },
@@ -9050,7 +9050,7 @@
           "url": "https://tourism.olomouc.eu/akce/sberatelstvi-soucasneho-umeni-8/",
           "description": "Přednáškový cyklus Telegraph Gallery přináší setkání se sběrateli současného umění, kurátory i dalšími odborníky, kteří se podílejí na fungování současné umělecké scény a sdílejí…",
           "organizerUrl": "https://telegraph.cz/sberatelstvi-soucasneho-umeni-16",
-          "detailCheckedAt": "2026-12-20T02:04:41+01:00",
+          "detailCheckedAt": "2026-12-27T07:45:39+01:00",
           "endTime": "19:00",
           "addedAt": "2026-12-05T09:40:01+01:00"
         },
@@ -9562,7 +9562,7 @@
           "url": "https://tourism.olomouc.eu/akce/blahobyti-21/",
           "description": "",
           "organizerUrl": "https://divadlo.nacucky.cz/blahobyti",
-          "detailCheckedAt": "2026-12-20T02:04:41+01:00",
+          "detailCheckedAt": "2026-12-27T07:45:39+01:00",
           "endTime": "20:30",
           "addedAt": "2026-12-05T09:40:01+01:00"
         },
@@ -9790,7 +9790,7 @@
           "url": "https://tourism.olomouc.eu/akce/digitalni-odysea-3-casti-unor-2027/",
           "description": "V rámci vzdělávacího programu Digitální odysea nabízíme seniorům příležitost seznámit se s moderními technologiemi a osvojit si dovednosti pro práci s chytrými zařízeními. Tento…",
           "organizerUrl": "https://kmol.cz/akce/digitalni-odysea-3-casti-unor-2027/",
-          "detailCheckedAt": "2026-12-20T02:04:41+01:00",
+          "detailCheckedAt": "2026-12-27T07:45:39+01:00",
           "endTime": "15:30",
           "addedAt": "2026-12-12T16:14:09+01:00"
         },
@@ -9827,7 +9827,7 @@
           "topics": [],
           "url": "https://tourism.olomouc.eu/akce/love-beats-love-songs-a-hudebni-valentynsky-vecer/",
           "description": "Love Beats: Love songs – Valentýnský večer plný českých a světových hitů Oslavte svátek zamilovaných hudebním zážitkem v jednom z nejkrásnějších koncertních prostorů v…",
-          "detailCheckedAt": "2026-12-20T02:04:41+01:00",
+          "detailCheckedAt": "2026-12-27T07:45:39+01:00",
           "endTime": "21:00",
           "addedAt": "2026-12-13T02:02:57+01:00"
         },
@@ -10149,7 +10149,7 @@
           "url": "https://tourism.olomouc.eu/akce/martin-filippi-hra-se-slovy-5/",
           "description": "Celovečerní stand-up comedy show v podání Martina Filippi. Účastnictvo uslyší fůru slovních hříček a vtipů na téma vztahy, rodina, zdraví, čeština a plešatost. Také…",
           "organizerUrl": "https://telegraph.cz/martin-filippi-hra-se-slovy-2",
-          "detailCheckedAt": "2026-12-20T02:04:41+01:00",
+          "detailCheckedAt": "2026-12-27T07:45:39+01:00",
           "endTime": "21:00",
           "addedAt": "2026-12-20T02:04:41+01:00"
         },
@@ -10168,7 +10168,7 @@
           "url": "https://tourism.olomouc.eu/akce/orfeus-a-eurydika-12/",
           "description": "",
           "organizerUrl": "https://divadlo.nacucky.cz/orfeus-a-eurydika",
-          "detailCheckedAt": "2026-12-20T02:04:41+01:00",
+          "detailCheckedAt": "2026-12-27T07:45:39+01:00",
           "endTime": "20:30",
           "addedAt": "2026-12-20T02:04:41+01:00"
         },
@@ -10584,9 +10584,9 @@
           "topics": [],
           "url": "https://tourism.olomouc.eu/akce/vyhledavani-na-internetu-4/",
           "description": "Základní vyhledávání informací na internetu. Internetové vyhledávače a na co si dávat pozor.",
-          "endTime": "13:30",
           "organizerUrl": "https://kmol.cz/program/",
           "detailCheckedAt": "2026-12-27T02:03:01+01:00",
+          "endTime": "13:30",
           "addedAt": "2026-12-27T02:03:01+01:00"
         },
         {
@@ -10603,14 +10603,14 @@
           "topics": [],
           "url": "https://tourism.olomouc.eu/akce/proc-zeny-zabijeji-sve-muze-13/",
           "description": "Každé manželství má své problémy. A některé i své oběti. Černá vztahová komedie o ženách a manželském soužití, které může být někdy životu nebezpečné.…",
-          "endTime": "21:00",
           "organizerUrl": "https://divadlotramtarie.cz/inscenace/proc-zeny-zabijeji-sve-muze/",
           "detailCheckedAt": "2026-12-27T02:03:01+01:00",
+          "endTime": "21:00",
           "addedAt": "2026-12-27T02:03:01+01:00"
         }
       ],
-      "lastSuccess": "2026-12-27T02:03:01+01:00",
-      "lastAttempt": "2026-12-27T02:03:01+01:00",
+      "lastSuccess": "2026-12-27T07:45:39+01:00",
+      "lastAttempt": "2026-12-27T07:45:39+01:00",
       "error": false
     }
   }
