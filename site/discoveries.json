@@ -5376,6 +5376,69 @@
       "admission": "Vstupenky jen online. Minimální věk 10 let, skupina má nejvýše 50 míst. Na trase jsou schody.",
       "detailText": "Vstup do zámeckého podzemí je v ceně. Prohlídka končí přibližně ve 22:00 opět u Domu Notre Dame.",
       "addedAt": "2026-12-24T02:14:33+01:00"
+    },
+    {
+      "id": "projekty-brno-cpp-brno-meetup-11-2027-02-10",
+      "sourceId": "projekty-brno",
+      "title": "C++ Brno Meetup – vol. 11",
+      "date": "2027-02-10",
+      "time": "17:30",
+      "city": "Brno",
+      "venue": "Mendelova univerzita, budova Q, místnost Q03, Zemědělská 1",
+      "country": "CZ",
+      "scope": "cz",
+      "type": "Projekty a komunita",
+      "topics": [
+        "projekty",
+        "hoste"
+      ],
+      "description": "Jana Machutová na příkladech ukáže, proč při souběhu vláken v C++ vznikají chyby. Martin Šmarda rozebere, jak při zpracování velkého množství dat omezil čekání vláken pomocí dvou vyrovnávacích pamětí.",
+      "detailText": "Po přednáškách následují krátká vystoupení. Zájemci mohou nabídnout vlastní projekt nebo tip. Program počítá také s časem na seznámení.",
+      "admission": "Registrace přes Luma, na kterou odkazuje pořadatel.",
+      "url": "https://www.meetup.com/cppbrno/events/317822801/",
+      "addedAt": "2026-12-27T02:02:28+01:00"
+    },
+    {
+      "id": "kurzy-cr-ict-pro-power-query-priprava-dat-brno-2027-02-25",
+      "sourceId": "kurzy-cr",
+      "title": "Power Query – automatizace přípravy dat pro reporting s využitím AI",
+      "date": "2027-02-25",
+      "endDate": "2027-02-26",
+      "time": "",
+      "city": "Brno",
+      "venue": "ICT Pro, Sochorova 38",
+      "country": "CZ",
+      "scope": "cz",
+      "type": "Kurzy a dovednosti",
+      "topics": [
+        "kurzy",
+        "prakticke"
+      ],
+      "description": "Účastníci si v Power Query vyzkoušejí načíst, očistit a spojit data z různých zdrojů. Kurz se věnuje také opakované aktualizaci dat pro přehledy v Excelu nebo Power BI.",
+      "admission": "Při objednání se volí výuka v učebně nebo online. Předchozí zkušenost s Power Query není nutná.",
+      "price": "8 349 Kč včetně DPH",
+      "url": "https://www.skoleni-ict.cz/Objednavka_kurzu.aspx?K=PWQ1&T=47815",
+      "addedAt": "2026-12-27T02:02:28+01:00"
+    },
+    {
+      "id": "ritualy-polsko-noc-kupaly-profundal-2027-06-19",
+      "sourceId": "ritualy-polsko",
+      "title": "Noc Kupały w bazie Profundal – święto ognia i wody",
+      "date": "2027-06-19",
+      "time": "19:00",
+      "city": "Rozpłucie Pierwsze",
+      "venue": "Baza Nurkowa Profundal u jezera Piaseczno",
+      "country": "PL",
+      "scope": "near",
+      "type": "Pohanství a rituály",
+      "topics": [
+        "ritualy",
+        "hudba"
+      ],
+      "description": "Večerní oslava u jezera Piaseczno navazuje na kupalskou tradici spojení ohně a vody. U ohně se bude tančit a zpívat. Od 20:00 zahraje rocková kapela The Koty.",
+      "detailText": "Pořadatel uvádí noční koupání a potápění jako dobrovolnou část večera. Vítá věnce a oděvy inspirované slovanskou tradicí.",
+      "url": "https://profundal.pl/wydarzenie/noc-swietojanska-w-bazie-profundal/",
+      "addedAt": "2026-12-27T02:02:28+01:00"
     }
   ],
   "failures": [
