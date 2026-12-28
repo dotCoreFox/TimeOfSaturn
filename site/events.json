@@ -1542,9 +1542,63 @@
       "ticket": "4707056",
       "show": "sluha dvou pánů",
       "missing": false
+    },
+    {
+      "id": "2c9c822a81284cd119ae",
+      "date": "2027-01-10",
+      "time": "17:00",
+      "title": "Carmen",
+      "venue": "Janáčkovo divadlo",
+      "category": "Opera",
+      "url": "https://www.ndbrno.cz/program/carmen-2/",
+      "cancelled": false,
+      "ticket": "4201484",
+      "show": "carmen",
+      "missing": false
+    },
+    {
+      "id": "39adfd165ee17585cccc",
+      "date": "2027-01-10",
+      "time": "17:00",
+      "title": "Fellnerův Helmer a Helmerův Fellner",
+      "venue": "Mahenovo divadlo",
+      "category": "Činohra",
+      "url": "https://www.ndbrno.cz/program/fellneruv-helmer/",
+      "cancelled": false,
+      "ticket": "4707059",
+      "show": "fellnerův helmer a helmerův fellner",
+      "missing": false
+    },
+    {
+      "id": "0dc6cef66a4c9708771f",
+      "date": "2027-01-10",
+      "time": "19:00",
+      "title": "Improvozovna",
+      "venue": "divadlo Reduta",
+      "category": "Činohra",
+      "url": "https://www.ndbrno.cz/program/improvozovna/",
+      "cancelled": false,
+      "ticket": "4707064",
+      "show": "improvozovna",
+      "missing": false
     }
   ],
   "feed": [
+    {
+      "kind": "new",
+      "event": "2c9c822a81284cd119ae",
+      "at": "2026-12-28T02:05:52+01:00"
+    },
+    {
+      "kind": "new",
+      "event": "39adfd165ee17585cccc",
+      "at": "2026-12-28T02:05:52+01:00"
+    },
+    {
+      "kind": "new",
+      "event": "0dc6cef66a4c9708771f",
+      "at": "2026-12-28T02:05:52+01:00"
+    },
     {
       "kind": "new",
       "event": "9d7abac52b62437a3a00",
@@ -2129,9 +2183,9 @@
       "at": "2026-11-27T19:04:02+01:00"
     }
   ],
-  "lastSuccess": "2026-12-27T07:45:31+01:00",
-  "lastAttempt": "2026-12-27T07:45:31+01:00",
+  "lastSuccess": "2026-12-28T02:05:52+01:00",
+  "lastAttempt": "2026-12-28T02:05:52+01:00",
   "error": false,
-  "fromDate": "2026-12-27",
-  "throughDate": "2027-01-09"
+  "fromDate": "2026-12-28",
+  "throughDate": "2027-01-10"
 }
