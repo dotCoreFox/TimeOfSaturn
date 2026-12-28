@@ -2646,8 +2646,8 @@
           "addedAt": "2026-12-27T02:03:01+01:00"
         }
       ],
-      "lastSuccess": "2026-12-28T02:05:59+01:00",
-      "lastAttempt": "2026-12-28T02:05:59+01:00",
+      "lastSuccess": "2026-12-28T08:36:50+01:00",
+      "lastAttempt": "2026-12-28T08:36:50+01:00",
       "error": false
     },
     "jic": {
@@ -2761,8 +2761,8 @@
           "addedAt": "2026-12-21T02:11:01+01:00"
         }
       ],
-      "lastSuccess": "2026-12-28T02:05:59+01:00",
-      "lastAttempt": "2026-12-28T02:05:59+01:00",
+      "lastSuccess": "2026-12-28T08:36:50+01:00",
+      "lastAttempt": "2026-12-28T08:36:50+01:00",
       "error": false
     },
     "kumst": {
@@ -2822,8 +2822,8 @@
           "addedAt": "2026-12-01T17:52:53+01:00"
         }
       ],
-      "lastSuccess": "2026-12-28T02:05:59+01:00",
-      "lastAttempt": "2026-12-28T02:05:59+01:00",
+      "lastSuccess": "2026-12-28T08:36:50+01:00",
+      "lastAttempt": "2026-12-28T08:36:50+01:00",
       "error": false
     },
     "nicom": {
@@ -2949,8 +2949,8 @@
           "addedAt": "2026-12-04T02:37:38+01:00"
         }
       ],
-      "lastSuccess": "2026-12-28T02:05:59+01:00",
-      "lastAttempt": "2026-12-28T02:05:59+01:00",
+      "lastSuccess": "2026-12-28T08:36:50+01:00",
+      "lastAttempt": "2026-12-28T08:36:50+01:00",
       "error": false
     },
     "sono": {
@@ -3792,14 +3792,14 @@
           "addedAt": "2026-12-15T20:56:10+01:00"
         }
       ],
-      "lastSuccess": "2026-12-28T02:05:59+01:00",
-      "lastAttempt": "2026-12-28T02:05:59+01:00",
+      "lastSuccess": "2026-12-28T08:36:50+01:00",
+      "lastAttempt": "2026-12-28T08:36:50+01:00",
       "error": false
     },
     "light-move": {
       "events": [],
-      "lastSuccess": "2026-12-28T02:05:59+01:00",
-      "lastAttempt": "2026-12-28T02:05:59+01:00",
+      "lastSuccess": "2026-12-28T08:36:50+01:00",
+      "lastAttempt": "2026-12-28T08:36:50+01:00",
       "error": false
     },
     "torchlight": {
@@ -3823,8 +3823,8 @@
           "addedAt": "2026-11-27T22:31:59+01:00"
         }
       ],
-      "lastSuccess": "2026-12-28T02:05:59+01:00",
-      "lastAttempt": "2026-12-28T02:05:59+01:00",
+      "lastSuccess": "2026-12-28T08:36:50+01:00",
+      "lastAttempt": "2026-12-28T08:36:50+01:00",
       "error": false
     },
     "up-helly-aa": {
@@ -3848,8 +3848,8 @@
           "addedAt": "2026-11-27T22:31:59+01:00"
         }
       ],
-      "lastSuccess": "2026-12-28T02:05:59+01:00",
-      "lastAttempt": "2026-12-28T02:05:59+01:00",
+      "lastSuccess": "2026-12-28T08:36:50+01:00",
+      "lastAttempt": "2026-12-28T08:36:50+01:00",
       "error": false
     },
     "amsterdam-light": {
@@ -3874,8 +3874,8 @@
           "addedAt": "2026-11-27T22:31:59+01:00"
         }
       ],
-      "lastSuccess": "2026-12-28T02:05:59+01:00",
-      "lastAttempt": "2026-12-28T02:05:59+01:00",
+      "lastSuccess": "2026-12-28T08:36:50+01:00",
+      "lastAttempt": "2026-12-28T08:36:50+01:00",
       "error": false
     },
     "fablab": {
@@ -4177,8 +4177,8 @@
           "addedAt": "2026-12-27T02:03:01+01:00"
         }
       ],
-      "lastSuccess": "2026-12-28T02:05:59+01:00",
-      "lastAttempt": "2026-12-28T02:05:59+01:00",
+      "lastSuccess": "2026-12-28T08:36:50+01:00",
+      "lastAttempt": "2026-12-28T08:36:50+01:00",
       "error": false
     },
     "gopas": {
@@ -4244,14 +4244,14 @@
           "addedAt": "2026-11-27T23:12:20+01:00"
         }
       ],
-      "lastSuccess": "2026-12-28T02:05:59+01:00",
-      "lastAttempt": "2026-12-28T02:05:59+01:00",
+      "lastSuccess": "2026-12-28T08:36:50+01:00",
+      "lastAttempt": "2026-12-28T08:36:50+01:00",
       "error": false
     },
     "wianki": {
       "events": [],
-      "lastSuccess": "2026-12-28T02:05:59+01:00",
-      "lastAttempt": "2026-12-28T02:05:59+01:00",
+      "lastSuccess": "2026-12-28T08:36:50+01:00",
+      "lastAttempt": "2026-12-28T08:36:50+01:00",
       "error": false
     },
     "pisklata": {
@@ -4276,8 +4276,8 @@
           "addedAt": "2026-12-08T12:30:27+01:00"
         }
       ],
-      "lastSuccess": "2026-12-28T02:05:59+01:00",
-      "lastAttempt": "2026-12-28T02:05:59+01:00",
+      "lastSuccess": "2026-12-28T08:36:50+01:00",
+      "lastAttempt": "2026-12-28T08:36:50+01:00",
       "error": false
     },
     "bad-reputation": {
@@ -4847,8 +4847,8 @@
           "addedAt": "2026-11-27T23:12:20+01:00"
         }
       ],
-      "lastSuccess": "2026-12-28T02:05:59+01:00",
-      "lastAttempt": "2026-12-28T02:05:59+01:00",
+      "lastSuccess": "2026-12-28T08:36:50+01:00",
+      "lastAttempt": "2026-12-28T08:36:50+01:00",
       "error": false
     },
     "predator": {
@@ -4944,8 +4944,8 @@
           "addedAt": "2026-11-27T23:12:20+01:00"
         }
       ],
-      "lastSuccess": "2026-12-28T02:05:59+01:00",
-      "lastAttempt": "2026-12-28T02:05:59+01:00",
+      "lastSuccess": "2026-12-28T08:36:50+01:00",
+      "lastAttempt": "2026-12-28T08:36:50+01:00",
       "error": false
     },
     "spartan-cz": {
@@ -5005,8 +5005,8 @@
           "addedAt": "2026-12-15T20:56:10+01:00"
         }
       ],
-      "lastSuccess": "2026-12-28T02:05:59+01:00",
-      "lastAttempt": "2026-12-28T02:05:59+01:00",
+      "lastSuccess": "2026-12-28T08:36:50+01:00",
+      "lastAttempt": "2026-12-28T08:36:50+01:00",
       "error": false
     },
     "spartan-sk": {
@@ -5104,8 +5104,8 @@
           "addedAt": "2026-11-27T23:12:23+01:00"
         }
       ],
-      "lastSuccess": "2026-12-28T02:05:59+01:00",
-      "lastAttempt": "2026-12-28T02:05:59+01:00",
+      "lastSuccess": "2026-12-28T08:36:50+01:00",
+      "lastAttempt": "2026-12-28T08:36:50+01:00",
       "error": false
     },
     "naucmese": {
@@ -5529,8 +5529,8 @@
           "addedAt": "2026-12-27T02:03:01+01:00"
         }
       ],
-      "lastSuccess": "2026-12-28T02:05:59+01:00",
-      "lastAttempt": "2026-12-28T02:05:59+01:00",
+      "lastSuccess": "2026-12-28T08:36:50+01:00",
+      "lastAttempt": "2026-12-28T08:36:50+01:00",
       "error": false
     },
     "olomouc-tourism": {
@@ -5722,7 +5722,7 @@
           "description": "White Noise vychází z uzavřené architektury současné kanceláře, kterou využívá jako organizační strukturu. Rozvíjí tak dlouhodobý zájem Anny Uddenberg o funkcionalitu coby nástroj…",
           "endDate": "2027-02-04",
           "organizerUrl": "https://telegraph.cz/white-noise-anna-uddenberg",
-          "detailCheckedAt": "2026-12-21T02:11:01+01:00",
+          "detailCheckedAt": "2026-12-28T08:36:50+01:00",
           "addedAt": "2026-11-28T00:30:44+01:00"
         },
         {
@@ -5741,7 +5741,7 @@
           "description": "Ženy, které se postavily totalitarismu, zasazovaly se o druhé či se prosadily v profesích ovládaných muži.",
           "endDate": "2026-12-31",
           "organizerUrl": "https://www.vkol.cz/udalosti-a-akce/kapky-na-kameni",
-          "detailCheckedAt": "2026-12-21T02:11:01+01:00",
+          "detailCheckedAt": "2026-12-28T08:36:50+01:00",
           "addedAt": "2026-11-28T00:30:44+01:00"
         },
         {
@@ -5760,7 +5760,7 @@
           "description": "Program není určen pro třídy, ale pro jednotlivce.",
           "endDate": "2027-04-30",
           "organizerUrl": "https://www.vkol.cz/udalosti-a-akce/literarni-klub-pro-maturanty",
-          "detailCheckedAt": "2026-12-21T02:11:01+01:00",
+          "detailCheckedAt": "2026-12-28T08:36:50+01:00",
           "addedAt": "2026-11-28T00:30:44+01:00"
         },
         {
@@ -5779,7 +5779,7 @@
           "description": "",
           "endDate": "2027-01-28",
           "organizerUrl": "https://kmol.cz/akce/podzimni-carovani-a-zimni-radovanky/",
-          "detailCheckedAt": "2026-12-21T02:11:01+01:00",
+          "detailCheckedAt": "2026-12-28T08:36:50+01:00",
           "addedAt": "2026-11-28T00:30:44+01:00"
         },
         {
@@ -5798,7 +5798,7 @@
           "description": "Cyklus fotografií Finské reminiscence představuje osobní vizuální deník fotografa Dalibor Sedlák, vzniklý během jeho cest do Helsinek ve Finsku.",
           "endDate": "2026-12-29",
           "organizerUrl": "https://kmol.cz/akce/finske-reminiscence/",
-          "detailCheckedAt": "2026-12-21T02:11:01+01:00",
+          "detailCheckedAt": "2026-12-28T08:36:50+01:00",
           "addedAt": "2026-11-28T00:30:44+01:00"
         },
         {
@@ -5817,7 +5817,7 @@
           "description": "Výstava fotografií Dalibora Sedláka. Výstavu zahájí doc. Mgr. Štěpánka Bieleszová, Ph.D.",
           "endDate": "2026-12-29",
           "organizerUrl": "https://kmol.cz/akce/finske-reminiscence/",
-          "detailCheckedAt": "2026-12-21T02:11:01+01:00",
+          "detailCheckedAt": "2026-12-28T08:36:50+01:00",
           "addedAt": "2026-11-28T00:30:44+01:00"
         },
         {
@@ -5836,7 +5836,7 @@
           "description": "Místo, kde je vám fajn i v zimě.",
           "endDate": "2027-01-11",
           "organizerUrl": "https://www.ledandfesttrznice.cz",
-          "detailCheckedAt": "2026-12-21T02:11:01+01:00",
+          "detailCheckedAt": "2026-12-28T08:36:50+01:00",
           "addedAt": "2026-11-28T00:30:44+01:00"
         },
         {
@@ -5855,7 +5855,7 @@
           "description": "Reprezentativní výběr ze sbírky maďarského sběratele Balázse Szluky, která v průběhu pětadvaceti let systematicky mapuje vývoj současného maďarského vizuálního umění.",
           "endDate": "2027-03-14",
           "organizerUrl": "https://muo.cz/vystavy/soucasne-zavislosti/",
-          "detailCheckedAt": "2026-12-21T02:11:01+01:00",
+          "detailCheckedAt": "2026-12-28T08:36:50+01:00",
           "addedAt": "2026-11-28T00:30:44+01:00"
         },
         {
@@ -5874,7 +5874,7 @@
           "description": "V českém prostředí není mnoho příležitostí poznat maďarské výtvarné umění v širších souvislostech. Ještě vzácnější jsou možnosti sledovat jeho současné podoby, témata a generační…",
           "endDate": "2027-03-14",
           "organizerUrl": "https://muo.cz/vystavy/soucasne-zavislosti/",
-          "detailCheckedAt": "2026-12-21T02:11:01+01:00",
+          "detailCheckedAt": "2026-12-28T08:36:50+01:00",
           "addedAt": "2026-11-28T00:30:44+01:00"
         },
         {
@@ -5893,7 +5893,7 @@
           "description": "Muzeum umění Olomouc věnuje maďarskému výtvarnému umění pozornost dlouhodobě. V roce 2003 přineslo projekt Vzdálená blízkost / Blízká vzdálenost, založený na vzájemné výměně a…",
           "endDate": "2027-03-14",
           "organizerUrl": "https://muo.cz/vystavy/soucasne-zavislosti/",
-          "detailCheckedAt": "2026-12-21T02:11:01+01:00",
+          "detailCheckedAt": "2026-12-28T08:36:50+01:00",
           "addedAt": "2026-11-28T00:30:44+01:00"
         },
         {
@@ -5912,7 +5912,7 @@
           "description": "Výstava představuje fascinující svět raně novověké propagandy, kdy se Evropa 16.–18. století proměňovala pod tlakem náboženských konfliktů, vzestupu států a nových mocenských…",
           "endDate": "2027-02-14",
           "organizerUrl": "https://muo.cz/vystavy/propaganda-divadlo-moci-v-ranem-novoveku/",
-          "detailCheckedAt": "2026-12-21T02:11:01+01:00",
+          "detailCheckedAt": "2026-12-28T08:36:50+01:00",
           "addedAt": "2026-11-28T00:30:44+01:00"
         },
         {
@@ -5931,7 +5931,7 @@
           "description": "Vyrob ozdobu na náš stromeček a získej odměnu!",
           "endDate": "2026-12-29",
           "organizerUrl": "https://kmol.cz/akce/knihostromek/",
-          "detailCheckedAt": "2026-12-21T02:11:01+01:00",
+          "detailCheckedAt": "2026-12-28T08:36:50+01:00",
           "addedAt": "2026-11-28T00:30:44+01:00"
         },
         {
@@ -5969,7 +5969,7 @@
           "description": "Vánoční salon Galerie Rubikon nabídne pestrý výběr výtvarného umění a autorské tvorby napříč různými uměleckými obory. Představí díla řady autorů, jejichž tvorba se vyznačuje…",
           "endDate": "2027-01-16",
           "organizerUrl": "https://www.galerierubikon.cz/",
-          "detailCheckedAt": "2026-12-21T02:11:01+01:00",
+          "detailCheckedAt": "2026-12-28T08:36:50+01:00",
           "addedAt": "2026-11-28T00:30:44+01:00"
         },
         {
@@ -6045,7 +6045,7 @@
           "description": "Před návštěvou doporučujeme ověřit provozní dobu Červeného kostela .",
           "endDate": "2027-01-07",
           "organizerUrl": "https://www.vkol.cz/udalosti-a-akce/hlas-stredoveku-antifonar-mistra-friedrichova-brevire",
-          "detailCheckedAt": "2026-12-21T02:11:01+01:00",
+          "detailCheckedAt": "2026-12-28T08:36:50+01:00",
           "addedAt": "2026-11-28T00:30:44+01:00"
         },
         {
@@ -6101,7 +6101,7 @@
           "description": "Přijďte zjistit, jak sluší zoo vánočně pohádkový kabát!Celý areál rozzáří sváteční výzdoba a atmosféru doplní tradiční české pohádky i tóny vánočních koled.Užijte si zimní…",
           "endDate": "2027-01-03",
           "organizerUrl": "https://www.zoo-olomouc.cz/index.php/pohadkova-zoo-1",
-          "detailCheckedAt": "2026-12-21T02:11:01+01:00",
+          "detailCheckedAt": "2026-12-28T08:36:50+01:00",
           "addedAt": "2026-11-28T00:30:44+01:00"
         },
         {
@@ -6139,7 +6139,7 @@
           "description": "Klid, pohoda, sváteční výzdoba a teplý punč – taková je zoo v zimě. Venku sice panuje chlad, ale v pavilonech je příjemně vytopeno. A…",
           "endDate": "2026-12-30",
           "organizerUrl": "https://www.zoo-olomouc.cz/vecerni-vanocni-prohlidky-1",
-          "detailCheckedAt": "2026-12-21T02:11:01+01:00",
+          "detailCheckedAt": "2026-12-28T08:36:50+01:00",
           "addedAt": "2026-11-28T00:30:44+01:00"
         },
         {
@@ -6158,7 +6158,7 @@
           "description": "Užijte si Olomouc mezi svátky z hladiny Moravy!",
           "endDate": "2026-12-31",
           "organizerUrl": "https://www.plavbyolomouc.cz",
-          "detailCheckedAt": "2026-12-21T02:11:01+01:00",
+          "detailCheckedAt": "2026-12-28T08:36:50+01:00",
           "addedAt": "2026-11-28T00:30:44+01:00"
         },
         {
@@ -6252,7 +6252,7 @@
           "url": "https://tourism.olomouc.eu/akce/odpoledne-s-pletenim-46/",
           "description": "Odpoledne s pletením v Červeném kostele nabízí prostor pro všechny, kteří rádi tvoří, chtějí se naučit něco nového nebo si jen užít příjemné chvíle…",
           "organizerUrl": "https://www.vkol.cz/udalosti-a-akce/odpoledne-s-pletenim-46",
-          "detailCheckedAt": "2026-12-21T02:11:01+01:00",
+          "detailCheckedAt": "2026-12-28T08:36:50+01:00",
           "endTime": "16:00",
           "addedAt": "2026-11-28T00:30:44+01:00"
         },
@@ -6329,7 +6329,7 @@
           "description": "Program není určen pro třídy, ale pro jednotlivce.",
           "endDate": "2027-04-30",
           "organizerUrl": "https://www.vkol.cz/udalosti-a-akce/literarni-klub-pro-maturanty",
-          "detailCheckedAt": "2026-12-21T02:11:01+01:00",
+          "detailCheckedAt": "2026-12-28T08:36:50+01:00",
           "addedAt": "2026-12-07T02:03:59+01:00"
         },
         {
@@ -6367,7 +6367,7 @@
           "description": "Klid, pohoda, sváteční výzdoba a teplý punč – taková je zoo v zimě. Venku sice panuje chlad, ale v pavilonech je příjemně vytopeno. A…",
           "endDate": "2027-01-03",
           "organizerUrl": "https://www.zoo-olomouc.cz/vecerni-vanocni-prohlidky-2",
-          "detailCheckedAt": "2026-12-21T02:11:01+01:00",
+          "detailCheckedAt": "2026-12-28T08:36:50+01:00",
           "addedAt": "2026-11-28T00:30:44+01:00"
         },
         {
@@ -6556,7 +6556,7 @@
           "url": "https://tourism.olomouc.eu/akce/novorocni-koncert-vecer-plny-tancu/",
           "description": "Bedřich Smetana Prodaná nevěsta, předehra k opeře",
           "organizerUrl": "https://www.mfo.cz/program/novorocni-koncert-vecer-plny-tancu-2/",
-          "detailCheckedAt": "2026-12-21T02:11:01+01:00",
+          "detailCheckedAt": "2026-12-28T08:36:50+01:00",
           "endTime": "11:30",
           "addedAt": "2026-11-28T00:30:44+01:00"
         },
@@ -8054,7 +8054,7 @@
           "url": "https://tourism.olomouc.eu/akce/lukas-abt-smireni/",
           "description": "Smíření aneb Schroth, Priessnitz, Weiss, Lux a paměť míst",
           "organizerUrl": "https://www.vkol.cz/udalosti-a-akce/lukas-abt-smireni",
-          "detailCheckedAt": "2026-12-21T02:11:01+01:00",
+          "detailCheckedAt": "2026-12-28T08:36:50+01:00",
           "endTime": "18:30",
           "addedAt": "2026-12-07T02:03:59+01:00"
         },
@@ -8867,7 +8867,7 @@
           "url": "https://tourism.olomouc.eu/akce/pribeh-kamene/",
           "description": "Přednáška o holocaustu, autorské čtení povídky z knihy Vůle žít, promítání dokumentu, beseda.",
           "organizerUrl": "https://www.vkol.cz/udalosti-a-akce/pribeh-kamene",
-          "detailCheckedAt": "2026-12-21T02:11:01+01:00",
+          "detailCheckedAt": "2026-12-28T08:36:50+01:00",
           "endTime": "18:15",
           "addedAt": "2026-11-29T02:03:27+01:00"
         },
@@ -8886,7 +8886,7 @@
           "url": "https://tourism.olomouc.eu/akce/richard-pachman-pribeh-kamene/",
           "description": "Pořad spisovatele a skladatele Richarda Pachmana k Mezinárodnímu dni památky obětem holocaustu, který volně navazuje na příběh Richardovy prababičky Olgy z knihy Tylda. V…",
           "organizerUrl": "https://www.vkol.cz/udalosti-a-akce/richard-pachman-pribeh-kamene",
-          "detailCheckedAt": "2026-12-21T02:11:01+01:00",
+          "detailCheckedAt": "2026-12-28T08:36:50+01:00",
           "endTime": "18:15",
           "addedAt": "2026-11-29T02:03:27+01:00"
         },
@@ -9493,7 +9493,7 @@
           "url": "https://tourism.olomouc.eu/akce/velikost-hudebnich-napadu-rukopis-genia/",
           "description": "Sergej Rachmaninov Koncert pro klavír a orchestr č. 2 c moll op. 18",
           "organizerUrl": "https://www.mfo.cz/program/velikost-hudebnich-napadu-rukopis-genia-2/",
-          "detailCheckedAt": "2026-12-21T02:11:01+01:00",
+          "detailCheckedAt": "2026-12-28T08:36:50+01:00",
           "endTime": "11:30",
           "addedAt": "2026-12-07T02:03:59+01:00"
         },
@@ -9512,7 +9512,7 @@
           "url": "https://tourism.olomouc.eu/akce/velikost-hudebnich-napadu-rukopis-genia-2/",
           "description": "Sergej Rachmaninov Koncert pro klavír a orchestr č. 2 c moll op. 18",
           "organizerUrl": "https://www.mfo.cz/program/velikost-hudebnich-napadu-rukopis-genia/",
-          "detailCheckedAt": "2026-12-21T02:16:04+01:00",
+          "detailCheckedAt": "2026-12-28T08:36:50+01:00",
           "endTime": "21:00",
           "addedAt": "2026-12-07T02:03:59+01:00"
         },
@@ -9701,7 +9701,7 @@
           "url": "https://tourism.olomouc.eu/akce/klasika-na-dosah/",
           "description": "Lowell Liebermann Koncert pro flétnu a orchestr č. 1 op. 39",
           "organizerUrl": "https://www.mfo.cz/program/klasika-na-dosah-2/",
-          "detailCheckedAt": "2026-12-21T02:16:04+01:00",
+          "detailCheckedAt": "2026-12-28T08:36:50+01:00",
           "endTime": "21:00",
           "addedAt": "2026-12-14T02:04:31+01:00"
         },
@@ -10061,7 +10061,7 @@
           "url": "https://tourism.olomouc.eu/akce/ruze-ve-meste-mezinarodni-odborna-konference-na-vystavisti-flora-olomouc/",
           "description": "Akce Výstaviště Flora Olomouc Růže ve městě",
           "organizerUrl": "https://akce.flora-ol.cz/ruze-ve-meste-mezinarodni-odborna-konference-na-vystavisti-flora-olomouc",
-          "detailCheckedAt": "2026-12-21T02:11:01+01:00",
+          "detailCheckedAt": "2026-12-28T08:36:50+01:00",
           "endTime": "16:00",
           "addedAt": "2026-12-21T02:11:01+01:00"
         },
@@ -10118,7 +10118,7 @@
           "url": "https://tourism.olomouc.eu/akce/komorni-vecer-s-vaclavem-hudeckem/",
           "description": "Václav Hudeček Vít Mužík (MFO) Radek Mattuš (MFO) Zsolt Hamar Komorní soubor MFO",
           "organizerUrl": "https://www.mfo.cz/program/komorni-vecer-s-vaclavem-hudeckem/",
-          "detailCheckedAt": "2026-12-21T02:11:01+01:00",
+          "detailCheckedAt": "2026-12-28T08:36:50+01:00",
           "endTime": "21:00",
           "addedAt": "2026-12-21T02:11:01+01:00"
         },
@@ -10137,7 +10137,7 @@
           "url": "https://tourism.olomouc.eu/akce/u-kocici-baziny-15/",
           "description": "V Kočičí bažině se tragédie potkává s groteskou, magie s realitou a smích s mrazením v zádech. Zkrátka taková irská pohádka pro dospělé –…",
           "organizerUrl": "https://divadlotramtarie.cz/inscenace/u-kocici-baziny/",
-          "detailCheckedAt": "2026-12-21T02:11:01+01:00",
+          "detailCheckedAt": "2026-12-28T08:36:50+01:00",
           "endTime": "21:00",
           "addedAt": "2026-12-21T02:11:01+01:00"
         },
@@ -10496,9 +10496,9 @@
           "topics": [],
           "url": "https://tourism.olomouc.eu/akce/proc-zeny-zabijeji-sve-muze-14/",
           "description": "Každé manželství má své problémy. A některé i své oběti. Černá vztahová komedie o ženách a manželském soužití, které může být někdy životu nebezpečné.…",
-          "endTime": "21:00",
           "organizerUrl": "https://divadlotramtarie.cz/inscenace/proc-zeny-zabijeji-sve-muze/",
           "detailCheckedAt": "2026-12-28T02:05:59+01:00",
+          "endTime": "21:00",
           "addedAt": "2026-12-28T02:05:59+01:00"
         },
         {
@@ -10515,14 +10515,14 @@
           "topics": [],
           "url": "https://tourism.olomouc.eu/akce/raduza-2/",
           "description": "Počátek profesionální dráhy této přední české písničkářky je již legendární. Jako pouliční umělkyni ji v roce 1993 objevila Zuzana Navarová, která ji představila širšímu…",
-          "endTime": "22:00",
           "organizerUrl": "https://jazztibet.cz/program/raduza-3",
           "detailCheckedAt": "2026-12-28T02:05:59+01:00",
+          "endTime": "22:00",
           "addedAt": "2026-12-28T02:05:59+01:00"
         }
       ],
-      "lastSuccess": "2026-12-28T02:05:59+01:00",
-      "lastAttempt": "2026-12-28T02:05:59+01:00",
+      "lastSuccess": "2026-12-28T08:36:50+01:00",
+      "lastAttempt": "2026-12-28T08:36:50+01:00",
       "error": false
     }
   }
