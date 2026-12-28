@@ -5439,6 +5439,113 @@
       "detailText": "Pořadatel uvádí noční koupání a potápění jako dobrovolnou část večera. Vítá věnce a oděvy inspirované slovanskou tradicí.",
       "url": "https://profundal.pl/wydarzenie/noc-swietojanska-w-bazie-profundal/",
       "addedAt": "2026-12-27T02:02:28+01:00"
+    },
+    {
+      "id": "projekty-brno-designlab-seznamte-se-2027-01-12",
+      "sourceId": "projekty-brno",
+      "title": "Designlab: Seznamte se",
+      "date": "2027-01-12",
+      "time": "17:00",
+      "city": "Brno",
+      "venue": "Designlab, Uměleckoprůmyslové muzeum, Husova 14",
+      "country": "CZ",
+      "scope": "cz",
+      "type": "Praktické dovednosti",
+      "topics": [
+        "prakticke",
+        "kurzy"
+      ],
+      "description": "Během tříhodinového seznámení s dílnou uvidíte, jak fungují 3D tiskárna, řezací plotr, termolis, šicí stroje a programovatelný vyšívací stroj. Na technologie a jejich použití se můžete ptát.",
+      "url": "https://moravska-galerie.cz/program/designlab-seznamte-se-16/",
+      "price": "200 Kč",
+      "admission": "Pro dospělé. Vstupenky přes GoOut do 16:00 v den dílny. Vstup služebním vchodem z boku budovy.",
+      "detailText": "Dílna představí také výrobu placek a fotokoutek.",
+      "addedAt": "2026-12-28T02:05:28+01:00"
+    },
+    {
+      "id": "projekty-brno-designlab-plotr-2027-01-19",
+      "sourceId": "projekty-brno",
+      "title": "Designlab: Plotr",
+      "date": "2027-01-19",
+      "time": "17:00",
+      "city": "Brno",
+      "venue": "Designlab, Uměleckoprůmyslové muzeum, Husova 14",
+      "country": "CZ",
+      "scope": "cz",
+      "type": "Praktické dovednosti",
+      "topics": [
+        "prakticke",
+        "kurzy"
+      ],
+      "description": "Pod vedením lektora si připravíte vlastní obrázek nebo nápis, vyřežete jej plotrem z nažehlovací fólie a použijete jako potisk na textil.",
+      "url": "https://moravska-galerie.cz/program/designlab-plotr-18/",
+      "price": "200 Kč",
+      "admission": "Pro dospělé. Vstupenky přes GoOut do 16:00 v den dílny. Vstup služebním vchodem z boku budovy. Přineste si vlastní kousek textilu.",
+      "detailText": "Jednoduchou plátěnou tašku lze koupit i na místě.",
+      "addedAt": "2026-12-28T02:05:28+01:00"
+    },
+    {
+      "id": "projekty-brno-designlab-siti-2027-01-26",
+      "sourceId": "projekty-brno",
+      "title": "Designlab: Šití",
+      "date": "2027-01-26",
+      "time": "17:00",
+      "city": "Brno",
+      "venue": "Designlab, Uměleckoprůmyslové muzeum, Husova 14",
+      "country": "CZ",
+      "scope": "cz",
+      "type": "Praktické dovednosti",
+      "topics": [
+        "prakticke",
+        "kurzy"
+      ],
+      "description": "S pomocí lektorky si vyzkoušíte klasický šicí stroj i overlock a procvičíte základy šití. Dílnu lze využít také k práci na vlastním projektu.",
+      "url": "https://moravska-galerie.cz/program/designlab-siti-19/",
+      "price": "200 Kč",
+      "admission": "Pro dospělé. Vstupenky přes GoOut do 16:00 v den dílny. Vstup služebním vchodem z boku budovy. Textil na vlastní projekt si přineste.",
+      "detailText": "Na zkoušení dostanete vzorek plátna a nitě.",
+      "addedAt": "2026-12-28T02:05:28+01:00"
+    },
+    {
+      "id": "projekty-brno-meet-jako-brno-unor-2027-02-08",
+      "sourceId": "projekty-brno",
+      "title": "meet jako brno: february 2027",
+      "date": "2027-02-08",
+      "time": "17:00",
+      "city": "Brno",
+      "venue": "Kabinet MÚZ, Sukova 4",
+      "country": "CZ",
+      "scope": "cz",
+      "type": "Projekty a komunita",
+      "topics": [
+        "projekty",
+        "debaty"
+      ],
+      "description": "Večer propojí krátká vystoupení a prezentace se skupinovými rozhovory a volným seznamováním. Přednášková část začíná v 17:30.",
+      "url": "https://www.meetjakobrno.cz/event-details/meet-jako-brno-february-2027-1",
+      "price": "Zdarma",
+      "admission": "Vstupenku si rezervujte předem. Registrace na místě je možná jen při volné kapacitě.",
+      "addedAt": "2026-12-28T02:05:28+01:00"
+    },
+    {
+      "id": "projekty-brno-gamedev-area-meetup-86-2027-02-23",
+      "sourceId": "projekty-brno",
+      "title": "GameDev Area Meetup #86",
+      "date": "2027-02-23",
+      "time": "18:30",
+      "city": "Brno",
+      "venue": "Music Lab, Opletalova 1",
+      "country": "CZ",
+      "scope": "cz",
+      "type": "Projekty a komunita",
+      "topics": [
+        "projekty",
+        "debaty"
+      ],
+      "description": "Na neformálním setkání vývojářů her se sdílejí zkušenosti a rozebírá, co se na dokončených projektech podařilo a co se při vývoji naučili. Pořadatel chystá přednášku nebo diskusi a téma upřesní před akcí.",
+      "url": "https://gda.network/en/events/247-gamedev-area-meetup-86/",
+      "price": "Zdarma",
+      "addedAt": "2026-12-28T02:05:28+01:00"
     }
   ],
   "failures": [
