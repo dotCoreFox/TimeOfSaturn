@@ -2647,8 +2647,8 @@
         }
       ],
       "lastSuccess": "2026-12-28T08:36:50+01:00",
-      "lastAttempt": "2026-12-28T08:36:50+01:00",
-      "error": false
+      "lastAttempt": "2026-12-29T08:50:07+01:00",
+      "error": true
     },
     "jic": {
       "events": [
@@ -2761,8 +2761,8 @@
           "addedAt": "2026-12-21T02:11:01+01:00"
         }
       ],
-      "lastSuccess": "2026-12-28T08:36:50+01:00",
-      "lastAttempt": "2026-12-28T08:36:50+01:00",
+      "lastSuccess": "2026-12-29T08:50:07+01:00",
+      "lastAttempt": "2026-12-29T08:50:07+01:00",
       "error": false
     },
     "kumst": {
@@ -2822,8 +2822,8 @@
           "addedAt": "2026-12-01T17:52:53+01:00"
         }
       ],
-      "lastSuccess": "2026-12-28T08:36:50+01:00",
-      "lastAttempt": "2026-12-28T08:36:50+01:00",
+      "lastSuccess": "2026-12-29T08:50:07+01:00",
+      "lastAttempt": "2026-12-29T08:50:07+01:00",
       "error": false
     },
     "nicom": {
@@ -2949,8 +2949,8 @@
           "addedAt": "2026-12-04T02:37:38+01:00"
         }
       ],
-      "lastSuccess": "2026-12-28T08:36:50+01:00",
-      "lastAttempt": "2026-12-28T08:36:50+01:00",
+      "lastSuccess": "2026-12-29T08:50:07+01:00",
+      "lastAttempt": "2026-12-29T08:50:07+01:00",
       "error": false
     },
     "sono": {
@@ -3792,14 +3792,14 @@
           "addedAt": "2026-12-15T20:56:10+01:00"
         }
       ],
-      "lastSuccess": "2026-12-28T08:36:50+01:00",
-      "lastAttempt": "2026-12-28T08:36:50+01:00",
+      "lastSuccess": "2026-12-29T08:50:07+01:00",
+      "lastAttempt": "2026-12-29T08:50:07+01:00",
       "error": false
     },
     "light-move": {
       "events": [],
-      "lastSuccess": "2026-12-28T08:36:50+01:00",
-      "lastAttempt": "2026-12-28T08:36:50+01:00",
+      "lastSuccess": "2026-12-29T08:50:07+01:00",
+      "lastAttempt": "2026-12-29T08:50:07+01:00",
       "error": false
     },
     "torchlight": {
@@ -3823,8 +3823,8 @@
           "addedAt": "2026-11-27T22:31:59+01:00"
         }
       ],
-      "lastSuccess": "2026-12-28T08:36:50+01:00",
-      "lastAttempt": "2026-12-28T08:36:50+01:00",
+      "lastSuccess": "2026-12-29T08:50:07+01:00",
+      "lastAttempt": "2026-12-29T08:50:07+01:00",
       "error": false
     },
     "up-helly-aa": {
@@ -3848,8 +3848,8 @@
           "addedAt": "2026-11-27T22:31:59+01:00"
         }
       ],
-      "lastSuccess": "2026-12-28T08:36:50+01:00",
-      "lastAttempt": "2026-12-28T08:36:50+01:00",
+      "lastSuccess": "2026-12-29T08:50:07+01:00",
+      "lastAttempt": "2026-12-29T08:50:07+01:00",
       "error": false
     },
     "amsterdam-light": {
@@ -3874,8 +3874,8 @@
           "addedAt": "2026-11-27T22:31:59+01:00"
         }
       ],
-      "lastSuccess": "2026-12-28T08:36:50+01:00",
-      "lastAttempt": "2026-12-28T08:36:50+01:00",
+      "lastSuccess": "2026-12-29T08:50:07+01:00",
+      "lastAttempt": "2026-12-29T08:50:07+01:00",
       "error": false
     },
     "fablab": {
@@ -4177,8 +4177,8 @@
           "addedAt": "2026-12-27T02:03:01+01:00"
         }
       ],
-      "lastSuccess": "2026-12-28T08:36:50+01:00",
-      "lastAttempt": "2026-12-28T08:36:50+01:00",
+      "lastSuccess": "2026-12-29T08:50:07+01:00",
+      "lastAttempt": "2026-12-29T08:50:07+01:00",
       "error": false
     },
     "gopas": {
@@ -4244,14 +4244,14 @@
           "addedAt": "2026-11-27T23:12:20+01:00"
         }
       ],
-      "lastSuccess": "2026-12-28T08:36:50+01:00",
-      "lastAttempt": "2026-12-28T08:36:50+01:00",
+      "lastSuccess": "2026-12-29T08:50:07+01:00",
+      "lastAttempt": "2026-12-29T08:50:07+01:00",
       "error": false
     },
     "wianki": {
       "events": [],
-      "lastSuccess": "2026-12-28T08:36:50+01:00",
-      "lastAttempt": "2026-12-28T08:36:50+01:00",
+      "lastSuccess": "2026-12-29T08:50:07+01:00",
+      "lastAttempt": "2026-12-29T08:50:07+01:00",
       "error": false
     },
     "pisklata": {
@@ -4276,8 +4276,8 @@
           "addedAt": "2026-12-08T12:30:27+01:00"
         }
       ],
-      "lastSuccess": "2026-12-28T08:36:50+01:00",
-      "lastAttempt": "2026-12-28T08:36:50+01:00",
+      "lastSuccess": "2026-12-29T08:50:07+01:00",
+      "lastAttempt": "2026-12-29T08:50:07+01:00",
       "error": false
     },
     "bad-reputation": {
@@ -4847,8 +4847,8 @@
           "addedAt": "2026-11-27T23:12:20+01:00"
         }
       ],
-      "lastSuccess": "2026-12-28T08:36:50+01:00",
-      "lastAttempt": "2026-12-28T08:36:50+01:00",
+      "lastSuccess": "2026-12-29T08:50:07+01:00",
+      "lastAttempt": "2026-12-29T08:50:07+01:00",
       "error": false
     },
     "predator": {
@@ -4944,8 +4944,8 @@
           "addedAt": "2026-11-27T23:12:20+01:00"
         }
       ],
-      "lastSuccess": "2026-12-28T08:36:50+01:00",
-      "lastAttempt": "2026-12-28T08:36:50+01:00",
+      "lastSuccess": "2026-12-29T08:50:07+01:00",
+      "lastAttempt": "2026-12-29T08:50:07+01:00",
       "error": false
     },
     "spartan-cz": {
@@ -5005,8 +5005,8 @@
           "addedAt": "2026-12-15T20:56:10+01:00"
         }
       ],
-      "lastSuccess": "2026-12-28T08:36:50+01:00",
-      "lastAttempt": "2026-12-28T08:36:50+01:00",
+      "lastSuccess": "2026-12-29T08:50:07+01:00",
+      "lastAttempt": "2026-12-29T08:50:07+01:00",
       "error": false
     },
     "spartan-sk": {
@@ -5104,8 +5104,8 @@
           "addedAt": "2026-11-27T23:12:23+01:00"
         }
       ],
-      "lastSuccess": "2026-12-28T08:36:50+01:00",
-      "lastAttempt": "2026-12-28T08:36:50+01:00",
+      "lastSuccess": "2026-12-29T08:50:07+01:00",
+      "lastAttempt": "2026-12-29T08:50:07+01:00",
       "error": false
     },
     "naucmese": {
@@ -5529,8 +5529,8 @@
           "addedAt": "2026-12-27T02:03:01+01:00"
         }
       ],
-      "lastSuccess": "2026-12-28T08:36:50+01:00",
-      "lastAttempt": "2026-12-28T08:36:50+01:00",
+      "lastSuccess": "2026-12-29T08:50:07+01:00",
+      "lastAttempt": "2026-12-29T08:50:07+01:00",
       "error": false
     },
     "olomouc-tourism": {
@@ -6200,25 +6200,6 @@
           "addedAt": "2026-12-15T20:56:10+01:00"
         },
         {
-          "id": "olomouc-tourism-495b251a370b883183",
-          "sourceId": "olomouc-tourism",
-          "title": "Budapešť 1957",
-          "date": "2026-12-28",
-          "time": "20:00",
-          "city": "Olomouc",
-          "venue": "Minikino Čekárna",
-          "country": "CZ",
-          "scope": "cz",
-          "type": "Kino",
-          "topics": [],
-          "url": "https://tourism.olomouc.eu/akce/budapest-1957-3/",
-          "description": "Rok po brutálně potlačeném povstání proti komunistickému režimu se svět mladého židovského chlapce Andora obrací vzhůru nohama. Zatímco se ubité Maďarsko připravuje na okázalé…",
-          "organizerUrl": "https://cekarnaolomouc.cz/produkt/budapest-1957-2/",
-          "detailCheckedAt": "2026-12-24T07:55:33+01:00",
-          "endTime": "22:00",
-          "addedAt": "2026-12-01T17:52:53+01:00"
-        },
-        {
           "id": "olomouc-tourism-6d54f9ea612581608d",
           "sourceId": "olomouc-tourism",
           "title": "Primetime",
@@ -6295,6 +6276,24 @@
           "addedAt": "2026-12-19T06:51:01+01:00"
         },
         {
+          "id": "olomouc-tourism-35bbae8dcc08a7618a",
+          "sourceId": "olomouc-tourism",
+          "title": "Grilování se šéfem!",
+          "date": "2026-12-31",
+          "time": "11:00",
+          "city": "Olomouc",
+          "venue": "Olomoucké Poděbrady, restaurace Terasa",
+          "country": "CZ",
+          "scope": "cz",
+          "type": "Ostatní",
+          "topics": [],
+          "url": "https://tourism.olomouc.eu/akce/grilovani-se-sefem/",
+          "description": "Ani letos nebudeme měnit to, co funguje. Na konci roku se na vás těšíme na tradičním Grilování se šéfem! Za gril se 31. 12.…",
+          "endTime": "17:00",
+          "detailCheckedAt": "2026-12-29T08:50:07+01:00",
+          "addedAt": "2026-12-29T08:50:07+01:00"
+        },
+        {
           "id": "olomouc-tourism-d4f7dc121bcc33aeab",
           "sourceId": "olomouc-tourism",
           "title": "Bruslení veřejnosti",
@@ -6312,6 +6311,24 @@
           "detailCheckedAt": "2026-12-26T07:54:40+01:00",
           "endTime": "15:00",
           "addedAt": "2026-12-19T06:51:01+01:00"
+        },
+        {
+          "id": "olomouc-tourism-49acf697f3a4e1f66b",
+          "sourceId": "olomouc-tourism",
+          "title": "Novoroční kýta & čočkovka",
+          "date": "2027-01-01",
+          "time": "10:00",
+          "city": "Olomouc",
+          "venue": "Olomoucké Poděbrady, restaurace Terasa",
+          "country": "CZ",
+          "scope": "cz",
+          "type": "Ostatní",
+          "topics": [],
+          "url": "https://tourism.olomouc.eu/akce/novorocni-kyta-cockovka/",
+          "description": "Začněte rok 2027 pěkně zhurta – a hlavně s plným břichem!",
+          "endTime": "17:00",
+          "detailCheckedAt": "2026-12-29T08:50:07+01:00",
+          "addedAt": "2026-12-29T08:50:07+01:00"
         },
         {
           "id": "olomouc-tourism-2b251e5453d8c2bd6d",
@@ -6787,25 +6804,6 @@
           "detailCheckedAt": "2026-12-24T07:55:33+01:00",
           "endTime": "21:00",
           "addedAt": "2026-11-28T00:30:44+01:00"
-        },
-        {
-          "id": "olomouc-tourism-fdd32ae9f4c0880e33",
-          "sourceId": "olomouc-tourism",
-          "title": "Club Kid",
-          "date": "2027-01-08",
-          "time": "20:00",
-          "city": "Olomouc",
-          "venue": "Minikino Čekárna",
-          "country": "CZ",
-          "scope": "cz",
-          "type": "Kino",
-          "topics": [],
-          "url": "https://tourism.olomouc.eu/akce/club-kid-2/",
-          "description": "Newyorská queer party scéna nikdy nespí. Její bývalý král Peter se ovšem jednoho dne probudí do reality, na kterou ho rozhodně nikdo nepřipravil: zjistí,…",
-          "organizerUrl": "https://cekarnaolomouc.cz/produkt/club-kid/",
-          "detailCheckedAt": "2026-12-24T02:10:00+01:00",
-          "endTime": "22:00",
-          "addedAt": "2026-12-24T02:10:00+01:00"
         },
         {
           "id": "olomouc-tourism-f2344398bbebf50d2c",
@@ -7447,7 +7445,7 @@
           "url": "https://tourism.olomouc.eu/akce/ms-word-5/",
           "description": "Vzdělávací kurz pro mírně pokročilé (nutnost umět ovládat a používat PC).",
           "organizerUrl": "https://kmol.cz/akce/ms-word/",
-          "detailCheckedAt": "2026-12-22T08:12:13+01:00",
+          "detailCheckedAt": "2026-12-29T08:50:07+01:00",
           "endTime": "17:00",
           "addedAt": "2026-12-22T08:12:13+01:00"
         },
@@ -8016,7 +8014,7 @@
           "url": "https://tourism.olomouc.eu/akce/prace-se-soubory-5/",
           "description": "Základní seznámení se soubory a složkami. Kopírování, přesuny, vytváření složek a jejich úpravy.",
           "organizerUrl": "https://kmol.cz/akce/prace-se-soubory/",
-          "detailCheckedAt": "2026-12-22T08:12:13+01:00",
+          "detailCheckedAt": "2026-12-29T08:50:07+01:00",
           "endTime": "13:30",
           "addedAt": "2026-12-22T08:12:13+01:00"
         },
@@ -8301,7 +8299,7 @@
           "url": "https://tourism.olomouc.eu/akce/ms-excel-5/",
           "description": "Vzdělávací kurz pro mírně pokročilé (nutnost umět ovládat a používat PC).",
           "organizerUrl": "https://kmol.cz/akce/ms-excel/",
-          "detailCheckedAt": "2026-12-22T08:12:13+01:00",
+          "detailCheckedAt": "2026-12-29T08:50:07+01:00",
           "endTime": "17:00",
           "addedAt": "2026-12-22T08:12:13+01:00"
         },
@@ -8325,7 +8323,7 @@
           "addedAt": "2026-12-16T12:59:36+01:00"
         },
         {
-          "id": "olomouc-tourism-80cd28bcc2703732a0",
+          "id": "olomouc-tourism-56fd945326e8e4ae44",
           "sourceId": "olomouc-tourism",
           "title": "Club Kid",
           "date": "2027-01-22",
@@ -8336,12 +8334,12 @@
           "scope": "cz",
           "type": "Kino",
           "topics": [],
-          "url": "https://tourism.olomouc.eu/akce/club-kid-4/",
+          "url": "https://tourism.olomouc.eu/akce/club-kid-2/",
           "description": "Newyorská queer party scéna nikdy nespí. Její bývalý král Peter se ovšem jednoho dne probudí do reality, na kterou ho rozhodně nikdo nepřipravil: zjistí,…",
-          "organizerUrl": "https://cekarnaolomouc.cz/produkt/club-kid-2/",
-          "detailCheckedAt": "2026-12-24T02:10:00+01:00",
           "endTime": "19:00",
-          "addedAt": "2026-12-24T02:10:00+01:00"
+          "organizerUrl": "https://cekarnaolomouc.cz/produkt/club-kid-2/",
+          "detailCheckedAt": "2026-12-29T08:50:07+01:00",
+          "addedAt": "2026-12-29T08:50:07+01:00"
         },
         {
           "id": "olomouc-tourism-3bbd2106730e7b3dbc",
@@ -8848,7 +8846,7 @@
           "url": "https://tourism.olomouc.eu/akce/vyhledavani-na-internetu-3/",
           "description": "Základní vyhledávání informací na internetu. Internetové vyhledávače a na co si dávat pozor.",
           "organizerUrl": "https://kmol.cz/akce/vyhledavani-na-internetu/",
-          "detailCheckedAt": "2026-12-22T08:12:13+01:00",
+          "detailCheckedAt": "2026-12-29T08:50:07+01:00",
           "endTime": "13:30",
           "addedAt": "2026-12-22T08:12:13+01:00"
         },
@@ -9113,7 +9111,7 @@
           "url": "https://tourism.olomouc.eu/akce/digitalni-sluzby-statu-5/",
           "description": "Vzdělávací kurz pro mírně pokročilé (nutnost umět ovládat PC).",
           "organizerUrl": "https://kmol.cz/akce/digitalni-sluzby-statu/",
-          "detailCheckedAt": "2026-12-22T08:12:13+01:00",
+          "detailCheckedAt": "2026-12-29T08:50:07+01:00",
           "endTime": "17:00",
           "addedAt": "2026-12-22T08:12:13+01:00"
         },
@@ -9173,25 +9171,6 @@
           "detailCheckedAt": "2026-12-26T07:54:40+01:00",
           "endTime": "21:00",
           "addedAt": "2026-12-01T17:52:53+01:00"
-        },
-        {
-          "id": "olomouc-tourism-1337ddcad95f62d276",
-          "sourceId": "olomouc-tourism",
-          "title": "Cizinec",
-          "date": "2027-01-29",
-          "time": "20:00",
-          "city": "Olomouc",
-          "venue": "Minikino Čekárna",
-          "country": "CZ",
-          "scope": "cz",
-          "type": "Kino",
-          "topics": [],
-          "url": "https://tourism.olomouc.eu/akce/cizinec-6/",
-          "description": "Nic mě nepoutá ke společnosti, jejíž základní pravidla neuznávám. Na pohřbu své maminky neplakal, hned druhý den šel do kina. Pár dní poté Meursault…",
-          "organizerUrl": "https://cekarnaolomouc.cz/produkt/cizinec-kopirovat/",
-          "detailCheckedAt": "2026-12-24T02:10:00+01:00",
-          "endTime": "22:00",
-          "addedAt": "2026-12-24T02:10:00+01:00"
         },
         {
           "id": "olomouc-tourism-0c5142f4664fcfc4b7",
@@ -9664,7 +9643,7 @@
           "url": "https://tourism.olomouc.eu/akce/ovladani-pc-6/",
           "description": "Základní seznámení s ovládáním počítače a operačním systémem (klávesnice, myš, plocha, práce s okny).",
           "organizerUrl": "https://kmol.cz/program/",
-          "detailCheckedAt": "2026-12-22T08:12:13+01:00",
+          "detailCheckedAt": "2026-12-29T08:50:07+01:00",
           "endTime": "13:30",
           "addedAt": "2026-12-22T08:12:13+01:00"
         },
@@ -10519,10 +10498,45 @@
           "detailCheckedAt": "2026-12-28T02:05:59+01:00",
           "endTime": "22:00",
           "addedAt": "2026-12-28T02:05:59+01:00"
+        },
+        {
+          "id": "olomouc-tourism-33847bd31561e0339e",
+          "sourceId": "olomouc-tourism",
+          "title": "Digitální služby státu",
+          "date": "2027-02-26",
+          "time": "15:00",
+          "city": "Olomouc",
+          "venue": "Náměstí republiky 1, edukační centrum",
+          "country": "CZ",
+          "scope": "cz",
+          "type": "Debaty a přednášky",
+          "topics": [],
+          "url": "https://tourism.olomouc.eu/akce/digitalni-sluzby-statu-6/",
+          "description": "Vzdělávací kurz pro mírně pokročilé (nutnost umět ovládat PC).",
+          "endTime": "17:00",
+          "organizerUrl": "https://kmol.cz/program/",
+          "detailCheckedAt": "2026-12-29T08:50:07+01:00",
+          "addedAt": "2026-12-29T08:50:07+01:00"
+        },
+        {
+          "id": "olomouc-tourism-1b204579d02bcf9437",
+          "sourceId": "olomouc-tourism",
+          "title": "Ošklivec",
+          "date": "2027-02-26",
+          "time": "19:00",
+          "city": "Olomouc",
+          "venue": "",
+          "country": "CZ",
+          "scope": "cz",
+          "type": "Divadlo",
+          "topics": [],
+          "url": "https://tourism.olomouc.eu/akce/osklivec-23/",
+          "description": "",
+          "addedAt": "2026-12-29T08:50:07+01:00"
         }
       ],
-      "lastSuccess": "2026-12-28T08:36:50+01:00",
-      "lastAttempt": "2026-12-28T08:36:50+01:00",
+      "lastSuccess": "2026-12-29T08:50:07+01:00",
+      "lastAttempt": "2026-12-29T08:50:07+01:00",
       "error": false
     }
   }

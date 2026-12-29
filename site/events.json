@@ -1266,7 +1266,7 @@
       "category": "Činohra",
       "url": "https://www.ndbrno.cz/program/improvozovna-3/",
       "cancelled": false,
-      "ticket": "",
+      "ticket": "4635436",
       "show": "improvozovna",
       "missing": false
     },
@@ -1526,7 +1526,7 @@
       "category": "Činohra",
       "url": "https://www.ndbrno.cz/program/happy-hour-2/",
       "cancelled": false,
-      "ticket": "4209453",
+      "ticket": "",
       "show": "happy hour (všichni tady zemřeme!)",
       "missing": false
     },
@@ -1581,9 +1581,45 @@
       "ticket": "4707064",
       "show": "improvozovna",
       "missing": false
+    },
+    {
+      "id": "503564a28eaeb15bd4e2",
+      "date": "2027-01-11",
+      "time": "19:00",
+      "title": "Déšť",
+      "venue": "Mahenovo divadlo - Malá scéna",
+      "category": "Činohra",
+      "url": "https://www.ndbrno.cz/program/dest-3/",
+      "cancelled": false,
+      "ticket": "",
+      "show": "déšť",
+      "missing": false
+    },
+    {
+      "id": "05847fa5116f441d36b5",
+      "date": "2027-01-11",
+      "time": "19:00",
+      "title": "Matka",
+      "venue": "divadlo Reduta",
+      "category": "Činohra",
+      "url": "https://www.ndbrno.cz/program/matka-7/",
+      "cancelled": false,
+      "ticket": "4439580",
+      "show": "matka",
+      "missing": false
     }
   ],
   "feed": [
+    {
+      "kind": "new",
+      "event": "503564a28eaeb15bd4e2",
+      "at": "2026-12-29T08:49:13+01:00"
+    },
+    {
+      "kind": "new",
+      "event": "05847fa5116f441d36b5",
+      "at": "2026-12-29T08:49:13+01:00"
+    },
     {
       "kind": "new",
       "event": "2c9c822a81284cd119ae",
@@ -2183,9 +2219,9 @@
       "at": "2026-11-27T19:04:02+01:00"
     }
   ],
-  "lastSuccess": "2026-12-28T08:36:43+01:00",
-  "lastAttempt": "2026-12-28T08:36:43+01:00",
+  "lastSuccess": "2026-12-29T08:49:13+01:00",
+  "lastAttempt": "2026-12-29T08:49:13+01:00",
   "error": false,
-  "fromDate": "2026-12-28",
-  "throughDate": "2027-01-10"
+  "fromDate": "2026-12-29",
+  "throughDate": "2027-01-11"
 }
