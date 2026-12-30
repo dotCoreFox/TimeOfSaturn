@@ -58,7 +58,8 @@
     "lazebník sevillský": "Kdo by neznal Figara, holiče, co vám nejen obstará krásný účes, ale ochotně pomůže i v případě milostných…",
     "kouzelný svět opery - program pro mateřské školy": "Děti se během hravého workshopu seznámí s pojmy opera a divadlo i s některými divadelními profesemi a vyzkoušejí…",
     "happy hour (všichni tady zemřeme!)": "Co chcete? Jste autentičtí? Máte kontrolu nad svým životem? Líbí se vám vaše tělo? Pracujete na sobě? A…",
-    "štěpán rak & hosté": "V programu Rak a Rak zazní úryvky barokní hudby Ivana Jelínka pro sólovou kytaru, loutnová hudba dávných mistrů,…"
+    "štěpán rak & hosté": "V programu Rak a Rak zazní úryvky barokní hudby Ivana Jelínka pro sólovou kytaru, loutnová hudba dávných mistrů,…",
+    "krok za oponu s operním orchestrem": "Operní orchestr se při představení schovává v tzv. díře neboli orchestřišti. Teď máme mimořádnou příležitost si ho užít…"
   },
   "events": [
     {
@@ -1266,7 +1267,7 @@
       "category": "Činohra",
       "url": "https://www.ndbrno.cz/program/improvozovna-3/",
       "cancelled": false,
-      "ticket": "4635436",
+      "ticket": "",
       "show": "improvozovna",
       "missing": false
     },
@@ -1292,7 +1293,7 @@
       "category": "Opera",
       "url": "https://www.ndbrno.cz/program/netopyr-7/",
       "cancelled": false,
-      "ticket": "4223644",
+      "ticket": "",
       "show": "netopýr",
       "missing": false
     },
@@ -1305,7 +1306,7 @@
       "category": "Činohra",
       "url": "https://www.ndbrno.cz/program/sluha/",
       "cancelled": false,
-      "ticket": "4410419",
+      "ticket": "",
       "show": "sluha dvou pánů",
       "missing": false
     },
@@ -1607,9 +1608,63 @@
       "ticket": "4439580",
       "show": "matka",
       "missing": false
+    },
+    {
+      "id": "0d4168986801947ec784",
+      "date": "2027-01-12",
+      "time": "11:00",
+      "title": "Krok za oponu s operním orchestrem",
+      "venue": "Janáčkovo divadlo",
+      "category": "Opera",
+      "url": "https://www.ndbrno.cz/program/krok-za-oponu-s-orchestrem/",
+      "cancelled": false,
+      "ticket": "",
+      "show": "krok za oponu s operním orchestrem",
+      "missing": false
+    },
+    {
+      "id": "100190fd96f3e376bb5d",
+      "date": "2027-01-12",
+      "time": "19:00",
+      "title": "Krásná Anne‑Marie",
+      "venue": "Mahenovo divadlo - Malá scéna",
+      "category": "Činohra",
+      "url": "https://www.ndbrno.cz/program/krasna-anne-marie-4/",
+      "cancelled": false,
+      "ticket": "",
+      "show": "krásná anne‑marie",
+      "missing": false
+    },
+    {
+      "id": "9a29ff466c4f5675650c",
+      "date": "2027-01-12",
+      "time": "19:00",
+      "title": "Lidovky jdou do řiti",
+      "venue": "divadlo Reduta",
+      "category": "Činohra",
+      "url": "https://www.ndbrno.cz/program/lidovky-3/",
+      "cancelled": false,
+      "ticket": "4443844",
+      "show": "lidovky jdou do řiti",
+      "missing": false
     }
   ],
   "feed": [
+    {
+      "kind": "new",
+      "event": "0d4168986801947ec784",
+      "at": "2026-12-30T08:30:00+01:00"
+    },
+    {
+      "kind": "new",
+      "event": "100190fd96f3e376bb5d",
+      "at": "2026-12-30T08:30:00+01:00"
+    },
+    {
+      "kind": "new",
+      "event": "9a29ff466c4f5675650c",
+      "at": "2026-12-30T08:30:00+01:00"
+    },
     {
       "kind": "new",
       "event": "503564a28eaeb15bd4e2",
@@ -2219,9 +2274,9 @@
       "at": "2026-11-27T19:04:02+01:00"
     }
   ],
-  "lastSuccess": "2026-12-29T08:49:13+01:00",
-  "lastAttempt": "2026-12-29T08:49:13+01:00",
+  "lastSuccess": "2026-12-30T08:30:00+01:00",
+  "lastAttempt": "2026-12-30T08:30:00+01:00",
   "error": false,
-  "fromDate": "2026-12-29",
-  "throughDate": "2027-01-11"
+  "fromDate": "2026-12-30",
+  "throughDate": "2027-01-12"
 }
