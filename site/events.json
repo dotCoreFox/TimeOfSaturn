@@ -1527,7 +1527,7 @@
       "category": "Činohra",
       "url": "https://www.ndbrno.cz/program/happy-hour-2/",
       "cancelled": false,
-      "ticket": "4209453",
+      "ticket": "",
       "show": "happy hour (všichni tady zemřeme!)",
       "missing": false
     },
@@ -2310,8 +2310,8 @@
       "at": "2026-11-27T19:04:02+01:00"
     }
   ],
-  "lastSuccess": "2026-12-31T02:09:53+01:00",
-  "lastAttempt": "2026-12-31T02:09:53+01:00",
+  "lastSuccess": "2026-12-31T08:34:25+01:00",
+  "lastAttempt": "2026-12-31T08:34:25+01:00",
   "error": false,
   "fromDate": "2026-12-31",
   "throughDate": "2027-01-13"
