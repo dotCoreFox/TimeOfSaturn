@@ -3,114 +3,6 @@
     "go-to-brno": {
       "events": [
         {
-          "id": "go-to-brno-0a49eb069d5fe0be6c",
-          "sourceId": "go-to-brno",
-          "title": "ViK!NG",
-          "date": "2026-12-30",
-          "time": "18:00",
-          "city": "Brno",
-          "venue": "Městské divadlo Brno",
-          "country": "CZ",
-          "scope": "cz",
-          "type": "Ostatní",
-          "topics": [],
-          "url": "https://www.gotobrno.cz/akce/vikng/",
-          "description": "Dobrodružný rodinný muzikál, světová premiéra!",
-          "organizerUrl": "",
-          "cancelled": false,
-          "addedAt": "2026-12-19T06:51:01+01:00"
-        },
-        {
-          "id": "go-to-brno-ed5f20acd1beca896d",
-          "sourceId": "go-to-brno",
-          "title": "Drákula",
-          "date": "2026-12-30",
-          "time": "19:00",
-          "city": "Brno",
-          "venue": "Městské divadlo Brno",
-          "country": "CZ",
-          "scope": "cz",
-          "type": "Ostatní",
-          "topics": [],
-          "url": "https://www.gotobrno.cz/akce/drakula/",
-          "description": "Česká premiéra děsuplné komedie pro diváky s jakoukoli krevní skupinou!",
-          "organizerUrl": "",
-          "cancelled": false,
-          "addedAt": "2026-12-19T06:51:01+01:00"
-        },
-        {
-          "id": "go-to-brno-a0204dec4a8953c981",
-          "sourceId": "go-to-brno",
-          "title": "Fellnerův Helmer a Helmerův Fellner – záměnová komedie",
-          "date": "2026-12-30",
-          "time": "19:00",
-          "city": "Brno",
-          "venue": "Mahenovo divadlo – Národní divadlo Brno",
-          "country": "CZ",
-          "scope": "cz",
-          "type": "Ostatní",
-          "topics": [],
-          "url": "https://www.gotobrno.cz/akce/fellneruv-helmer-a-helmeruv-fellner/",
-          "description": "Architekt Fellner vypadá úplně jako jeho kolega Helmer, jen s knírem. A architekt Helmer vypadá úplně jako jeho kolega Fellner, jen s plnovousem. Toho…",
-          "organizerUrl": "https://www.ndbrno.cz/cinohra/fellneruv-helmer-a-helmeruv-fellner/",
-          "cancelled": false,
-          "addedAt": "2026-12-19T06:51:01+01:00"
-        },
-        {
-          "id": "go-to-brno-224c73195d999462aa",
-          "sourceId": "go-to-brno",
-          "title": "Improvozovna",
-          "date": "2026-12-30",
-          "time": "19:00",
-          "city": "Brno",
-          "venue": "Reduta",
-          "country": "CZ",
-          "scope": "cz",
-          "type": "Ostatní",
-          "topics": [],
-          "url": "https://www.gotobrno.cz/akce/improvozovna/",
-          "description": "Příští zastávka…Improvozovna! Adrenalin, vzrušení i průtrž mračen v obličeji vás čekají v našem improvizačního seriálu. Mnoha jevišti ostřílení umělci i umělkyně vám názorně…",
-          "organizerUrl": "https://www.ndbrno.cz/cinohra/improvozovna/",
-          "cancelled": false,
-          "addedAt": "2026-12-19T06:51:01+01:00"
-        },
-        {
-          "id": "go-to-brno-baa866f3c007c296b7",
-          "sourceId": "go-to-brno",
-          "title": "Pépe",
-          "date": "2026-12-30",
-          "time": "19:00",
-          "city": "Brno",
-          "venue": "Divadlo Bolka Polívky",
-          "country": "CZ",
-          "scope": "cz",
-          "type": "Ostatní",
-          "topics": [],
-          "url": "https://www.gotobrno.cz/akce/pepe-7/",
-          "description": "Klaun, dítě a slepice. Scénická báseň o zrodu přátelství silnějším než strach o život.",
-          "organizerUrl": "",
-          "cancelled": false,
-          "addedAt": "2026-12-19T06:51:01+01:00"
-        },
-        {
-          "id": "go-to-brno-00c197fa709a2de48b",
-          "sourceId": "go-to-brno",
-          "title": "Burlesque des Péchés: Fetish Cabaret",
-          "date": "2026-12-30",
-          "time": "20:00",
-          "city": "Brno",
-          "venue": "Cabaret des Péchés",
-          "country": "CZ",
-          "scope": "cz",
-          "type": "Ostatní",
-          "topics": [],
-          "url": "https://www.gotobrno.cz/akce/burlesque-des-peches-fetish-cabaret-2/",
-          "description": "Burleska, jak ji (ne)znáte – sevřená v latexu, kůži a pohledech, které pálí. Burlesque des Péchés: Fetish Cabaret je noc, vás vtáhne do světa…",
-          "organizerUrl": "https://www.cabaretdespeches.com/program/burlesque-des-peches-fetish-cabaret-30-12-2026/",
-          "cancelled": false,
-          "addedAt": "2026-12-19T06:51:01+01:00"
-        },
-        {
           "id": "go-to-brno-01d5357466bc79a1de",
           "sourceId": "go-to-brno",
           "title": "ViK!NG",
@@ -1673,6 +1565,24 @@
           "addedAt": "2026-12-24T02:15:07+01:00"
         },
         {
+          "id": "go-to-brno-4b2581c0c3f350866b",
+          "sourceId": "go-to-brno",
+          "title": "Apartmá v hotelu Plaza",
+          "date": "2027-01-15",
+          "time": "19:00",
+          "city": "Brno",
+          "venue": "Divadlo Bolka Polívky",
+          "country": "CZ",
+          "scope": "cz",
+          "type": "Ostatní",
+          "topics": [],
+          "url": "https://www.gotobrno.cz/akce/apartma-v-hotelu-plaza-2/",
+          "description": "Karen se pokouší vzkřísit vykolejené manželství se Samem. Bohémský producent Jesse svádí svou dávnou školní lásku Muriel. Roy a Norma Hubleyovi zde slaví svatbu…",
+          "organizerUrl": "",
+          "cancelled": false,
+          "addedAt": "2026-12-31T02:10:01+01:00"
+        },
+        {
           "id": "go-to-brno-a361746b820626995c",
           "sourceId": "go-to-brno",
           "title": "Katarina aneb Krása zabíjení fašistů",
@@ -1691,6 +1601,24 @@
           "addedAt": "2026-12-30T08:30:14+01:00"
         },
         {
+          "id": "go-to-brno-5facc6a1e509160063",
+          "sourceId": "go-to-brno",
+          "title": "NdB 2: Ticho plné lidí / Na konci každého světla je tunel",
+          "date": "2027-01-15",
+          "time": "19:00",
+          "city": "Brno",
+          "venue": "Modelář",
+          "country": "CZ",
+          "scope": "cz",
+          "type": "Ostatní",
+          "topics": [],
+          "url": "https://www.gotobrno.cz/akce/ndb-2-ticho-plne-lidi-na-konci-kazdeho-svetla-je-tunel/",
+          "description": "Kde končí samota a začíná blízkost? A kolik hranic, které nás omezují, jsme si vytvořili sami?",
+          "organizerUrl": "https://www.ndbrno.cz/balet/ndb2-program-9/",
+          "cancelled": false,
+          "addedAt": "2026-12-31T02:10:01+01:00"
+        },
+        {
           "id": "go-to-brno-25f4ca7a69b8cad2c0",
           "sourceId": "go-to-brno",
           "title": "ÓDA NA PLUTONIUM & AMELIA",
@@ -1706,6 +1634,23 @@
           "description": "PHILIP GLASS Symfonie č. 6 „Óda na plutonium“ pro soprán a orchestr LAURIE ANDERSON Amelia",
           "cancelled": false,
           "addedAt": "2026-12-30T08:30:14+01:00"
+        },
+        {
+          "id": "go-to-brno-49537bec052becacfd",
+          "sourceId": "go-to-brno",
+          "title": "Silent disco – BRUSLENÍ ZA LUŽÁNKAMI",
+          "date": "2027-01-15",
+          "time": "20:30",
+          "city": "Brno",
+          "venue": "Bruslení za Lužánkami",
+          "country": "CZ",
+          "scope": "cz",
+          "type": "Ostatní",
+          "topics": [],
+          "url": "https://www.gotobrno.cz/akce/silent-disco-brusleni-za-luzankami/",
+          "description": "Večerní bruslení se sluchátky a hudbou přímo na ledě.",
+          "cancelled": false,
+          "addedAt": "2026-12-31T02:10:01+01:00"
         },
         {
           "id": "go-to-brno-b7c4ae36ea017e2495",
@@ -1760,60 +1705,6 @@
           "organizerUrl": "https://visitjakub.cz/",
           "cancelled": false,
           "addedAt": "2026-12-24T02:15:07+01:00"
-        },
-        {
-          "id": "go-to-brno-f4d1b545c87c1f4ca4",
-          "sourceId": "go-to-brno",
-          "title": "Drákula",
-          "date": "2027-01-17",
-          "time": "18:00",
-          "city": "Brno",
-          "venue": "Městské divadlo Brno",
-          "country": "CZ",
-          "scope": "cz",
-          "type": "Ostatní",
-          "topics": [],
-          "url": "https://www.gotobrno.cz/akce/drakula/",
-          "description": "Česká premiéra děsuplné komedie pro diváky s jakoukoli krevní skupinou!",
-          "organizerUrl": "",
-          "cancelled": false,
-          "addedAt": "2026-12-19T06:51:01+01:00"
-        },
-        {
-          "id": "go-to-brno-1b6f52bcaac3ad0548",
-          "sourceId": "go-to-brno",
-          "title": "Drákula",
-          "date": "2027-01-18",
-          "time": "18:00",
-          "city": "Brno",
-          "venue": "Městské divadlo Brno",
-          "country": "CZ",
-          "scope": "cz",
-          "type": "Ostatní",
-          "topics": [],
-          "url": "https://www.gotobrno.cz/akce/drakula/",
-          "description": "Česká premiéra děsuplné komedie pro diváky s jakoukoli krevní skupinou!",
-          "organizerUrl": "",
-          "cancelled": false,
-          "addedAt": "2026-12-19T06:51:01+01:00"
-        },
-        {
-          "id": "go-to-brno-7472e4a7dddcaf3871",
-          "sourceId": "go-to-brno",
-          "title": "Drákula",
-          "date": "2027-01-19",
-          "time": "18:00",
-          "city": "Brno",
-          "venue": "Městské divadlo Brno",
-          "country": "CZ",
-          "scope": "cz",
-          "type": "Ostatní",
-          "topics": [],
-          "url": "https://www.gotobrno.cz/akce/drakula/",
-          "description": "Česká premiéra děsuplné komedie pro diváky s jakoukoli krevní skupinou!",
-          "organizerUrl": "",
-          "cancelled": false,
-          "addedAt": "2026-12-19T06:51:01+01:00"
         },
         {
           "id": "go-to-brno-e83b4a333e0dae78eb",
@@ -1940,6 +1831,24 @@
           "organizerUrl": "https://www.ndbrno.cz/program/katarina-aneb-krasa/",
           "cancelled": false,
           "addedAt": "2026-12-30T08:30:14+01:00"
+        },
+        {
+          "id": "go-to-brno-87788e81cee7fe06de",
+          "sourceId": "go-to-brno",
+          "title": "NdB 2: Ticho plné lidí / Na konci každého světla je tunel",
+          "date": "2027-01-26",
+          "time": "19:00",
+          "city": "Brno",
+          "venue": "Modelář",
+          "country": "CZ",
+          "scope": "cz",
+          "type": "Ostatní",
+          "topics": [],
+          "url": "https://www.gotobrno.cz/akce/ndb-2-ticho-plne-lidi-na-konci-kazdeho-svetla-je-tunel/",
+          "description": "Kde končí samota a začíná blízkost? A kolik hranic, které nás omezují, jsme si vytvořili sami?",
+          "organizerUrl": "https://www.ndbrno.cz/balet/ndb2-program-9/",
+          "cancelled": false,
+          "addedAt": "2026-12-31T02:10:01+01:00"
         },
         {
           "id": "go-to-brno-fe4bcea9def6890263",
@@ -2120,6 +2029,24 @@
           "organizerUrl": "https://www.ndbrno.cz/cinohra/hamlet/",
           "cancelled": false,
           "addedAt": "2026-12-20T02:04:41+01:00"
+        },
+        {
+          "id": "go-to-brno-e7ba8ba97cf54de776",
+          "sourceId": "go-to-brno",
+          "title": "NdB 2: Ticho plné lidí / Na konci každého světla je tunel",
+          "date": "2027-02-03",
+          "time": "19:00",
+          "city": "Brno",
+          "venue": "Modelář",
+          "country": "CZ",
+          "scope": "cz",
+          "type": "Ostatní",
+          "topics": [],
+          "url": "https://www.gotobrno.cz/akce/ndb-2-ticho-plne-lidi-na-konci-kazdeho-svetla-je-tunel/",
+          "description": "Kde končí samota a začíná blízkost? A kolik hranic, které nás omezují, jsme si vytvořili sami?",
+          "organizerUrl": "https://www.ndbrno.cz/balet/ndb2-program-9/",
+          "cancelled": false,
+          "addedAt": "2026-12-31T02:10:01+01:00"
         },
         {
           "id": "go-to-brno-02ac806f657a5e87d1",
@@ -2446,6 +2373,23 @@
           "addedAt": "2026-12-30T08:30:14+01:00"
         },
         {
+          "id": "go-to-brno-9de7be98d42c80c06d",
+          "sourceId": "go-to-brno",
+          "title": "Silent disco – BRUSLENÍ ZA LUŽÁNKAMI",
+          "date": "2027-02-19",
+          "time": "20:30",
+          "city": "Brno",
+          "venue": "Bruslení za Lužánkami",
+          "country": "CZ",
+          "scope": "cz",
+          "type": "Ostatní",
+          "topics": [],
+          "url": "https://www.gotobrno.cz/akce/silent-disco-brusleni-za-luzankami/",
+          "description": "Večerní bruslení se sluchátky a hudbou přímo na ledě.",
+          "cancelled": false,
+          "addedAt": "2026-12-31T02:10:01+01:00"
+        },
+        {
           "id": "go-to-brno-690fd42e3f7c4873aa",
           "sourceId": "go-to-brno",
           "title": "Boží komise",
@@ -2534,11 +2478,65 @@
           "organizerUrl": "",
           "cancelled": false,
           "addedAt": "2026-12-27T02:03:01+01:00"
+        },
+        {
+          "id": "go-to-brno-52309e09333c764557",
+          "sourceId": "go-to-brno",
+          "title": "NdB 2: Ticho plné lidí / Na konci každého světla je tunel",
+          "date": "2027-02-27",
+          "time": "19:00",
+          "city": "Brno",
+          "venue": "Modelář",
+          "country": "CZ",
+          "scope": "cz",
+          "type": "Ostatní",
+          "topics": [],
+          "url": "https://www.gotobrno.cz/akce/ndb-2-ticho-plne-lidi-na-konci-kazdeho-svetla-je-tunel/",
+          "description": "Kde končí samota a začíná blízkost? A kolik hranic, které nás omezují, jsme si vytvořili sami?",
+          "organizerUrl": "https://www.ndbrno.cz/balet/ndb2-program-9/",
+          "cancelled": false,
+          "addedAt": "2026-12-31T02:10:01+01:00"
+        },
+        {
+          "id": "go-to-brno-ff5afc4f458eae61dc",
+          "sourceId": "go-to-brno",
+          "title": "Apartmá v hotelu Plaza",
+          "date": "2027-02-28",
+          "time": "19:00",
+          "city": "Brno",
+          "venue": "Divadlo Bolka Polívky",
+          "country": "CZ",
+          "scope": "cz",
+          "type": "Ostatní",
+          "topics": [],
+          "url": "https://www.gotobrno.cz/akce/apartma-v-hotelu-plaza-2/",
+          "description": "Karen se pokouší vzkřísit vykolejené manželství se Samem. Bohémský producent Jesse svádí svou dávnou školní lásku Muriel. Roy a Norma Hubleyovi zde slaví svatbu…",
+          "organizerUrl": "",
+          "cancelled": false,
+          "addedAt": "2026-12-31T02:10:01+01:00"
+        },
+        {
+          "id": "go-to-brno-24869fa8fb151c02e6",
+          "sourceId": "go-to-brno",
+          "title": "Happy Hour (Všichni tady zemřeme!)",
+          "date": "2027-02-28",
+          "time": "19:00",
+          "city": "Brno",
+          "venue": "Reduta – Národní divadlo Brno",
+          "country": "CZ",
+          "scope": "cz",
+          "type": "Ostatní",
+          "topics": [],
+          "url": "https://www.gotobrno.cz/akce/happy-hour-vsichni-tady-zemreme/",
+          "description": "Anti‑self‑help kabaret o nešťastném boji s rostoucím tlakem na šťastný život",
+          "organizerUrl": "https://www.ndbrno.cz/program/happy-hour/",
+          "cancelled": false,
+          "addedAt": "2026-12-31T02:10:01+01:00"
         }
       ],
-      "lastSuccess": "2026-12-30T08:30:14+01:00",
-      "lastAttempt": "2026-12-31T02:08:43+01:00",
-      "error": true
+      "lastSuccess": "2026-12-31T02:10:01+01:00",
+      "lastAttempt": "2026-12-31T02:10:01+01:00",
+      "error": false
     },
     "jic": {
       "events": [
@@ -2651,8 +2649,8 @@
           "addedAt": "2026-12-21T02:11:01+01:00"
         }
       ],
-      "lastSuccess": "2026-12-31T02:08:43+01:00",
-      "lastAttempt": "2026-12-31T02:08:43+01:00",
+      "lastSuccess": "2026-12-31T02:10:01+01:00",
+      "lastAttempt": "2026-12-31T02:10:01+01:00",
       "error": false
     },
     "kumst": {
@@ -2712,8 +2710,8 @@
           "addedAt": "2026-12-01T17:52:53+01:00"
         }
       ],
-      "lastSuccess": "2026-12-31T02:08:43+01:00",
-      "lastAttempt": "2026-12-31T02:08:43+01:00",
+      "lastSuccess": "2026-12-31T02:10:01+01:00",
+      "lastAttempt": "2026-12-31T02:10:01+01:00",
       "error": false
     },
     "nicom": {
@@ -2839,8 +2837,8 @@
           "addedAt": "2026-12-04T02:37:38+01:00"
         }
       ],
-      "lastSuccess": "2026-12-31T02:08:43+01:00",
-      "lastAttempt": "2026-12-31T02:08:43+01:00",
+      "lastSuccess": "2026-12-31T02:10:01+01:00",
+      "lastAttempt": "2026-12-31T02:10:01+01:00",
       "error": false
     },
     "sono": {
@@ -3682,20 +3680,20 @@
           "addedAt": "2026-12-15T20:56:10+01:00"
         }
       ],
-      "lastSuccess": "2026-12-31T02:08:43+01:00",
-      "lastAttempt": "2026-12-31T02:08:43+01:00",
+      "lastSuccess": "2026-12-31T02:10:01+01:00",
+      "lastAttempt": "2026-12-31T02:10:01+01:00",
       "error": false
     },
     "light-move": {
       "events": [],
-      "lastSuccess": "2026-12-31T02:08:43+01:00",
-      "lastAttempt": "2026-12-31T02:08:43+01:00",
+      "lastSuccess": "2026-12-31T02:10:01+01:00",
+      "lastAttempt": "2026-12-31T02:10:01+01:00",
       "error": false
     },
     "torchlight": {
       "events": [],
-      "lastSuccess": "2026-12-31T02:08:43+01:00",
-      "lastAttempt": "2026-12-31T02:08:43+01:00",
+      "lastSuccess": "2026-12-31T02:10:01+01:00",
+      "lastAttempt": "2026-12-31T02:10:01+01:00",
       "error": false
     },
     "up-helly-aa": {
@@ -3719,8 +3717,8 @@
           "addedAt": "2026-11-27T22:31:59+01:00"
         }
       ],
-      "lastSuccess": "2026-12-31T02:08:43+01:00",
-      "lastAttempt": "2026-12-31T02:08:43+01:00",
+      "lastSuccess": "2026-12-31T02:10:01+01:00",
+      "lastAttempt": "2026-12-31T02:10:01+01:00",
       "error": false
     },
     "amsterdam-light": {
@@ -3745,8 +3743,8 @@
           "addedAt": "2026-11-27T22:31:59+01:00"
         }
       ],
-      "lastSuccess": "2026-12-31T02:08:43+01:00",
-      "lastAttempt": "2026-12-31T02:08:43+01:00",
+      "lastSuccess": "2026-12-31T02:10:01+01:00",
+      "lastAttempt": "2026-12-31T02:10:01+01:00",
       "error": false
     },
     "fablab": {
@@ -4048,8 +4046,8 @@
           "addedAt": "2026-12-27T02:03:01+01:00"
         }
       ],
-      "lastSuccess": "2026-12-31T02:08:43+01:00",
-      "lastAttempt": "2026-12-31T02:08:43+01:00",
+      "lastSuccess": "2026-12-31T02:10:01+01:00",
+      "lastAttempt": "2026-12-31T02:10:01+01:00",
       "error": false
     },
     "gopas": {
@@ -4115,14 +4113,14 @@
           "addedAt": "2026-11-27T23:12:20+01:00"
         }
       ],
-      "lastSuccess": "2026-12-31T02:08:43+01:00",
-      "lastAttempt": "2026-12-31T02:08:43+01:00",
+      "lastSuccess": "2026-12-31T02:10:01+01:00",
+      "lastAttempt": "2026-12-31T02:10:01+01:00",
       "error": false
     },
     "wianki": {
       "events": [],
-      "lastSuccess": "2026-12-31T02:08:43+01:00",
-      "lastAttempt": "2026-12-31T02:08:43+01:00",
+      "lastSuccess": "2026-12-31T02:10:01+01:00",
+      "lastAttempt": "2026-12-31T02:10:01+01:00",
       "error": false
     },
     "pisklata": {
@@ -4147,8 +4145,8 @@
           "addedAt": "2026-12-08T12:30:27+01:00"
         }
       ],
-      "lastSuccess": "2026-12-31T02:08:43+01:00",
-      "lastAttempt": "2026-12-31T02:08:43+01:00",
+      "lastSuccess": "2026-12-31T02:10:01+01:00",
+      "lastAttempt": "2026-12-31T02:10:01+01:00",
       "error": false
     },
     "bad-reputation": {
@@ -4700,8 +4698,8 @@
           "addedAt": "2026-11-27T23:12:20+01:00"
         }
       ],
-      "lastSuccess": "2026-12-31T02:08:43+01:00",
-      "lastAttempt": "2026-12-31T02:08:43+01:00",
+      "lastSuccess": "2026-12-31T02:10:01+01:00",
+      "lastAttempt": "2026-12-31T02:10:01+01:00",
       "error": false
     },
     "predator": {
@@ -4797,8 +4795,8 @@
           "addedAt": "2026-11-27T23:12:20+01:00"
         }
       ],
-      "lastSuccess": "2026-12-31T02:08:43+01:00",
-      "lastAttempt": "2026-12-31T02:08:43+01:00",
+      "lastSuccess": "2026-12-31T02:10:01+01:00",
+      "lastAttempt": "2026-12-31T02:10:01+01:00",
       "error": false
     },
     "spartan-cz": {
@@ -4858,8 +4856,8 @@
           "addedAt": "2026-12-15T20:56:10+01:00"
         }
       ],
-      "lastSuccess": "2026-12-31T02:08:43+01:00",
-      "lastAttempt": "2026-12-31T02:08:43+01:00",
+      "lastSuccess": "2026-12-31T02:10:01+01:00",
+      "lastAttempt": "2026-12-31T02:10:01+01:00",
       "error": false
     },
     "spartan-sk": {
@@ -4957,8 +4955,8 @@
           "addedAt": "2026-11-27T23:12:23+01:00"
         }
       ],
-      "lastSuccess": "2026-12-31T02:08:43+01:00",
-      "lastAttempt": "2026-12-31T02:08:43+01:00",
+      "lastSuccess": "2026-12-31T02:10:01+01:00",
+      "lastAttempt": "2026-12-31T02:10:01+01:00",
       "error": false
     },
     "naucmese": {
@@ -5325,8 +5323,8 @@
           "addedAt": "2026-12-27T02:03:01+01:00"
         }
       ],
-      "lastSuccess": "2026-12-31T02:08:43+01:00",
-      "lastAttempt": "2026-12-31T02:08:43+01:00",
+      "lastSuccess": "2026-12-31T02:10:01+01:00",
+      "lastAttempt": "2026-12-31T02:10:01+01:00",
       "error": false
     },
     "olomouc-tourism": {
@@ -6331,7 +6329,7 @@
           "url": "https://tourism.olomouc.eu/akce/posledni-kapsar-v-new-yorku-2/",
           "description": "Harry Lehman (John Turturro) je kapsář ze staré školy, který své řemeslo ovládá s mistrovskou precizností. Jenže New York se změnil a s ním…",
           "organizerUrl": "https://cekarnaolomouc.cz/produkt/posledni-kapsar-v-new-yorku/",
-          "detailCheckedAt": "2026-12-24T02:10:00+01:00",
+          "detailCheckedAt": "2026-12-31T02:10:01+01:00",
           "endTime": "22:00",
           "addedAt": "2026-12-24T02:10:00+01:00"
         },
@@ -6369,7 +6367,7 @@
           "url": "https://tourism.olomouc.eu/akce/harold-and-maude/",
           "description": "Dvacetiletý mladík, který si ostentativně hoví ve zmaru a sebedestrukci a osmdesátiletá Maude plná životního elánu – setkání této excentrické dvojce poslouží jako výchozí…",
           "organizerUrl": "https://cekarnaolomouc.cz/produkt/harold-and-maude/",
-          "detailCheckedAt": "2026-12-24T02:10:00+01:00",
+          "detailCheckedAt": "2026-12-31T02:10:01+01:00",
           "endTime": "21:00",
           "addedAt": "2026-12-24T02:10:00+01:00"
         },
@@ -6387,9 +6385,9 @@
           "topics": [],
           "url": "https://tourism.olomouc.eu/akce/harold-a-maude/",
           "description": "Dvacetiletý mladík, který si ostentativně hoví ve zmaru a sebedestrukci a osmdesátiletá Maude plná životního elánu – setkání této excentrické dvojce poslouží jako výchozí…",
-          "endTime": "21:00",
           "organizerUrl": "https://cekarnaolomouc.cz/produkt/harold-and-maude/",
           "detailCheckedAt": "2026-12-31T02:08:43+01:00",
+          "endTime": "21:00",
           "addedAt": "2026-12-31T02:08:43+01:00"
         },
         {
@@ -6445,7 +6443,7 @@
           "url": "https://tourism.olomouc.eu/akce/cizinec-5/",
           "description": "Nic mě nepoutá ke společnosti, jejíž základní pravidla neuznávám. Na pohřbu své maminky neplakal, hned druhý den šel do kina. Pár dní poté Meursault…",
           "organizerUrl": "https://cekarnaolomouc.cz/produkt/cizinec-3/",
-          "detailCheckedAt": "2026-12-24T02:10:00+01:00",
+          "detailCheckedAt": "2026-12-31T02:10:01+01:00",
           "endTime": "19:00",
           "addedAt": "2026-12-24T02:10:00+01:00"
         },
@@ -6502,7 +6500,7 @@
           "url": "https://tourism.olomouc.eu/akce/club-kid-3/",
           "description": "Newyorská queer party scéna nikdy nespí. Její bývalý král Peter se ovšem jednoho dne probudí do reality, na kterou ho rozhodně nikdo nepřipravil: zjistí,…",
           "organizerUrl": "https://cekarnaolomouc.cz/produkt/club-kid/",
-          "detailCheckedAt": "2026-12-24T02:10:00+01:00",
+          "detailCheckedAt": "2026-12-31T02:10:01+01:00",
           "endTime": "22:00",
           "addedAt": "2026-12-24T02:10:00+01:00"
         },
@@ -6559,7 +6557,7 @@
           "url": "https://tourism.olomouc.eu/akce/andelske-vejce-5/",
           "description": "V zatopeném městě se mladá dívka stará o velké vejce, které pečlivě drží v náručí. Věří, že je to vejce anděla. Z podivného vozu…",
           "organizerUrl": "https://cekarnaolomouc.cz/produkt/andelske-vejce-4/",
-          "detailCheckedAt": "2026-12-24T02:10:00+01:00",
+          "detailCheckedAt": "2026-12-31T02:10:01+01:00",
           "endTime": "19:00",
           "addedAt": "2026-12-24T02:10:00+01:00"
         },
@@ -6635,7 +6633,7 @@
           "url": "https://tourism.olomouc.eu/akce/electric-kiss/",
           "description": "Paříž, rok 1928. Mladý úspěšný malíř Antoine Balestro po smrti své ženy propadá naprosté beznaději a ztrácí schopnost tvořit nové obrazy. Tím přivádí k…",
           "organizerUrl": "https://cekarnaolomouc.cz/produkt/electric-kiss/",
-          "detailCheckedAt": "2026-12-24T02:10:00+01:00",
+          "detailCheckedAt": "2026-12-31T02:10:01+01:00",
           "endTime": "22:00",
           "addedAt": "2026-12-24T02:10:00+01:00"
         },
@@ -6672,7 +6670,7 @@
           "url": "https://tourism.olomouc.eu/akce/divka-v-oblacich-2/",
           "description": "Luna je desetiletá dívka, která žije v Paříži se svým strýcem Jasonem a morčetem Airbagem. Miluje knižní ságu Strážci Země. Její autor Octavius bydlí…",
           "organizerUrl": "https://cekarnaolomouc.cz/produkt/divka-v-oblacich-2/",
-          "detailCheckedAt": "2026-12-24T02:10:00+01:00",
+          "detailCheckedAt": "2026-12-31T02:10:01+01:00",
           "endTime": "17:00",
           "addedAt": "2026-12-24T02:10:00+01:00"
         },
@@ -6729,7 +6727,7 @@
           "url": "https://tourism.olomouc.eu/akce/kdyby-se-holubi-promenili-ve-zlato-8/",
           "description": "Pět let zaznamenávala mladá režisérka Pepa Lubojacki emotivní příběhy vlastní rodiny. Proč závislost připravila jejího milovaného bratra a dva bratrance o vztahy, pocit bezpečí,…",
           "organizerUrl": "https://cekarnaolomouc.cz/produkt/kdyby-se-holubi-promenili-ve-zlato-6/",
-          "detailCheckedAt": "2026-12-24T02:10:00+01:00",
+          "detailCheckedAt": "2026-12-31T02:10:01+01:00",
           "endTime": "19:00",
           "addedAt": "2026-12-24T02:10:00+01:00"
         },
@@ -7090,7 +7088,7 @@
           "url": "https://tourism.olomouc.eu/akce/beckham-studio-dva-divadlo/",
           "description": "Co se vlastně stalo mezi fotbalovou hvězdou Davidem Beckhamem a jeho sekretářkou Rebekou Loos na podzim roku 2004? Byl to jen nevinný flirt? Možná.…",
           "organizerUrl": "https://cekarnaolomouc.cz/produkt/beckham-studio-dva-divadlo/",
-          "detailCheckedAt": "2026-12-24T02:10:00+01:00",
+          "detailCheckedAt": "2026-12-31T02:10:01+01:00",
           "endTime": "22:00",
           "addedAt": "2026-12-24T02:10:00+01:00"
         },
@@ -7108,9 +7106,9 @@
           "topics": [],
           "url": "https://tourism.olomouc.eu/akce/beckham-studio-dva-divadlo-primy-prenos/",
           "description": "Co se vlastně stalo mezi fotbalovou hvězdou Davidem Beckhamem a jeho sekretářkou Rebekou Loos na podzim roku 2004? Byl to jen nevinný flirt? Možná.…",
-          "endTime": "22:00",
           "organizerUrl": "https://cekarnaolomouc.cz/produkt/beckham-studio-dva-divadlo/",
           "detailCheckedAt": "2026-12-31T02:08:43+01:00",
+          "endTime": "22:00",
           "addedAt": "2026-12-31T02:08:43+01:00"
         },
         {
@@ -7185,7 +7183,7 @@
           "url": "https://tourism.olomouc.eu/akce/valerie-a-tyden-divu/",
           "description": "Třináctiletá Valerie žije se svou přísnou babičkou ve starém domě. Napůl dětskýma a napůl už dospělýma očima pozoruje svět kolem sebe, setkává se s…",
           "organizerUrl": "https://cekarnaolomouc.cz/produkt/valerie-a-tyden-divu/",
-          "detailCheckedAt": "2026-12-24T02:10:00+01:00",
+          "detailCheckedAt": "2026-12-31T02:10:01+01:00",
           "endTime": "21:00",
           "addedAt": "2026-12-24T02:10:00+01:00"
         },
@@ -7260,7 +7258,7 @@
           "url": "https://tourism.olomouc.eu/akce/horke-svatky-3/",
           "description": "Okouzlující Elsa přijíždí v roce 2004 na slunné Lanzarote, aby utekla před životní krizí a hledala nový začátek. To je příběh, který píše stárnoucí…",
           "organizerUrl": "https://cekarnaolomouc.cz/produkt/horke-svatky-2/",
-          "detailCheckedAt": "2026-12-24T02:10:00+01:00",
+          "detailCheckedAt": "2026-12-31T02:10:01+01:00",
           "endTime": "19:00",
           "addedAt": "2026-12-24T02:10:00+01:00"
         },
@@ -7317,7 +7315,7 @@
           "url": "https://tourism.olomouc.eu/akce/vlci/",
           "description": "Třiadvacetiletá Luana nachází únik ze svého monotónního života ve spolupráci s atmosférickou blackmetalovou kapelou svého bratrance a vydává se s nimi na turné. Život…",
           "organizerUrl": "https://cekarnaolomouc.cz/produkt/vlci/",
-          "detailCheckedAt": "2026-12-24T02:10:00+01:00",
+          "detailCheckedAt": "2026-12-31T02:10:01+01:00",
           "endTime": "22:00",
           "addedAt": "2026-12-24T02:10:00+01:00"
         },
@@ -7374,7 +7372,7 @@
           "url": "https://tourism.olomouc.eu/akce/milovnik-ne-bojovnik-2/",
           "description": "Andrej má tajný plán. Nedělat blbosti, nikam nechodit, trávit čas s babičkou a hlavně – nelézt v opilosti na vysoké stromy, ze kterých pak…",
           "organizerUrl": "https://cekarnaolomouc.cz/produkt/milovnik-ne-bojovnik-2/",
-          "detailCheckedAt": "2026-12-24T02:10:00+01:00",
+          "detailCheckedAt": "2026-12-31T02:10:01+01:00",
           "endTime": "19:00",
           "addedAt": "2026-12-24T02:10:00+01:00"
         },
@@ -7431,7 +7429,7 @@
           "url": "https://tourism.olomouc.eu/akce/artificial/",
           "description": "Chtějí změnit svět. Ideálně celý. A nejlépe podle sebe. Film Artificial nahlíží do zákulisí vzniku společnosti OpenAI a technologického závodu, v němž se pod…",
           "organizerUrl": "https://cekarnaolomouc.cz/produkt/artificial/",
-          "detailCheckedAt": "2026-12-24T02:10:00+01:00",
+          "detailCheckedAt": "2026-12-31T02:10:01+01:00",
           "endTime": "22:00",
           "addedAt": "2026-12-24T02:10:00+01:00"
         },
@@ -7488,7 +7486,7 @@
           "url": "https://tourism.olomouc.eu/akce/spalicek/",
           "description": "První celovečerní loutkový film režiséra a animátora Jiřího Trnky, který se prosadil i jako malíř, grafik, ilustrátor, sochař a spisovatel. Snímek vytvořený pracnou ruční…",
           "organizerUrl": "https://cekarnaolomouc.cz/produkt/spalicek/",
-          "detailCheckedAt": "2026-12-24T02:10:00+01:00",
+          "detailCheckedAt": "2026-12-31T02:10:01+01:00",
           "endTime": "17:00",
           "addedAt": "2026-12-24T02:10:00+01:00"
         },
@@ -7507,7 +7505,7 @@
           "url": "https://tourism.olomouc.eu/akce/wirbel-4/",
           "description": "Mezi poli ve zvlněné krajině Českého středohoří stojí rozpadající se dům. Jeho novým a jediným obyvatelem je Martin (David Švehlík), který odešel z města,…",
           "organizerUrl": "https://cekarnaolomouc.cz/produkt/wirbel-3/",
-          "detailCheckedAt": "2026-12-24T02:10:00+01:00",
+          "detailCheckedAt": "2026-12-31T02:10:01+01:00",
           "endTime": "19:00",
           "addedAt": "2026-12-24T02:10:00+01:00"
         },
@@ -7962,7 +7960,7 @@
           "url": "https://tourism.olomouc.eu/akce/kdyby-se-holubi-promenili-ve-zlato-9/",
           "description": "Pět let zaznamenávala mladá režisérka Pepa Lubojacki emotivní příběhy vlastní rodiny. Proč závislost připravila jejího milovaného bratra a dva bratrance o vztahy, pocit bezpečí,…",
           "organizerUrl": "https://cekarnaolomouc.cz/produkt/kdyby-se-holubi-promenili-ve-zlato-7/",
-          "detailCheckedAt": "2026-12-24T02:10:00+01:00",
+          "detailCheckedAt": "2026-12-31T02:10:01+01:00",
           "endTime": "22:00",
           "addedAt": "2026-12-24T02:10:00+01:00"
         },
@@ -8114,7 +8112,7 @@
           "url": "https://tourism.olomouc.eu/akce/domovina-2/",
           "description": "Rok 1949, Německo je v troskách a Evropu protíná nová hranice. Z amerického exilu se vrací slavný spisovatel Thomas Mann (Hanns Zischler). Po svém…",
           "organizerUrl": "https://cekarnaolomouc.cz/produkt/domovina/",
-          "detailCheckedAt": "2026-12-24T02:10:00+01:00",
+          "detailCheckedAt": "2026-12-31T02:10:01+01:00",
           "endTime": "21:00",
           "addedAt": "2026-12-24T02:10:00+01:00"
         },
@@ -8247,7 +8245,7 @@
           "url": "https://tourism.olomouc.eu/akce/fjord-5/",
           "description": "Mladá rumunsko-norská rodina Gheorgiových (Renate Reinsve a Sebastian Stan) se usadí v odlehlé vesnici u norských fjordů, kde hledá nový začátek. Vřelé přijetí ze…",
           "organizerUrl": "https://cekarnaolomouc.cz/produkt/fjord-4/",
-          "detailCheckedAt": "2026-12-24T02:10:00+01:00",
+          "detailCheckedAt": "2026-12-31T02:10:01+01:00",
           "endTime": "22:00",
           "addedAt": "2026-12-24T02:10:00+01:00"
         },
@@ -8360,7 +8358,7 @@
           "url": "https://tourism.olomouc.eu/akce/posledni-kapsar-v-new-yorku-3/",
           "description": "Harry Lehman (John Turturro) je kapsář ze staré školy, který své řemeslo ovládá s mistrovskou precizností. Jenže New York se změnil a s ním…",
           "organizerUrl": "https://cekarnaolomouc.cz/produkt/posledni-kapsar-v-new-yorku-2/",
-          "detailCheckedAt": "2026-12-24T02:10:00+01:00",
+          "detailCheckedAt": "2026-12-31T02:10:01+01:00",
           "endTime": "19:00",
           "addedAt": "2026-12-24T02:10:00+01:00"
         },
@@ -8417,7 +8415,7 @@
           "url": "https://tourism.olomouc.eu/akce/naporad-3/",
           "description": "Smutek je zvláštní droga. Dostává se pod kůži, přežívá v srdečních komorách, deformuje realitu. Jak se vyrovnat s náhlou smrtí mladé dívky a otázkami,…",
           "organizerUrl": "https://cekarnaolomouc.cz/produkt/naporad-2/",
-          "detailCheckedAt": "2026-12-24T02:10:00+01:00",
+          "detailCheckedAt": "2026-12-31T02:10:01+01:00",
           "endTime": "22:00",
           "addedAt": "2026-12-24T02:10:00+01:00"
         },
@@ -8473,7 +8471,7 @@
           "url": "https://tourism.olomouc.eu/akce/mama-medvedice/",
           "description": "Norský filmař Asgeir Helgestad se rok co rok vrací do Arktidy sledovat život lední medvědice Frost, která přivádí na svět sedm mláďat, stará se…",
           "organizerUrl": "https://cekarnaolomouc.cz/produkt/mama-medvedice/",
-          "detailCheckedAt": "2026-12-24T02:10:00+01:00",
+          "detailCheckedAt": "2026-12-31T02:10:01+01:00",
           "endTime": "17:00",
           "addedAt": "2026-12-24T02:10:00+01:00"
         },
@@ -8529,7 +8527,7 @@
           "url": "https://tourism.olomouc.eu/akce/verejny-prostor-frantiska-skaly-5/",
           "description": "Na hravé cestě veřejným prostorem s jedním z nejvšestrannějších českých umělců Františkem Skálou je možné vidět svět jinak. S humorem, vážností i sebeironií nechává…",
           "organizerUrl": "https://cekarnaolomouc.cz/produkt/verejny-prostor-frantiska-skaly-3/",
-          "detailCheckedAt": "2026-12-24T02:10:00+01:00",
+          "detailCheckedAt": "2026-12-31T02:10:01+01:00",
           "endTime": "19:00",
           "addedAt": "2026-12-24T02:10:00+01:00"
         },
@@ -8851,7 +8849,7 @@
           "url": "https://tourism.olomouc.eu/akce/milovany-3/",
           "description": "Charismatický režisér Esteban (Javier Bardem) je legendou, kterou proslavil úspěch jeho filmů, ale i démonická pověst plná pracovních a milostných výstřelků. Po letech se…",
           "organizerUrl": "https://cekarnaolomouc.cz/produkt/milovany-2/",
-          "detailCheckedAt": "2026-12-24T02:10:00+01:00",
+          "detailCheckedAt": "2026-12-31T02:10:01+01:00",
           "endTime": "22:00",
           "addedAt": "2026-12-24T02:10:00+01:00"
         },
@@ -8946,7 +8944,7 @@
           "url": "https://tourism.olomouc.eu/akce/jaroslav-seifert-v-rytmu-bezcasi/",
           "description": "Jediný Čech oceněný Nobelovou cenou za literaturu veřejnost a kritiku nefascinoval „jen“ svými verši. Díky svým společenským a politickým postojům se stal morální ikonou…",
           "organizerUrl": "https://cekarnaolomouc.cz/produkt/jaroslav-seifert-v-rytmu-bezcasi/",
-          "detailCheckedAt": "2026-12-24T02:10:00+01:00",
+          "detailCheckedAt": "2026-12-31T02:10:01+01:00",
           "endTime": "21:00",
           "addedAt": "2026-12-24T02:10:00+01:00"
         },
@@ -9059,7 +9057,7 @@
           "url": "https://tourism.olomouc.eu/akce/lecive-ucinky-sebeklamu-2/",
           "description": "Láska je příčinou i důvodem, proč slavný spisovatel Abel Znorko, nositel mnoha cen za literaturu, žije daleko od lidí a civilizace. Aby lásce unikl,…",
           "organizerUrl": "https://cekarnaolomouc.cz/produkt/lecive-ucinky-sebeklamu-2/",
-          "detailCheckedAt": "2026-12-24T02:10:00+01:00",
+          "detailCheckedAt": "2026-12-31T02:10:01+01:00",
           "endTime": "19:00",
           "addedAt": "2026-12-24T02:10:00+01:00"
         },
@@ -9173,7 +9171,7 @@
           "url": "https://tourism.olomouc.eu/akce/arru/",
           "description": "V úchvatné krajině severního Norska, v srdci Sápmi, žije Maia, sámská pastevkyně sobů a svobodná matka. Bojuje za ochranu půdy svých předků a tradičního…",
           "organizerUrl": "https://cekarnaolomouc.cz/produkt/arru/",
-          "detailCheckedAt": "2026-12-24T02:10:00+01:00",
+          "detailCheckedAt": "2026-12-31T02:10:01+01:00",
           "endTime": "19:00",
           "addedAt": "2026-12-24T02:10:00+01:00"
         },
@@ -9211,7 +9209,7 @@
           "url": "https://tourism.olomouc.eu/akce/nosferatu-5/",
           "description": "Příběh Nosferatu, legendárního hororu filmu z rané éry kinematografie, vychází z Drákuly spisovatele Brama Stokera, když oproti předloze změnil jen pár detailů. Více než…",
           "organizerUrl": "https://cekarnaolomouc.cz/produkt/nosferatu/",
-          "detailCheckedAt": "2026-12-24T02:10:00+01:00",
+          "detailCheckedAt": "2026-12-31T02:10:01+01:00",
           "endTime": "22:00",
           "addedAt": "2026-12-24T02:10:00+01:00"
         },
@@ -9249,7 +9247,7 @@
           "url": "https://tourism.olomouc.eu/akce/marcel-ulita-s-botami/",
           "description": "Maličký Marcel je drobná mušle. Žije sám se svojí babičkou ve velkém domě. Přistěhuje se k nim však amatérský dokumentarista Dean a začne o…",
           "organizerUrl": "https://cekarnaolomouc.cz/produkt/marcel-ulita-s-botami/",
-          "detailCheckedAt": "2026-12-24T02:10:00+01:00",
+          "detailCheckedAt": "2026-12-31T02:10:01+01:00",
           "endTime": "17:00",
           "addedAt": "2026-12-24T02:10:00+01:00"
         },
@@ -9268,7 +9266,7 @@
           "url": "https://tourism.olomouc.eu/akce/maria-montessori-5/",
           "description": "1900, Paříž. Lili d´Alengy je obdivovanou kurtizánou, miláčkem pařížské smetánky. Každý muž touží po její pozornosti. Má ale tajemství, které by mohlo její postavení…",
           "organizerUrl": "https://cekarnaolomouc.cz/produkt/maria-montessori/",
-          "detailCheckedAt": "2026-12-24T02:10:00+01:00",
+          "detailCheckedAt": "2026-12-31T02:10:01+01:00",
           "endTime": "19:00",
           "addedAt": "2026-12-24T02:10:00+01:00"
         },
@@ -10178,7 +10176,7 @@
           "url": "https://tourism.olomouc.eu/akce/terezka-a-kouzelne-auticko-15/",
           "description": "Terezce s Emou se stane ta nejlepší věc na světě. Najdou totiž kouzelné žluté autíčko, které se umí zvětšovat i samo jezdit…",
           "organizerUrl": "https://divadlotramtarie.cz/program/",
-          "detailCheckedAt": "2026-12-24T02:10:00+01:00",
+          "detailCheckedAt": "2026-12-31T02:10:01+01:00",
           "endTime": "12:00",
           "addedAt": "2026-12-24T02:10:00+01:00"
         },
@@ -10499,9 +10497,9 @@
           "topics": [],
           "url": "https://tourism.olomouc.eu/akce/navrat-do-remese-pres-olomouc-22/",
           "description": "Třídní konflikt + queer identity = kopa laskavé švandy 🙂",
-          "endTime": "20:30",
           "organizerUrl": "https://divadlo.nacucky.cz/navrat-do-remese-pres-olomouc",
           "detailCheckedAt": "2026-12-31T02:08:43+01:00",
+          "endTime": "20:30",
           "addedAt": "2026-12-31T02:08:43+01:00"
         },
         {
@@ -10518,14 +10516,14 @@
           "topics": [],
           "url": "https://tourism.olomouc.eu/akce/don-juan-v-new-yorku-57/",
           "description": "V léčebně se objeví mladý muž, který o sobě tvrdí, že je skutečný Don Juan – největší milovník všech dob. Dá se mu ale…",
-          "endTime": "21:00",
           "organizerUrl": "https://divadlotramtarie.cz/inscenace/don-juan-v-new-yorku/",
           "detailCheckedAt": "2026-12-31T02:08:43+01:00",
+          "endTime": "21:00",
           "addedAt": "2026-12-31T02:08:43+01:00"
         }
       ],
-      "lastSuccess": "2026-12-31T02:08:43+01:00",
-      "lastAttempt": "2026-12-31T02:08:43+01:00",
+      "lastSuccess": "2026-12-31T02:10:01+01:00",
+      "lastAttempt": "2026-12-31T02:10:01+01:00",
       "error": false
     }
   }
