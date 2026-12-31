@@ -1527,7 +1527,7 @@
       "category": "Činohra",
       "url": "https://www.ndbrno.cz/program/happy-hour-2/",
       "cancelled": false,
-      "ticket": "",
+      "ticket": "4209453",
       "show": "happy hour (všichni tady zemřeme!)",
       "missing": false
     },
@@ -1647,9 +1647,45 @@
       "ticket": "4443844",
       "show": "lidovky jdou do řiti",
       "missing": false
+    },
+    {
+      "id": "ca8b45615500ead6589a",
+      "date": "2027-01-13",
+      "time": "11:00",
+      "title": "Krok za oponu s operním orchestrem",
+      "venue": "Janáčkovo divadlo",
+      "category": "Opera",
+      "url": "https://www.ndbrno.cz/program/krok-za-oponu-s-orchestrem-2/",
+      "cancelled": false,
+      "ticket": "",
+      "show": "krok za oponu s operním orchestrem",
+      "missing": false
+    },
+    {
+      "id": "12161fa420a3ee3525c5",
+      "date": "2027-01-13",
+      "time": "19:00",
+      "title": "Mucha, Mucha, Mucha",
+      "venue": "divadlo Reduta",
+      "category": "Činohra",
+      "url": "https://www.ndbrno.cz/program/mucha-3/",
+      "cancelled": false,
+      "ticket": "4707070",
+      "show": "mucha, mucha, mucha",
+      "missing": false
     }
   ],
   "feed": [
+    {
+      "kind": "new",
+      "event": "ca8b45615500ead6589a",
+      "at": "2026-12-31T02:07:48+01:00"
+    },
+    {
+      "kind": "new",
+      "event": "12161fa420a3ee3525c5",
+      "at": "2026-12-31T02:07:48+01:00"
+    },
     {
       "kind": "new",
       "event": "0d4168986801947ec784",
@@ -2274,9 +2310,9 @@
       "at": "2026-11-27T19:04:02+01:00"
     }
   ],
-  "lastSuccess": "2026-12-30T08:30:00+01:00",
-  "lastAttempt": "2026-12-30T08:30:00+01:00",
+  "lastSuccess": "2026-12-31T02:07:48+01:00",
+  "lastAttempt": "2026-12-31T02:07:48+01:00",
   "error": false,
-  "fromDate": "2026-12-30",
-  "throughDate": "2027-01-12"
+  "fromDate": "2026-12-31",
+  "throughDate": "2027-01-13"
 }
