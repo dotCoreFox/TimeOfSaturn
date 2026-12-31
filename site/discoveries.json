@@ -5546,6 +5546,90 @@
       "url": "https://gda.network/en/events/247-gamedev-area-meetup-86/",
       "price": "Zdarma",
       "addedAt": "2026-12-28T02:05:28+01:00"
+    },
+    {
+      "id": "folklor-polsko-ksiaz-witaj-rodiny-2027-01-01",
+      "sourceId": "folklor-polsko",
+      "title": "Nocne zwiedzanie dla rodzin z dziećmi – Witaj 2027",
+      "date": "2027-01-01",
+      "time": "19:30",
+      "city": "Wałbrzych",
+      "venue": "Zamek Książ, sraz u zámecké vrátnice",
+      "country": "PL",
+      "scope": "near",
+      "type": "Světlo a folklor",
+      "topics": [
+        "divadlo"
+      ],
+      "description": "Rodiny s průvodcem projdou ztemnělé chodby a přes den uzavřené části zámku. Cestou vyslechnou zámecké příběhy a setkají se s přízraky, které je zapojí do hraného novoročního obřadu pro štěstí.",
+      "url": "https://www.ksiaz.walbrzych.pl/turystyka/wydarzenia/nocne-zwiedzanie-dla-rodzin-z-dziecmi7",
+      "price": "77 PLN dospělí, 69 PLN děti",
+      "admission": "Pro rodiny s dětmi přibližně od 6 do 13 let. Nezletilí musí přijít s dospělým doprovodem. Kapacita skupin je omezená, vstupenky jsou online i v zámecké pokladně.",
+      "detailText": "Prohlídka trvá přibližně 90 minut. Na trase jsou úzké schody, tunely a terasy.",
+      "addedAt": "2026-12-31T02:07:23+01:00"
+    },
+    {
+      "id": "folklor-polsko-ksiaz-witaj-rodiny-2027-01-02",
+      "sourceId": "folklor-polsko",
+      "title": "Nocne zwiedzanie dla rodzin z dziećmi – Witaj 2027",
+      "date": "2027-01-02",
+      "time": "19:30",
+      "city": "Wałbrzych",
+      "venue": "Zamek Książ, sraz u zámecké vrátnice",
+      "country": "PL",
+      "scope": "near",
+      "type": "Světlo a folklor",
+      "topics": [
+        "divadlo"
+      ],
+      "description": "Rodiny s průvodcem projdou ztemnělé chodby a přes den uzavřené části zámku. Cestou vyslechnou zámecké příběhy a setkají se s přízraky, které je zapojí do hraného novoročního obřadu pro štěstí.",
+      "url": "https://www.ksiaz.walbrzych.pl/turystyka/wydarzenia/nocne-zwiedzanie-dla-rodzin-z-dziecmi11",
+      "price": "77 PLN dospělí, 69 PLN děti",
+      "admission": "Pro rodiny s dětmi přibližně od 6 do 13 let. Nezletilí musí přijít s dospělým doprovodem. Kapacita skupin je omezená, vstupenky jsou online i v zámecké pokladně.",
+      "detailText": "Prohlídka trvá přibližně 90 minut. Na trase jsou úzké schody, tunely a terasy.",
+      "addedAt": "2026-12-31T02:07:23+01:00"
+    },
+    {
+      "id": "folklor-polsko-ksiaz-witaj-dospeli-2027-01-15",
+      "sourceId": "folklor-polsko",
+      "title": "Nocne zwiedzanie dla dorosłych – Witaj 2027",
+      "date": "2027-01-15",
+      "time": "20:30",
+      "city": "Wałbrzych",
+      "venue": "Zamek Książ, sraz u zámecké vrátnice",
+      "country": "PL",
+      "scope": "near",
+      "type": "Světlo a folklor",
+      "topics": [
+        "divadlo"
+      ],
+      "description": "Průvodce vás po setmění provede běžně nepřístupnými částmi zámku a vypráví strašidelné historky. Na trase se objeví zámecké přízraky i postava inspirovaná pověstmi o Krampusovi.",
+      "url": "https://www.ksiaz.walbrzych.pl/turystyka/wydarzenia/nocne-zwiedzanie-dla-doroslych---witaj4",
+      "price": "79 PLN online, 84 PLN v pokladně nebo automatu",
+      "admission": "Prohlídka v polštině je určená dospělým. Nezletilí mohou přijít v doprovodu dospělého a na jeho odpovědnost. Míst je omezený počet, čas skupiny je na vstupence.",
+      "detailText": "Při zhruba devadesátiminutové prohlídce se návštěvníci zapojí do inscenovaného novoročního obřadu zámeckých duchů. Na trase jsou úzké schody, tunely a terasy.",
+      "addedAt": "2026-12-31T02:07:23+01:00"
+    },
+    {
+      "id": "folklor-polsko-ksiaz-witaj-dospeli-2027-01-16",
+      "sourceId": "folklor-polsko",
+      "title": "Nocne zwiedzanie dla dorosłych – Witaj 2027",
+      "date": "2027-01-16",
+      "time": "20:30",
+      "city": "Wałbrzych",
+      "venue": "Zamek Książ, sraz u zámecké vrátnice",
+      "country": "PL",
+      "scope": "near",
+      "type": "Světlo a folklor",
+      "topics": [
+        "divadlo"
+      ],
+      "description": "Průvodce vás po setmění provede běžně nepřístupnými částmi zámku a vypráví strašidelné historky. Na trase se objeví zámecké přízraky i postava inspirovaná pověstmi o Krampusovi.",
+      "url": "https://www.ksiaz.walbrzych.pl/turystyka/wydarzenia/nocne-zwiedzanie-dla-doroslych---witaj5",
+      "price": "79 PLN online, 84 PLN v pokladně nebo automatu",
+      "admission": "Prohlídka v polštině je určená dospělým. Nezletilí mohou přijít v doprovodu dospělého a na jeho odpovědnost. Míst je omezený počet, čas skupiny je na vstupence.",
+      "detailText": "Při zhruba devadesátiminutové prohlídce se návštěvníci zapojí do inscenovaného novoročního obřadu zámeckých duchů. Na trase jsou úzké schody, tunely a terasy.",
+      "addedAt": "2026-12-31T02:07:23+01:00"
     }
   ],
   "failures": [
