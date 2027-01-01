@@ -59,7 +59,8 @@
     "kouzelný svět opery - program pro mateřské školy": "Děti se během hravého workshopu seznámí s pojmy opera a divadlo i s některými divadelními profesemi a vyzkoušejí…",
     "happy hour (všichni tady zemřeme!)": "Co chcete? Jste autentičtí? Máte kontrolu nad svým životem? Líbí se vám vaše tělo? Pracujete na sobě? A…",
     "štěpán rak & hosté": "V programu Rak a Rak zazní úryvky barokní hudby Ivana Jelínka pro sólovou kytaru, loutnová hudba dávných mistrů,…",
-    "krok za oponu s operním orchestrem": "Operní orchestr se při představení schovává v tzv. díře neboli orchestřišti. Teď máme mimořádnou příležitost si ho užít…"
+    "krok za oponu s operním orchestrem": "Operní orchestr se při představení schovává v tzv. díře neboli orchestřišti. Teď máme mimořádnou příležitost si ho užít…",
+    "katarina aneb krása zabíjení fašistů": "Mohla by to být obyčejná rodinná oslava. Až na to, že v téhle rodině se všichni oslovují ženským…"
   },
   "events": [
     {
@@ -1673,9 +1674,63 @@
       "ticket": "4707070",
       "show": "mucha, mucha, mucha",
       "missing": false
+    },
+    {
+      "id": "3ecff8e7957c502a3fe4",
+      "date": "2027-01-14",
+      "time": "",
+      "title": "Hurvínek prodává nevěstu",
+      "venue": "Zájezd - Praha",
+      "category": "Opera",
+      "url": "https://www.ndbrno.cz/program/hurvinek-zajezd-6/",
+      "cancelled": false,
+      "ticket": "",
+      "show": "hurvínek prodává nevěstu",
+      "missing": false
+    },
+    {
+      "id": "52259995eae84548ebc5",
+      "date": "2027-01-14",
+      "time": "10:00",
+      "title": "Katarina aneb Krása zabíjení fašistů",
+      "venue": "Mahenovo divadlo",
+      "category": "Činohra",
+      "url": "https://www.ndbrno.cz/program/katarina-aneb-krasa-5/",
+      "cancelled": false,
+      "ticket": "4224940",
+      "show": "katarina aneb krása zabíjení fašistů",
+      "missing": false
+    },
+    {
+      "id": "9750b98d7c244f64f925",
+      "date": "2027-01-14",
+      "time": "19:00",
+      "title": "Faidra (Zatmění)",
+      "venue": "divadlo Reduta",
+      "category": "Činohra",
+      "url": "https://www.ndbrno.cz/program/faidra/",
+      "cancelled": false,
+      "ticket": "4707128",
+      "show": "faidra (zatmění)",
+      "missing": false
     }
   ],
   "feed": [
+    {
+      "kind": "new",
+      "event": "9750b98d7c244f64f925",
+      "at": "2027-01-01T08:47:33+01:00"
+    },
+    {
+      "kind": "new",
+      "event": "3ecff8e7957c502a3fe4",
+      "at": "2027-01-01T08:47:33+01:00"
+    },
+    {
+      "kind": "new",
+      "event": "52259995eae84548ebc5",
+      "at": "2027-01-01T08:47:33+01:00"
+    },
     {
       "kind": "new",
       "event": "ca8b45615500ead6589a",
@@ -2310,9 +2365,9 @@
       "at": "2026-11-27T19:04:02+01:00"
     }
   ],
-  "lastSuccess": "2026-12-31T08:34:25+01:00",
-  "lastAttempt": "2026-12-31T08:34:25+01:00",
+  "lastSuccess": "2027-01-01T08:47:33+01:00",
+  "lastAttempt": "2027-01-01T08:47:33+01:00",
   "error": false,
-  "fromDate": "2026-12-31",
-  "throughDate": "2027-01-13"
+  "fromDate": "2027-01-01",
+  "throughDate": "2027-01-14"
 }
