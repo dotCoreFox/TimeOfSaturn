@@ -3,60 +3,6 @@
     "go-to-brno": {
       "events": [
         {
-          "id": "go-to-brno-73a4405311114746cf",
-          "sourceId": "go-to-brno",
-          "title": "Silvestr ve Flanku",
-          "date": "2026-12-31",
-          "time": "21:00",
-          "city": "Brno",
-          "venue": "FLANK",
-          "country": "CZ",
-          "scope": "cz",
-          "type": "Ostatní",
-          "topics": [],
-          "url": "https://www.gotobrno.cz/akce/silvestr-ve-flanku/",
-          "description": "Ve čtvrtek 31. 12. 2026 se s rokem rozloučíme společně.",
-          "organizerUrl": "https://www.flank.cz/rezervace/",
-          "cancelled": false,
-          "endDate": "2027-01-01",
-          "addedAt": "2026-12-20T02:04:41+01:00"
-        },
-        {
-          "id": "go-to-brno-5d7d59b7eb59cfe7af",
-          "sourceId": "go-to-brno",
-          "title": "Novoroční koncert & Andrea Kalivodová",
-          "date": "2027-01-01",
-          "time": "17:00",
-          "city": "Brno",
-          "venue": "Filharmonie Brno – Besední dům",
-          "country": "CZ",
-          "scope": "cz",
-          "type": "Ostatní",
-          "topics": [],
-          "url": "https://www.gotobrno.cz/akce/novorocni-koncert-andrea-kalivodova/",
-          "description": "Přijďte 1. ledna 2027 v 17 hodin do Besedního domu v Brně na Novoroční koncert se slavnostním přípitkem.",
-          "organizerUrl": "https://www.smsticket.cz/vstupenky/69689-novorocni-koncert-andrea-kalivodova-besedni-dum-brno-moravske-klavirni-trio",
-          "cancelled": false,
-          "addedAt": "2026-12-20T02:04:41+01:00"
-        },
-        {
-          "id": "go-to-brno-a5b29d00d5eac24bc9",
-          "sourceId": "go-to-brno",
-          "title": "Novoroční koncert",
-          "date": "2027-01-01",
-          "time": "19:00",
-          "city": "Brno",
-          "venue": "Janáčkovo divadlo",
-          "country": "CZ",
-          "scope": "cz",
-          "type": "Ostatní",
-          "topics": [],
-          "url": "https://www.gotobrno.cz/akce/novorocni-koncert-2/",
-          "description": "NINO ROTA La strada (Silnice), suite dal balletto JOE HISAISHI Merry-Go-Round of Life z filmu Zámek v oblacích JOHN WILLIAMS Star Wars (Hlavní téma)…",
-          "cancelled": false,
-          "addedAt": "2026-12-20T02:04:41+01:00"
-        },
-        {
           "id": "go-to-brno-bdbde5f05a4f879faf",
           "sourceId": "go-to-brno",
           "title": "Louskáček",
@@ -1643,6 +1589,60 @@
           "addedAt": "2026-12-30T08:30:14+01:00"
         },
         {
+          "id": "go-to-brno-bcc6af9374d2a8264d",
+          "sourceId": "go-to-brno",
+          "title": "O Pejskovi a Kočičce",
+          "date": "2027-01-17",
+          "time": "10:00",
+          "city": "Brno",
+          "venue": "Divadlo Bolka Polívky",
+          "country": "CZ",
+          "scope": "cz",
+          "type": "Ostatní",
+          "topics": [],
+          "url": "https://www.gotobrno.cz/akce/o-pejskovi-a-kocicce-4/",
+          "description": "V pohádce na motivy knihy Josefa Čapka zažijete milé i humorné příhody Pejska a Kočičky a dozvíte se, jak spolu hospodařili. Můžete se těšit…",
+          "organizerUrl": "",
+          "cancelled": false,
+          "addedAt": "2027-01-02T08:23:27+01:00"
+        },
+        {
+          "id": "go-to-brno-f2b9b7c9bd19b2adf9",
+          "sourceId": "go-to-brno",
+          "title": "Edison!",
+          "date": "2027-01-17",
+          "time": "14:00",
+          "city": "Brno",
+          "venue": "Zelný trh 313/4",
+          "country": "CZ",
+          "scope": "cz",
+          "type": "Ostatní",
+          "topics": [],
+          "url": "https://www.gotobrno.cz/akce/edison/",
+          "description": "V hravé inscenaci spolu účinkují herci i loutky, kteří nejen zpívají a hrají, ale také připravují chemické a elektrické pokusy! To vše za pomoci…",
+          "organizerUrl": "https://www.ndbrno.cz/cinohra/edison/",
+          "cancelled": false,
+          "addedAt": "2027-01-02T08:23:27+01:00"
+        },
+        {
+          "id": "go-to-brno-46ba699edc1820537d",
+          "sourceId": "go-to-brno",
+          "title": "Divadlo DIP: Pohádka na slano",
+          "date": "2027-01-17",
+          "time": "15:00",
+          "city": "Brno",
+          "venue": "Solná jeskyně Brno-střed",
+          "country": "CZ",
+          "scope": "cz",
+          "type": "Ostatní",
+          "topics": [],
+          "url": "https://www.gotobrno.cz/akce/divadlo-dip-pohadka-na-slano/",
+          "description": "Interaktivní představení v solné jeskyni",
+          "organizerUrl": "https://www.fairplay.events/en/venues/divadlo-dip",
+          "cancelled": false,
+          "addedAt": "2027-01-02T08:23:27+01:00"
+        },
+        {
           "id": "go-to-brno-dc52478f8d3496cdfb",
           "sourceId": "go-to-brno",
           "title": "Komentovaná prohlídka v kostele sv. Jakuba",
@@ -1659,6 +1659,24 @@
           "organizerUrl": "https://visitjakub.cz/",
           "cancelled": false,
           "addedAt": "2026-12-24T02:15:07+01:00"
+        },
+        {
+          "id": "go-to-brno-51c928adbfa33c13f1",
+          "sourceId": "go-to-brno",
+          "title": "Divadlo DIP: Pohádka na slano",
+          "date": "2027-01-17",
+          "time": "16:30",
+          "city": "Brno",
+          "venue": "Solná jeskyně Brno-střed",
+          "country": "CZ",
+          "scope": "cz",
+          "type": "Ostatní",
+          "topics": [],
+          "url": "https://www.gotobrno.cz/akce/divadlo-dip-pohadka-na-slano/",
+          "description": "Interaktivní představení v solné jeskyni",
+          "organizerUrl": "https://www.fairplay.events/en/venues/divadlo-dip",
+          "cancelled": false,
+          "addedAt": "2027-01-02T08:23:27+01:00"
         },
         {
           "id": "go-to-brno-e83b4a333e0dae78eb",
@@ -1857,6 +1875,24 @@
           "organizerUrl": "https://www.ndbrno.cz/program/katarina-aneb-krasa/",
           "cancelled": false,
           "addedAt": "2026-12-30T08:30:14+01:00"
+        },
+        {
+          "id": "go-to-brno-b2124aad23406a96de",
+          "sourceId": "go-to-brno",
+          "title": "O Pejskovi a Kočičce",
+          "date": "2027-01-31",
+          "time": "10:00",
+          "city": "Brno",
+          "venue": "Divadlo Bolka Polívky",
+          "country": "CZ",
+          "scope": "cz",
+          "type": "Ostatní",
+          "topics": [],
+          "url": "https://www.gotobrno.cz/akce/o-pejskovi-a-kocicce-4/",
+          "description": "V pohádce na motivy knihy Josefa Čapka zažijete milé i humorné příhody Pejska a Kočičky a dozvíte se, jak spolu hospodařili. Můžete se těšit…",
+          "organizerUrl": "",
+          "cancelled": false,
+          "addedAt": "2027-01-02T08:23:27+01:00"
         },
         {
           "id": "go-to-brno-fce2ae8bbfa1f4ee8c",
@@ -2075,6 +2111,24 @@
           "addedAt": "2026-12-19T06:51:01+01:00"
         },
         {
+          "id": "go-to-brno-d5076e4a47dfa9d342",
+          "sourceId": "go-to-brno",
+          "title": "O Pejskovi a Kočičce",
+          "date": "2027-02-07",
+          "time": "10:00",
+          "city": "Brno",
+          "venue": "Divadlo Bolka Polívky",
+          "country": "CZ",
+          "scope": "cz",
+          "type": "Ostatní",
+          "topics": [],
+          "url": "https://www.gotobrno.cz/akce/o-pejskovi-a-kocicce-4/",
+          "description": "V pohádce na motivy knihy Josefa Čapka zažijete milé i humorné příhody Pejska a Kočičky a dozvíte se, jak spolu hospodařili. Můžete se těšit…",
+          "organizerUrl": "",
+          "cancelled": false,
+          "addedAt": "2027-01-02T08:23:27+01:00"
+        },
+        {
           "id": "go-to-brno-79018118ae01911b07",
           "sourceId": "go-to-brno",
           "title": "Kubula a Kuba Kubikula",
@@ -2199,6 +2253,42 @@
           "organizerUrl": "https://www.ndbrno.cz/cinohra/sluha-dvou-panu/",
           "cancelled": false,
           "addedAt": "2026-12-20T02:04:41+01:00"
+        },
+        {
+          "id": "go-to-brno-25a7ebdce69d54dd00",
+          "sourceId": "go-to-brno",
+          "title": "O Pejskovi a Kočičce",
+          "date": "2027-02-14",
+          "time": "10:00",
+          "city": "Brno",
+          "venue": "Divadlo Bolka Polívky",
+          "country": "CZ",
+          "scope": "cz",
+          "type": "Ostatní",
+          "topics": [],
+          "url": "https://www.gotobrno.cz/akce/o-pejskovi-a-kocicce-4/",
+          "description": "V pohádce na motivy knihy Josefa Čapka zažijete milé i humorné příhody Pejska a Kočičky a dozvíte se, jak spolu hospodařili. Můžete se těšit…",
+          "organizerUrl": "",
+          "cancelled": false,
+          "addedAt": "2027-01-02T08:23:27+01:00"
+        },
+        {
+          "id": "go-to-brno-dd16df79ee3e256bce",
+          "sourceId": "go-to-brno",
+          "title": "Edison!",
+          "date": "2027-02-15",
+          "time": "11:00",
+          "city": "Brno",
+          "venue": "Zelný trh 313/4",
+          "country": "CZ",
+          "scope": "cz",
+          "type": "Ostatní",
+          "topics": [],
+          "url": "https://www.gotobrno.cz/akce/edison/",
+          "description": "V hravé inscenaci spolu účinkují herci i loutky, kteří nejen zpívají a hrají, ale také připravují chemické a elektrické pokusy! To vše za pomoci…",
+          "organizerUrl": "https://www.ndbrno.cz/cinohra/edison/",
+          "cancelled": false,
+          "addedAt": "2027-01-02T08:23:27+01:00"
         },
         {
           "id": "go-to-brno-322155e03f648db7c7",
@@ -2524,8 +2614,8 @@
           "addedAt": "2026-12-31T02:10:01+01:00"
         }
       ],
-      "lastSuccess": "2027-01-01T08:47:41+01:00",
-      "lastAttempt": "2027-01-01T08:47:41+01:00",
+      "lastSuccess": "2027-01-02T08:23:27+01:00",
+      "lastAttempt": "2027-01-02T08:23:27+01:00",
       "error": false
     },
     "jic": {
@@ -2639,8 +2729,8 @@
           "addedAt": "2026-12-21T02:11:01+01:00"
         }
       ],
-      "lastSuccess": "2027-01-01T08:47:41+01:00",
-      "lastAttempt": "2027-01-01T08:47:41+01:00",
+      "lastSuccess": "2027-01-02T08:23:27+01:00",
+      "lastAttempt": "2027-01-02T08:23:27+01:00",
       "error": false
     },
     "kumst": {
@@ -2700,8 +2790,8 @@
           "addedAt": "2026-12-01T17:52:53+01:00"
         }
       ],
-      "lastSuccess": "2027-01-01T08:47:41+01:00",
-      "lastAttempt": "2027-01-01T08:47:41+01:00",
+      "lastSuccess": "2027-01-02T08:23:27+01:00",
+      "lastAttempt": "2027-01-02T08:23:27+01:00",
       "error": false
     },
     "nicom": {
@@ -2827,8 +2917,8 @@
           "addedAt": "2026-12-04T02:37:38+01:00"
         }
       ],
-      "lastSuccess": "2027-01-01T08:47:41+01:00",
-      "lastAttempt": "2027-01-01T08:47:41+01:00",
+      "lastSuccess": "2027-01-02T08:23:27+01:00",
+      "lastAttempt": "2027-01-02T08:23:27+01:00",
       "error": false
     },
     "sono": {
@@ -3654,20 +3744,20 @@
           "addedAt": "2026-12-15T20:56:10+01:00"
         }
       ],
-      "lastSuccess": "2027-01-01T08:47:41+01:00",
-      "lastAttempt": "2027-01-01T08:47:41+01:00",
+      "lastSuccess": "2027-01-02T08:23:27+01:00",
+      "lastAttempt": "2027-01-02T08:23:27+01:00",
       "error": false
     },
     "light-move": {
       "events": [],
-      "lastSuccess": "2027-01-01T08:47:41+01:00",
-      "lastAttempt": "2027-01-01T08:47:41+01:00",
+      "lastSuccess": "2027-01-02T08:23:27+01:00",
+      "lastAttempt": "2027-01-02T08:23:27+01:00",
       "error": false
     },
     "torchlight": {
       "events": [],
-      "lastSuccess": "2027-01-01T08:47:41+01:00",
-      "lastAttempt": "2027-01-01T08:47:41+01:00",
+      "lastSuccess": "2027-01-02T08:23:27+01:00",
+      "lastAttempt": "2027-01-02T08:23:27+01:00",
       "error": false
     },
     "up-helly-aa": {
@@ -3691,8 +3781,8 @@
           "addedAt": "2026-11-27T22:31:59+01:00"
         }
       ],
-      "lastSuccess": "2027-01-01T08:47:41+01:00",
-      "lastAttempt": "2027-01-01T08:47:41+01:00",
+      "lastSuccess": "2027-01-02T08:23:27+01:00",
+      "lastAttempt": "2027-01-02T08:23:27+01:00",
       "error": false
     },
     "amsterdam-light": {
@@ -3717,8 +3807,8 @@
           "addedAt": "2026-11-27T22:31:59+01:00"
         }
       ],
-      "lastSuccess": "2027-01-01T08:47:41+01:00",
-      "lastAttempt": "2027-01-01T08:47:41+01:00",
+      "lastSuccess": "2027-01-02T08:23:27+01:00",
+      "lastAttempt": "2027-01-02T08:23:27+01:00",
       "error": false
     },
     "fablab": {
@@ -4038,8 +4128,8 @@
           "addedAt": "2027-01-01T08:47:41+01:00"
         }
       ],
-      "lastSuccess": "2027-01-01T08:47:41+01:00",
-      "lastAttempt": "2027-01-01T08:47:41+01:00",
+      "lastSuccess": "2027-01-02T08:23:27+01:00",
+      "lastAttempt": "2027-01-02T08:23:27+01:00",
       "error": false
     },
     "gopas": {
@@ -4105,14 +4195,14 @@
           "addedAt": "2026-11-27T23:12:20+01:00"
         }
       ],
-      "lastSuccess": "2027-01-01T08:47:41+01:00",
-      "lastAttempt": "2027-01-01T08:47:41+01:00",
+      "lastSuccess": "2027-01-02T08:23:27+01:00",
+      "lastAttempt": "2027-01-02T08:23:27+01:00",
       "error": false
     },
     "wianki": {
       "events": [],
-      "lastSuccess": "2027-01-01T08:47:41+01:00",
-      "lastAttempt": "2027-01-01T08:47:41+01:00",
+      "lastSuccess": "2027-01-02T08:23:27+01:00",
+      "lastAttempt": "2027-01-02T08:23:27+01:00",
       "error": false
     },
     "pisklata": {
@@ -4137,8 +4227,8 @@
           "addedAt": "2026-12-08T12:30:27+01:00"
         }
       ],
-      "lastSuccess": "2027-01-01T08:47:41+01:00",
-      "lastAttempt": "2027-01-01T08:47:41+01:00",
+      "lastSuccess": "2027-01-02T08:23:27+01:00",
+      "lastAttempt": "2027-01-02T08:23:27+01:00",
       "error": false
     },
     "bad-reputation": {
@@ -4706,8 +4796,8 @@
           "addedAt": "2026-11-27T23:12:20+01:00"
         }
       ],
-      "lastSuccess": "2027-01-01T08:47:41+01:00",
-      "lastAttempt": "2027-01-01T08:47:41+01:00",
+      "lastSuccess": "2027-01-02T08:23:27+01:00",
+      "lastAttempt": "2027-01-02T08:23:27+01:00",
       "error": false
     },
     "predator": {
@@ -4803,8 +4893,8 @@
           "addedAt": "2026-11-27T23:12:20+01:00"
         }
       ],
-      "lastSuccess": "2027-01-01T08:47:41+01:00",
-      "lastAttempt": "2027-01-01T08:47:41+01:00",
+      "lastSuccess": "2027-01-02T08:23:27+01:00",
+      "lastAttempt": "2027-01-02T08:23:27+01:00",
       "error": false
     },
     "spartan-cz": {
@@ -4864,8 +4954,8 @@
           "addedAt": "2026-12-15T20:56:10+01:00"
         }
       ],
-      "lastSuccess": "2027-01-01T08:47:41+01:00",
-      "lastAttempt": "2027-01-01T08:47:41+01:00",
+      "lastSuccess": "2027-01-02T08:23:27+01:00",
+      "lastAttempt": "2027-01-02T08:23:27+01:00",
       "error": false
     },
     "spartan-sk": {
@@ -4963,8 +5053,8 @@
           "addedAt": "2026-11-27T23:12:23+01:00"
         }
       ],
-      "lastSuccess": "2027-01-01T08:47:41+01:00",
-      "lastAttempt": "2027-01-01T08:47:41+01:00",
+      "lastSuccess": "2027-01-02T08:23:27+01:00",
+      "lastAttempt": "2027-01-02T08:23:27+01:00",
       "error": false
     },
     "naucmese": {
@@ -5331,8 +5421,8 @@
           "addedAt": "2026-12-27T02:03:01+01:00"
         }
       ],
-      "lastSuccess": "2027-01-01T08:47:41+01:00",
-      "lastAttempt": "2027-01-01T08:47:41+01:00",
+      "lastSuccess": "2027-01-02T08:23:27+01:00",
+      "lastAttempt": "2027-01-02T08:23:27+01:00",
       "error": false
     },
     "olomouc-tourism": {
@@ -5755,24 +5845,6 @@
           "addedAt": "2026-12-01T17:52:53+01:00"
         },
         {
-          "id": "olomouc-tourism-49acf697f3a4e1f66b",
-          "sourceId": "olomouc-tourism",
-          "title": "Novoroční kýta & čočkovka",
-          "date": "2027-01-01",
-          "time": "10:00",
-          "city": "Olomouc",
-          "venue": "Olomoucké Poděbrady, restaurace Terasa",
-          "country": "CZ",
-          "scope": "cz",
-          "type": "Ostatní",
-          "topics": [],
-          "url": "https://tourism.olomouc.eu/akce/novorocni-kyta-cockovka/",
-          "description": "Začněte rok 2027 pěkně zhurta – a hlavně s plným břichem!",
-          "detailCheckedAt": "2026-12-29T08:50:07+01:00",
-          "endTime": "17:00",
-          "addedAt": "2026-12-29T08:50:07+01:00"
-        },
-        {
           "id": "olomouc-tourism-2b251e5453d8c2bd6d",
           "sourceId": "olomouc-tourism",
           "title": "Literární klub pro maturanty",
@@ -5792,25 +5864,6 @@
           "addedAt": "2026-12-07T02:03:59+01:00"
         },
         {
-          "id": "olomouc-tourism-8cd85d3fcf561e3e5c",
-          "sourceId": "olomouc-tourism",
-          "title": "Bruslení veřejnosti",
-          "date": "2027-01-01",
-          "time": "13:00",
-          "city": "Olomouc",
-          "venue": "Zimní stadion Olomouc",
-          "country": "CZ",
-          "scope": "cz",
-          "type": "Sport",
-          "topics": [],
-          "url": "https://tourism.olomouc.eu/akce/brusleni-verejnosti-374/",
-          "description": "",
-          "organizerUrl": "https://brusleni.olomouc.eu",
-          "detailCheckedAt": "2026-12-30T08:30:14+01:00",
-          "endTime": "14:00",
-          "addedAt": "2026-12-22T08:12:13+01:00"
-        },
-        {
           "id": "olomouc-tourism-309f60d3118d679ac8",
           "sourceId": "olomouc-tourism",
           "title": "Večerní vánoční prohlídky",
@@ -5828,25 +5881,6 @@
           "organizerUrl": "https://www.zoo-olomouc.cz/vecerni-vanocni-prohlidky-2",
           "detailCheckedAt": "2026-12-28T08:36:50+01:00",
           "addedAt": "2026-11-28T00:30:44+01:00"
-        },
-        {
-          "id": "olomouc-tourism-d525ac44212680e322",
-          "sourceId": "olomouc-tourism",
-          "title": "Bruslení veřejnosti",
-          "date": "2027-01-01",
-          "time": "18:30",
-          "city": "Olomouc",
-          "venue": "Zimní stadion Olomouc",
-          "country": "CZ",
-          "scope": "cz",
-          "type": "Sport",
-          "topics": [],
-          "url": "https://tourism.olomouc.eu/akce/brusleni-verejnosti-375/",
-          "description": "",
-          "organizerUrl": "https://brusleni.olomouc.eu",
-          "detailCheckedAt": "2026-12-30T08:30:14+01:00",
-          "endTime": "19:30",
-          "addedAt": "2026-12-22T08:12:13+01:00"
         },
         {
           "id": "olomouc-tourism-058c0b60532f84eb93",
@@ -6148,7 +6182,7 @@
           "url": "https://tourism.olomouc.eu/akce/hlas-antifonare-koncert/",
           "description": "Zaposlouchejte se do krásy gregoriánského chorálu v podání Svatomichalské gregoriánské scholy z Brna pod vedením RNDr. Josefa Gerbricha. Hudební vystoupení doplní muzikolog doc.…",
           "organizerUrl": "https://www.vkol.cz/udalosti-a-akce/hlas-antifonare-koncert",
-          "detailCheckedAt": "2026-12-26T07:54:40+01:00",
+          "detailCheckedAt": "2027-01-02T08:23:27+01:00",
           "endTime": "18:00",
           "addedAt": "2026-12-04T02:37:38+01:00"
         },
@@ -6527,9 +6561,9 @@
           "topics": [],
           "url": "https://tourism.olomouc.eu/akce/offline-klub-no-2-novorocni-bazarek/",
           "description": "Po novém roce se opět vracíme k nedělnímu odpolednímu Offline klub, ve kterém se budeme věnovat aktivitám, u kterých nepotřebujete wi-fi ani obrazovku. Součástí…",
-          "endTime": "15:00",
           "organizerUrl": "https://cekarnaolomouc.cz/produkt/offline-klub-no-2-novorocni-bazarek/",
           "detailCheckedAt": "2027-01-01T08:47:41+01:00",
+          "endTime": "15:00",
           "addedAt": "2027-01-01T08:47:41+01:00"
         },
         {
@@ -7266,9 +7300,9 @@
           "topics": [],
           "url": "https://tourism.olomouc.eu/akce/tanecni-odpoledne-7/",
           "description": "Kulturní dům Nemilany ️ , za podpory KMČ č.10, vás srdečně zve na Taneční odpoledne",
-          "endTime": "19:00",
           "organizerUrl": "https://kdnemilany.cz/tanecky2/",
           "detailCheckedAt": "2027-01-01T08:47:41+01:00",
+          "endTime": "19:00",
           "addedAt": "2027-01-01T08:47:41+01:00"
         },
         {
@@ -7381,7 +7415,7 @@
           "url": "https://tourism.olomouc.eu/akce/beranci-a-cert-z-rokle/",
           "description": "Co se stane, když beránci dostanou chuť na trávu na druhé straně rokle? Jak se tam dostanou? A co na to řekne čert, který…",
           "organizerUrl": "https://kasparkovarise.webnode.cz/",
-          "detailCheckedAt": "2026-12-26T07:54:40+01:00",
+          "detailCheckedAt": "2027-01-02T08:23:27+01:00",
           "endTime": "16:00",
           "addedAt": "2026-12-04T02:37:38+01:00"
         },
@@ -7668,6 +7702,25 @@
           "detailCheckedAt": "2026-12-31T08:34:34+01:00",
           "endTime": "19:00",
           "addedAt": "2026-12-16T12:59:36+01:00"
+        },
+        {
+          "id": "olomouc-tourism-046d3f948fbebbca1a",
+          "sourceId": "olomouc-tourism",
+          "title": "Velká kámošící akce vol. 5",
+          "date": "2027-01-19",
+          "time": "18:00",
+          "city": "Olomouc",
+          "venue": "Pikola Sedmička, Sokolská 586/7, Olomouc",
+          "country": "CZ",
+          "scope": "cz",
+          "type": "Ostatní",
+          "topics": [],
+          "url": "https://tourism.olomouc.eu/akce/velka-kamosici-akce-vol-5/",
+          "description": "Aktivity, které rozproudí konverzaci a pomůžou ti poznat ostatní. Hodí se pro introverty i nováčky ve městě. Jestli se stydíš, vezmi někoho s sebou.…",
+          "endTime": "21:00",
+          "organizerUrl": "https://budmekamosi.cz/?akce=2027-01-19-kamoseni",
+          "detailCheckedAt": "2027-01-02T08:23:27+01:00",
+          "addedAt": "2027-01-02T08:23:27+01:00"
         },
         {
           "id": "olomouc-tourism-fbd2d4233cd17cc227",
@@ -8121,7 +8174,7 @@
           "url": "https://tourism.olomouc.eu/akce/blahobyti-20/",
           "description": "",
           "organizerUrl": "https://divadlo.nacucky.cz/blahobyti",
-          "detailCheckedAt": "2026-12-25T08:15:00+01:00",
+          "detailCheckedAt": "2027-01-02T08:23:27+01:00",
           "endTime": "20:30",
           "addedAt": "2026-12-02T23:16:28+01:00"
         },
@@ -8140,7 +8193,7 @@
           "url": "https://tourism.olomouc.eu/akce/proc-zeny-zabijeji-sve-muze-9/",
           "description": "Každé manželství má své problémy. A některé i své oběti. Černá vztahová komedie o ženách a manželském soužití, které může být někdy životu nebezpečné.…",
           "organizerUrl": "https://divadlotramtarie.cz/inscenace/proc-zeny-zabijeji-sve-muze/",
-          "detailCheckedAt": "2026-12-25T08:15:00+01:00",
+          "detailCheckedAt": "2027-01-02T08:23:27+01:00",
           "endTime": "21:00",
           "addedAt": "2026-11-28T00:30:44+01:00"
         },
@@ -8253,7 +8306,7 @@
           "url": "https://tourism.olomouc.eu/akce/tecko-kojot-vraci-uder/",
           "description": "Kojot Vilda už toho má dost! Po nekonečných pokusech dopadnout svého věčného soupeře Ptáka Uličníka už nechce přihlížet tomu, jak mu výrobky společnosti ACME…",
           "organizerUrl": "https://telegraph.cz/tecko-kojot-vraci-uder",
-          "detailCheckedAt": "2026-12-24T07:55:33+01:00",
+          "detailCheckedAt": "2027-01-02T08:23:27+01:00",
           "endTime": "16:40",
           "addedAt": "2026-12-10T02:07:36+01:00"
         },
@@ -8310,7 +8363,7 @@
           "url": "https://tourism.olomouc.eu/akce/proc-zeny-zabijeji-sve-muze-10/",
           "description": "Každé manželství má své problémy. A některé i své oběti. Černá vztahová komedie o ženách a manželském soužití, které může být někdy životu nebezpečné.…",
           "organizerUrl": "https://divadlotramtarie.cz/inscenace/proc-zeny-zabijeji-sve-muze/",
-          "detailCheckedAt": "2026-12-25T08:15:00+01:00",
+          "detailCheckedAt": "2027-01-02T08:23:27+01:00",
           "endTime": "21:00",
           "addedAt": "2026-11-28T00:30:44+01:00"
         },
@@ -8328,9 +8381,9 @@
           "topics": [],
           "url": "https://tourism.olomouc.eu/akce/spolecensky-ples-kd-nemilany-2/",
           "description": "✨ Společenský ples – KD Nemilany ✨",
-          "endTime": "23:59",
           "organizerUrl": "https://kdnemilany.cz/ples/",
           "detailCheckedAt": "2027-01-01T08:47:41+01:00",
+          "endTime": "23:59",
           "addedAt": "2027-01-01T08:47:41+01:00"
         },
         {
@@ -8385,7 +8438,7 @@
           "url": "https://tourism.olomouc.eu/akce/beranci-a-cert-z-rokle-2/",
           "description": "Co se stane, když beránci dostanou chuť na trávu na druhé straně rokle? Jak se tam dostanou? A co na to řekne čert, který…",
           "organizerUrl": "https://kasparkovarise.webnode.cz/",
-          "detailCheckedAt": "2026-12-26T07:54:40+01:00",
+          "detailCheckedAt": "2027-01-02T08:23:27+01:00",
           "endTime": "16:00",
           "addedAt": "2026-12-04T02:37:38+01:00"
         },
@@ -8441,7 +8494,7 @@
           "topics": [],
           "url": "https://tourism.olomouc.eu/akce/stary-bily-muz/",
           "description": "Dynamická, odvážně vtipná a třaskavě aktuální komedie!",
-          "detailCheckedAt": "2026-12-26T07:54:40+01:00",
+          "detailCheckedAt": "2027-01-02T08:23:27+01:00",
           "endTime": "19:00",
           "addedAt": "2026-12-19T06:51:01+01:00"
         },
@@ -8516,7 +8569,7 @@
           "url": "https://tourism.olomouc.eu/akce/kabaret-nahaty-shakespeare-30/",
           "description": "Pět v jednom aneb Pět nejslavnějších tragédií Williama Shakespeara v jedné divadelní komedii. Všechno, co jste chtěli vědět o Shakespearovi a báli jste se…",
           "organizerUrl": "https://divadlotramtarie.cz/inscenace/kabaret-nahaty-shakespeare/",
-          "detailCheckedAt": "2026-12-25T08:15:00+01:00",
+          "detailCheckedAt": "2027-01-02T08:23:27+01:00",
           "endTime": "21:00",
           "addedAt": "2026-12-01T17:52:53+01:00"
         },
@@ -8649,7 +8702,7 @@
           "url": "https://tourism.olomouc.eu/akce/skleneny-zverinec-11/",
           "description": "„Některé sny jsou jako skleněná zvířátka – stačí se jich dotknout a hned se rozbijí!“",
           "organizerUrl": "https://divadlotramtarie.cz/inscenace/skleneny-zverinec/",
-          "detailCheckedAt": "2026-12-26T07:54:40+01:00",
+          "detailCheckedAt": "2027-01-02T08:23:27+01:00",
           "endTime": "21:00",
           "addedAt": "2026-12-01T17:52:53+01:00"
         },
@@ -8763,7 +8816,7 @@
           "url": "https://tourism.olomouc.eu/akce/vse-o-muzich-13/",
           "description": "Tři herci, patnáct postav a jedna velká záhada jménem mužská duše. Komedie o tom, co muži dělají, říkají a cítí, když se zrovna nikdo…",
           "organizerUrl": "https://divadlotramtarie.cz/inscenace/vse-o-muzich/",
-          "detailCheckedAt": "2026-12-26T07:54:40+01:00",
+          "detailCheckedAt": "2027-01-02T08:23:27+01:00",
           "endTime": "21:00",
           "addedAt": "2026-11-29T02:03:27+01:00"
         },
@@ -8896,7 +8949,7 @@
           "url": "https://tourism.olomouc.eu/akce/pani-bovaryova-25/",
           "description": "Divadelní adaptace slavného románu Gustava Flauberta. Strhující. Fascinující. Tragický – a ve své době skandální – příběh Emy Bovaryové.",
           "organizerUrl": "https://divadlotramtarie.cz/inscenace/pani-bovaryova/",
-          "detailCheckedAt": "2026-12-26T07:54:40+01:00",
+          "detailCheckedAt": "2027-01-02T08:23:27+01:00",
           "endTime": "21:00",
           "addedAt": "2026-12-01T17:52:53+01:00"
         },
@@ -8934,7 +8987,7 @@
           "url": "https://tourism.olomouc.eu/akce/olivy-vs-valouny-2/",
           "description": "První divadelní improvizace v roce 2027 bude patřit zápasu. A to zápasu mezi tradičními Olivami a jedinečnými Valouny z Valašského Meziříčí.",
           "organizerUrl": "https://muo.cz/program/olivy-vs-valouny/",
-          "detailCheckedAt": "2026-12-24T07:55:33+01:00",
+          "detailCheckedAt": "2027-01-02T08:23:27+01:00",
           "addedAt": "2026-12-16T12:59:36+01:00"
         },
         {
@@ -9028,7 +9081,7 @@
           "url": "https://tourism.olomouc.eu/akce/carodejky-z-lipniku-13/",
           "description": "Tři kamarádky si jednoho večera u vína vysní dokonalého muže. Hned druhý den přijede do Lipníku záhadný cizinec, který jako by splňoval všechna jejich…",
           "organizerUrl": "https://divadlotramtarie.cz/inscenace/carodejky-z-lipniku/",
-          "detailCheckedAt": "2026-12-26T07:54:40+01:00",
+          "detailCheckedAt": "2027-01-02T08:23:27+01:00",
           "endTime": "21:00",
           "addedAt": "2026-12-01T17:52:53+01:00"
         },
@@ -9066,7 +9119,7 @@
           "url": "https://tourism.olomouc.eu/akce/terezka-a-kouzelne-auticko-14/",
           "description": "Terezce s Emou se stane ta nejlepší věc na světě. Najdou totiž kouzelné žluté autíčko, které se umí zvětšovat i samo jezdit…",
           "organizerUrl": "https://divadlotramtarie.cz/inscenace/terezka-a-kouzelne-auticko/",
-          "detailCheckedAt": "2026-12-26T07:54:40+01:00",
+          "detailCheckedAt": "2027-01-02T08:23:27+01:00",
           "endTime": "12:00",
           "addedAt": "2026-12-02T23:16:28+01:00"
         },
@@ -9161,7 +9214,7 @@
           "url": "https://tourism.olomouc.eu/akce/beranci-a-cert-z-rokle-3/",
           "description": "Co se stane, když beránci dostanou chuť na trávu na druhé straně rokle? Jak se tam dostanou? A co na to řekne čert, který…",
           "organizerUrl": "https://kasparkovarise.webnode.cz/",
-          "detailCheckedAt": "2026-12-26T07:54:40+01:00",
+          "detailCheckedAt": "2027-01-02T08:23:27+01:00",
           "endTime": "16:00",
           "addedAt": "2026-12-04T02:37:38+01:00"
         },
@@ -9218,9 +9271,28 @@
           "url": "https://tourism.olomouc.eu/akce/carodejky-z-lipniku-14/",
           "description": "Tři kamarádky si jednoho večera u vína vysní dokonalého muže. Hned druhý den přijede do Lipníku záhadný cizinec, který jako by splňoval všechna jejich…",
           "organizerUrl": "https://divadlotramtarie.cz/inscenace/carodejky-z-lipniku/",
-          "detailCheckedAt": "2026-12-26T07:54:40+01:00",
+          "detailCheckedAt": "2027-01-02T08:23:27+01:00",
           "endTime": "19:00",
           "addedAt": "2026-12-03T02:01:31+01:00"
+        },
+        {
+          "id": "olomouc-tourism-06b2313f8dd94629bd",
+          "sourceId": "olomouc-tourism",
+          "title": "Kámošící akce 35+",
+          "date": "2027-02-01",
+          "time": "17:30",
+          "city": "Olomouc",
+          "venue": "Deskoherní hospoda Na Tahu, Havlíčkova 11, Olomouc",
+          "country": "CZ",
+          "scope": "cz",
+          "type": "Ostatní",
+          "topics": [],
+          "url": "https://tourism.olomouc.eu/akce/kamosici-akce-35/",
+          "description": "Aktivity, které rozproudí konverzaci a pomůžou ti poznat ostatní. Hodí se pro introverty i nováčky ve městě. Jestli se stydíš, vezmi někoho s sebou.…",
+          "endTime": "19:30",
+          "organizerUrl": "https://budmekamosi.cz/?akce=2027-02-01-kamoseni",
+          "detailCheckedAt": "2027-01-02T08:23:27+01:00",
+          "addedAt": "2027-01-02T08:23:27+01:00"
         },
         {
           "id": "olomouc-tourism-6294296b3dd48f1dd6",
@@ -9237,7 +9309,7 @@
           "url": "https://tourism.olomouc.eu/akce/kabaret-nahaty-shakespeare-2-44/",
           "description": "Všechno, co jste chtěli vědět o Shakespearovi, ale báli jste se zeptat! Pět v jednom aneb Pět slavných her Williama Shakespeara v jedné divadelní…",
           "organizerUrl": "https://divadlotramtarie.cz/inscenace/kabaret-nahaty-shakespeare-2/",
-          "detailCheckedAt": "2026-12-25T08:15:00+01:00",
+          "detailCheckedAt": "2027-01-02T08:23:27+01:00",
           "endTime": "21:00",
           "addedAt": "2026-12-18T07:03:29+01:00"
         },
@@ -9275,7 +9347,7 @@
           "url": "https://tourism.olomouc.eu/akce/kabaret-nahaty-shakespeare-2-45/",
           "description": "Všechno, co jste chtěli vědět o Shakespearovi, ale báli jste se zeptat! Pět v jednom aneb Pět slavných her Williama Shakespeara v jedné divadelní…",
           "organizerUrl": "https://divadlotramtarie.cz/inscenace/kabaret-nahaty-shakespeare-2/",
-          "detailCheckedAt": "2026-12-25T08:15:00+01:00",
+          "detailCheckedAt": "2027-01-02T08:23:27+01:00",
           "endTime": "21:00",
           "addedAt": "2026-12-18T07:03:29+01:00"
         },
@@ -9313,7 +9385,7 @@
           "url": "https://tourism.olomouc.eu/akce/matky-na-tripu-57/",
           "description": "Tři kamarádky jsou unaveny z koloběhu mateřských povinností, a tak se rozhodnou zanechat své muže osudu a vyrazit na týdenní turistický výlet.",
           "organizerUrl": "https://divadlotramtarie.cz/inscenace/matky-na-tripu/",
-          "detailCheckedAt": "2026-12-25T08:15:00+01:00",
+          "detailCheckedAt": "2027-01-02T08:23:27+01:00",
           "endTime": "21:00",
           "addedAt": "2026-12-18T07:03:29+01:00"
         },
@@ -9389,7 +9461,7 @@
           "url": "https://tourism.olomouc.eu/akce/skleneny-zverinec-12/",
           "description": "„Některé sny jsou jako skleněná zvířátka – stačí se jich dotknout a hned se rozbijí!“",
           "organizerUrl": "https://divadlotramtarie.cz/inscenace/skleneny-zverinec/",
-          "detailCheckedAt": "2026-12-25T08:15:00+01:00",
+          "detailCheckedAt": "2027-01-02T08:23:27+01:00",
           "endTime": "21:00",
           "addedAt": "2026-12-18T07:03:29+01:00"
         },
@@ -9408,7 +9480,7 @@
           "url": "https://tourism.olomouc.eu/akce/beranci-a-cert-z-rokle-4/",
           "description": "Co se stane, když beránci dostanou chuť na trávu na druhé straně rokle? Jak se tam dostanou? A co na to řekne čert, který…",
           "organizerUrl": "https://kasparkovarise.webnode.cz/",
-          "detailCheckedAt": "2026-12-24T07:55:33+01:00",
+          "detailCheckedAt": "2027-01-02T08:23:27+01:00",
           "endTime": "16:00",
           "addedAt": "2026-12-10T02:07:36+01:00"
         },
@@ -9427,7 +9499,7 @@
           "url": "https://tourism.olomouc.eu/akce/vse-o-muzich-14/",
           "description": "Tři herci, patnáct postav a jedna velká záhada jménem mužská duše. Komedie o tom, co muži dělají, říkají a cítí, když se zrovna nikdo…",
           "organizerUrl": "https://divadlotramtarie.cz/inscenace/vse-o-muzich/",
-          "detailCheckedAt": "2026-12-25T08:15:00+01:00",
+          "detailCheckedAt": "2027-01-02T08:23:27+01:00",
           "endTime": "21:00",
           "addedAt": "2026-12-18T07:03:29+01:00"
         },
@@ -9446,7 +9518,7 @@
           "url": "https://tourism.olomouc.eu/akce/belle-epoque-reflections/",
           "description": "Výjimečný koncert ve výjimečném prostoru. Violoncellista Václav Petr a klavírista David Mareček přenesou Vilu Primavesi do atmosféry Belle Époque – do světa elegance, optimismu,…",
           "organizerUrl": "https://www.vilaprimavesi.cz/belle-epoque-reflections/",
-          "detailCheckedAt": "2026-12-26T07:54:40+01:00",
+          "detailCheckedAt": "2027-01-02T08:23:27+01:00",
           "endTime": "19:30",
           "addedAt": "2026-12-11T16:58:23+01:00"
         },
@@ -9465,7 +9537,7 @@
           "url": "https://tourism.olomouc.eu/akce/vse-o-muzich-15/",
           "description": "Tři herci, patnáct postav a jedna velká záhada jménem mužská duše. Komedie o tom, co muži dělají, říkají a cítí, když se zrovna nikdo…",
           "organizerUrl": "https://divadlotramtarie.cz/inscenace/vse-o-muzich/",
-          "detailCheckedAt": "2026-12-25T08:15:00+01:00",
+          "detailCheckedAt": "2027-01-02T08:23:27+01:00",
           "endTime": "21:00",
           "addedAt": "2026-12-18T07:03:29+01:00"
         },
@@ -9559,7 +9631,7 @@
           "url": "https://tourism.olomouc.eu/akce/proc-zeny-zabijeji-sve-muze-11/",
           "description": "Každé manželství má své problémy. A některé i své oběti. Černá vztahová komedie o ženách a manželském soužití, které může být někdy životu nebezpečné.…",
           "organizerUrl": "https://divadlotramtarie.cz/inscenace/proc-zeny-zabijeji-sve-muze/",
-          "detailCheckedAt": "2026-12-25T08:15:00+01:00",
+          "detailCheckedAt": "2027-01-02T08:23:27+01:00",
           "endTime": "21:00",
           "addedAt": "2026-12-18T07:03:29+01:00"
         },
@@ -9616,7 +9688,7 @@
           "url": "https://tourism.olomouc.eu/akce/proc-zeny-zabijeji-sve-muze-12/",
           "description": "Každé manželství má své problémy. A některé i své oběti. Černá vztahová komedie o ženách a manželském soužití, které může být někdy životu nebezpečné.…",
           "organizerUrl": "https://divadlotramtarie.cz/inscenace/proc-zeny-zabijeji-sve-muze/",
-          "detailCheckedAt": "2026-12-25T08:15:00+01:00",
+          "detailCheckedAt": "2027-01-02T08:23:27+01:00",
           "endTime": "21:00",
           "addedAt": "2026-12-18T07:03:29+01:00"
         },
@@ -9654,7 +9726,7 @@
           "url": "https://tourism.olomouc.eu/akce/studio-sen-balda-9/",
           "description": "",
           "organizerUrl": "https://divadlo.nacucky.cz/studio-sen-bal-da",
-          "detailCheckedAt": "2026-12-24T07:55:33+01:00",
+          "detailCheckedAt": "2027-01-02T08:23:27+01:00",
           "endTime": "20:30",
           "addedAt": "2026-12-16T12:59:36+01:00"
         },
@@ -9673,7 +9745,7 @@
           "url": "https://tourism.olomouc.eu/akce/osklivec-22/",
           "description": "Příběh muže, který se jednoho dne v práci dozví, že není dostatečně pohledný na to, aby mohl prezentovat nejnovější výrobek…",
           "organizerUrl": "https://divadlotramtarie.cz/inscenace/osklivec/",
-          "detailCheckedAt": "2026-12-25T08:15:00+01:00",
+          "detailCheckedAt": "2027-01-02T08:23:27+01:00",
           "endTime": "21:00",
           "addedAt": "2026-12-18T07:03:29+01:00"
         },
@@ -9692,7 +9764,7 @@
           "url": "https://tourism.olomouc.eu/akce/o-praclovickovi-27/",
           "description": "Báječný výlet do světa dinosaurů. Veselé vyprávění pro nejmenší o našem prvním pravěkém prapředkovi.",
           "organizerUrl": "https://divadlotramtarie.cz/inscenace/o-praclovickovi/",
-          "detailCheckedAt": "2026-12-25T08:15:00+01:00",
+          "detailCheckedAt": "2027-01-02T08:23:27+01:00",
           "endTime": "12:00",
           "addedAt": "2026-12-18T07:03:29+01:00"
         },
@@ -9786,7 +9858,7 @@
           "url": "https://tourism.olomouc.eu/akce/digitalni-odysea-3-casti-unor-2027-2/",
           "description": "V rámci vzdělávacího programu Digitální odysea nabízíme seniorům příležitost seznámit se s moderními technologiemi a osvojit si dovednosti pro práci s chytrými zařízeními. Tento…",
           "organizerUrl": "https://kmol.cz/akce/digitalni-odysea-3-casti-unor-2027/",
-          "detailCheckedAt": "2026-12-26T07:54:40+01:00",
+          "detailCheckedAt": "2027-01-02T08:23:27+01:00",
           "endTime": "15:30",
           "addedAt": "2026-12-19T06:51:01+01:00"
         },
@@ -10203,7 +10275,7 @@
           "url": "https://tourism.olomouc.eu/akce/digitalni-odysea-3-casti-unor-2027-3/",
           "description": "V rámci vzdělávacího programu Digitální odysea nabízíme seniorům příležitost seznámit se s moderními technologiemi a osvojit si dovednosti pro práci s chytrými zařízeními. Tento…",
           "organizerUrl": "https://kmol.cz/akce/digitalni-odysea-3-casti-unor-2027/",
-          "detailCheckedAt": "2026-12-26T07:54:40+01:00",
+          "detailCheckedAt": "2027-01-02T08:23:27+01:00",
           "endTime": "15:30",
           "addedAt": "2026-12-26T07:54:40+01:00"
         },
@@ -10241,7 +10313,7 @@
           "url": "https://tourism.olomouc.eu/akce/klavirni-recital-martina-kasika/",
           "description": "Kompletní provedení obou svazků koncertních etud Fryderyka Chopina op. 10 a op. 25 zahraje Martin Kasík, umělecký ředitel Mezinárodního Chopinova festivalu a Mezinárodní klavírní…",
           "organizerUrl": "https://www.mfo.cz/program/klavirni-recital-martina-kasika/",
-          "detailCheckedAt": "2026-12-26T07:54:40+01:00",
+          "detailCheckedAt": "2027-01-02T08:23:27+01:00",
           "endTime": "21:00",
           "addedAt": "2026-12-26T07:54:40+01:00"
         },
@@ -10468,14 +10540,33 @@
           "topics": [],
           "url": "https://tourism.olomouc.eu/akce/vrsovicke-divadlo-mana-obsluhoval-jsem-anglickeho-krale/",
           "description": "Bohumil Hrabal, nejzářivější hvězda na českém literárním nebi. Nová adaptace jeho největšího románu Obsluhoval jsem anglického krále bude ryze komorním projektem s několika málo…",
-          "endTime": "21:00",
           "organizerUrl": "https://muo.cz/program/vrsovicke-divadlo-mana-obsluhoval-jsem-anglickeho-krale/",
           "detailCheckedAt": "2027-01-01T08:47:41+01:00",
+          "endTime": "21:00",
           "addedAt": "2027-01-01T08:47:41+01:00"
+        },
+        {
+          "id": "olomouc-tourism-59137ddb34a82bc32e",
+          "sourceId": "olomouc-tourism",
+          "title": "Hudební setkání s violoncellistou",
+          "date": "2027-03-02",
+          "time": "10:30",
+          "city": "Olomouc",
+          "venue": "Malá kulturní scéna Sedmička",
+          "country": "CZ",
+          "scope": "cz",
+          "type": "Debaty a přednášky",
+          "topics": [],
+          "url": "https://tourism.olomouc.eu/akce/hudebni-setkani-s-violoncellistou/",
+          "description": "Zveme vás na setkání s violoncellistou Nikitou Ruzhavinskiim, absolventem Moskevské konzervatoře a brněnské JAMU a koncertním mistrem MFO. Ve své přednášce představí violoncello…",
+          "endTime": "12:30",
+          "organizerUrl": "https://www.mfo.cz/program/hudebni-setkani-s-violoncellistou/",
+          "detailCheckedAt": "2027-01-02T08:23:27+01:00",
+          "addedAt": "2027-01-02T08:23:27+01:00"
         }
       ],
-      "lastSuccess": "2027-01-01T08:47:41+01:00",
-      "lastAttempt": "2027-01-01T08:47:41+01:00",
+      "lastSuccess": "2027-01-02T08:23:27+01:00",
+      "lastAttempt": "2027-01-02T08:23:27+01:00",
       "error": false
     }
   }

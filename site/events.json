@@ -1713,9 +1713,81 @@
       "ticket": "4707128",
       "show": "faidra (zatmění)",
       "missing": false
+    },
+    {
+      "id": "d6869f42a41d18c932fd",
+      "date": "2027-01-15",
+      "time": "",
+      "title": "Hurvínek prodává nevěstu",
+      "venue": "Zájezd - Praha",
+      "category": "Opera",
+      "url": "https://www.ndbrno.cz/program/hurvinek-zajezd-7/",
+      "cancelled": false,
+      "ticket": "",
+      "show": "hurvínek prodává nevěstu",
+      "missing": false
+    },
+    {
+      "id": "7494d7ac078606453413",
+      "date": "2027-01-15",
+      "time": "10:00",
+      "title": "Kubula a Kuba Kubikula",
+      "venue": "Mahenovo divadlo - Malá scéna",
+      "category": "Činohra",
+      "url": "https://www.ndbrno.cz/program/kubula/",
+      "cancelled": false,
+      "ticket": "",
+      "show": "kubula a kuba kubikula",
+      "missing": false
+    },
+    {
+      "id": "83f07bd4475cfbb40353",
+      "date": "2027-01-15",
+      "time": "19:00",
+      "title": "Katarina aneb Krása zabíjení fašistů",
+      "venue": "Mahenovo divadlo",
+      "category": "Činohra",
+      "url": "https://www.ndbrno.cz/program/katarina-aneb-krasa/",
+      "cancelled": false,
+      "ticket": "4201178",
+      "show": "katarina aneb krása zabíjení fašistů",
+      "missing": false
+    },
+    {
+      "id": "126c0b2a35393dba0fae",
+      "date": "2027-01-15",
+      "time": "19:00",
+      "title": "NdB 2: Ticho plné lidí / Na každém konci světla je tunel",
+      "venue": "divadlo Reduta",
+      "category": "Balet",
+      "url": "https://www.ndbrno.cz/program/program-9-4/",
+      "cancelled": false,
+      "ticket": "4224938",
+      "show": "ndb 2: ticho plné lidí / na každém konci světla je tunel",
+      "missing": false
     }
   ],
   "feed": [
+    {
+      "kind": "new",
+      "event": "d6869f42a41d18c932fd",
+      "at": "2027-01-02T08:23:19+01:00"
+    },
+    {
+      "kind": "new",
+      "event": "83f07bd4475cfbb40353",
+      "at": "2027-01-02T08:23:19+01:00"
+    },
+    {
+      "kind": "new",
+      "event": "7494d7ac078606453413",
+      "at": "2027-01-02T08:23:19+01:00"
+    },
+    {
+      "kind": "new",
+      "event": "126c0b2a35393dba0fae",
+      "at": "2027-01-02T08:23:19+01:00"
+    },
     {
       "kind": "new",
       "event": "9750b98d7c244f64f925",
@@ -2365,9 +2437,9 @@
       "at": "2026-11-27T19:04:02+01:00"
     }
   ],
-  "lastSuccess": "2027-01-01T08:47:33+01:00",
-  "lastAttempt": "2027-01-01T08:47:33+01:00",
+  "lastSuccess": "2027-01-02T08:23:19+01:00",
+  "lastAttempt": "2027-01-02T08:23:19+01:00",
   "error": false,
-  "fromDate": "2027-01-01",
-  "throughDate": "2027-01-14"
+  "fromDate": "2027-01-02",
+  "throughDate": "2027-01-15"
 }
